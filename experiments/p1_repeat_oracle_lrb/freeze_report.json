@@ -1,0 +1,52 @@
+{
+ "gate_i_failures": [],
+ "gate_ii_failures": [],
+ "notes": [
+  "aime: pool prompts=60 with all-13 release records=60 missing=0 release-duplicate (prompt,model) cells=0 jsonl-duplicate prompts=0",
+  "livemathbench: pool prompts=121 with all-13 release records=121 missing=0 release-duplicate (prompt,model) cells=0 jsonl-duplicate prompts=0",
+  "gpqa: pool prompts=198 with all-13 release records=198 missing=0 release-duplicate (prompt,model) cells=0 jsonl-duplicate prompts=0",
+  "mmlupro: pool prompts=3000 with all-13 release records=3000 missing=0 release-duplicate (prompt,model) cells=0 jsonl-duplicate prompts=0"
+ ],
+ "mmlupro_alloc": {
+  "biology": 5,
+  "business": 5,
+  "chemistry": 8,
+  "computer science": 3,
+  "economics": 6,
+  "engineering": 7,
+  "health": 6,
+  "history": 3,
+  "law": 9,
+  "math": 11,
+  "other": 8,
+  "philosophy": 4,
+  "physics": 9,
+  "psychology": 6
+ },
+ "mmlupro_population_by_subject": {
+  "biology": 163,
+  "business": 176,
+  "chemistry": 281,
+  "computer science": 100,
+  "economics": 210,
+  "engineering": 240,
+  "health": 196,
+  "history": 86,
+  "law": 288,
+  "math": 359,
+  "other": 258,
+  "philosophy": 125,
+  "physics": 314,
+  "psychology": 204
+ },
+ "n_by_task": {
+  "aime": 60,
+  "livemathbench": 121,
+  "gpqa": 198,
+  "mmlupro": 90
+ },
+ "n_total": 469,
+ "n_cells": 6097,
+ "gate_i_pass": true,
+ "gate_ii_pass": true
+}

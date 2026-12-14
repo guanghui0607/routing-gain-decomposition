@@ -1,0 +1,26 @@
+{
+  "records": [
+    {
+      "pool": "LRB",
+      "lam_grid": "geomspace(1e-3,1e3,100)",
+      "n_operating_points": 87,
+      "residual_median_pp": 1.5722122192382812,
+      "residual_max_pp": 2.408707110851779,
+      "room_range_pp": [
+        15.619544982910156,
+        31.769948004578737
+      ]
+    },
+    {
+      "pool": "RB",
+      "lam_grid": "geomspace(1e-3,1e3,100)",
+      "n_operating_points": 67,
+      "residual_median_pp": 0.18690557775451566,
+      "residual_max_pp": 0.40132148025301717,
+      "room_range_pp": [
+        13.935379882338495,
+        24.071628531524453
+      ]
+    }
+  ]
+}

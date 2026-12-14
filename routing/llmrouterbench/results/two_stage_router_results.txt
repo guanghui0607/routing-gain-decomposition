@@ -1,0 +1,52 @@
+
+===== LRB: two-stage router (task-clf acc 96.9%) =====
+       lam  bs@cost     len  2stage truetask  router
+    0.0010     56.3    65.8    66.6     66.3    68.6
+    0.0013     56.3    65.8    66.6     66.3    68.6
+    0.0017     56.3    65.8    66.6     66.3    68.6
+    0.0212     56.3    65.8    66.6     66.3    68.6
+    0.5905     56.3    65.9    66.6     66.7    67.6
+   16.4825     54.7    54.1    58.0     57.6    60.4
+  --- median gain over cost-matched best-single (n=40 budgets) ---
+  length rule : +9.5pp  (77% of router gain)
+  TWO-STAGE   : +10.4pp  (84% of router gain)
+  true-task   : +10.1pp  (82% of router gain)
+  router      : +11.6pp  (100%)
+
+===== RB: two-stage router (task-clf acc 90.0%) =====
+       lam  bs@cost     len  2stage truetask  router
+    0.0010     65.2    79.4    79.2     78.9    79.6
+    0.0013     65.2    79.4    79.2     78.9    79.6
+    0.0017     65.2    79.4    79.2     78.9    79.6
+    0.0212     65.2    79.4    79.2     78.9    79.6
+    0.5905     65.2    79.4    79.2     78.9    79.6
+   16.4825     65.2    79.4    78.9     79.0    79.0
+  --- median gain over cost-matched best-single (n=40 budgets) ---
+  length rule : +14.2pp  (98% of router gain)
+  TWO-STAGE   : +14.1pp  (97% of router gain)
+  true-task   : +13.7pp  (95% of router gain)
+  router      : +14.5pp  (100%)
+
+====================================================================
+INTERPRETATION (reviewer Q1: two-stage task-classifier router)
+====================================================================
+A fully deployable two-stage policy -- logistic task classifier on MiniLM
+(LRB acc 96.9%, RB 90.0%) -> train-selected per-task cost-aware policy --
+recovers MORE of the router's gain than the length rule on LRB:
+
+           LRB (median gain, % of router)     RB
+  length     +9.5pp  (77%)                +14.2pp (98%)
+  TWO-STAGE +10.4pp  (84%)                +14.1pp (97%)
+  true-task +10.1pp  (82%)                +13.7pp (95%)
+  router    +11.6pp (100%)                +14.5pp (100%)
+
+Note the two-stage slightly EXCEEDS the true-task policy on LRB (soft
+ensembling from classifier uncertainty near task boundaries). This
+SHARPENS the practitioner advice: the best cheap deployable policy is a
+task classifier + per-task policy (84% of router gain, no per-query
+model scoring); length remains the zero-training fallback (77%). Both
+confirm the thesis: everything recoverable is between-task -- the
+two-stage router uses NO within-task information at all and still
+reaches 84-97% of the learned router.
+
+Source: two_stage_router.py (canonical grid, seed42).

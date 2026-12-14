@@ -1,0 +1,223 @@
+[
+ {
+  "case": "FusionBench",
+  "pred": "ROUTE_CHEAP",
+  "true": "ROUTE_CHEAP",
+  "tool": {
+   "room": 34.96179371678954,
+   "vis": 0.5652631210970642,
+   "length_share": 2.134871402162943,
+   "gain": 0.0
+  },
+  "gt": {
+   "regime": "ROUTE_CHEAP",
+   "med_gain": 9.091178894042969,
+   "med_cheap_frac": 120.68000898387419,
+   "best_save": 6.161115239393759
+  }
+ },
+ {
+  "case": "ORB-mixed",
+  "pred": "ROUTE_CHEAP",
+  "true": "ROUTE_CHEAP",
+  "tool": {
+   "room": 20.316038128538125,
+   "vis": 0.6023316293244997,
+   "length_share": 1.5663511435370834,
+   "gain": 4.939817127317113
+  },
+  "gt": {
+   "regime": "ROUTE_CHEAP",
+   "med_gain": 4.2010345458984375,
+   "med_cheap_frac": 161.82810696589408,
+   "best_save": 7.425522220563793
+  }
+ },
+ {
+  "case": "EmbedLLM",
+  "pred": "DONT_ROUTE",
+  "true": "DONT_ROUTE",
+  "tool": {
+   "room": 30.450355270361783,
+   "vis": 0.5138087300965962,
+   "length_share": null,
+   "gain": -1.9398297309773085
+  },
+  "gt": {
+   "regime": "DONT_ROUTE",
+   "med_gain": 0.0,
+   "med_cheap_frac": null,
+   "best_save": 0.0
+  }
+ },
+ {
+  "case": "LRB-sub0",
+  "pred": "ROUTE_CHEAP",
+  "true": "ROUTE_CHEAP",
+  "tool": {
+   "room": 21.547138762308002,
+   "vis": 0.5944320186887023,
+   "length_share": 80.22020081127823,
+   "gain": 6.926090642527967
+  },
+  "gt": {
+   "regime": "ROUTE_CHEAP",
+   "med_gain": 3.3756675720214844,
+   "med_cheap_frac": 181.47779833226164,
+   "best_save": 4.2217698097229
+  }
+ },
+ {
+  "case": "LRB-sub1",
+  "pred": "ROUTE_CHEAP",
+  "true": "ROUTE_CHEAP",
+  "tool": {
+   "room": 23.577098346802217,
+   "vis": 0.5916729104730792,
+   "length_share": 120.73925580935062,
+   "gain": 7.826625970665933
+  },
+  "gt": {
+   "regime": "ROUTE_CHEAP",
+   "med_gain": 3.4568252563476562,
+   "med_cheap_frac": 159.48983457070722,
+   "best_save": 4.6080522537231445
+  }
+ },
+ {
+  "case": "LRB-sub2",
+  "pred": "ROUTE_CHEAP",
+  "true": "ROUTE_CHEAP",
+  "tool": {
+   "room": 15.358421512462826,
+   "vis": 0.6009673744985347,
+   "length_share": -24.49777649223048,
+   "gain": 1.2166735758824103
+  },
+  "gt": {
+   "regime": "ROUTE_CHEAP",
+   "med_gain": 5.825572967529297,
+   "med_cheap_frac": 144.29810556318193,
+   "best_save": 2.352165460586548
+  }
+ },
+ {
+  "case": "LRB-sub3",
+  "pred": "ROUTE_CHEAP",
+  "true": "ROUTE_CHEAP",
+  "tool": {
+   "room": 24.11746234473074,
+   "vis": 0.5926807469526669,
+   "length_share": 118.45088662201117,
+   "gain": 7.793505242833064
+  },
+  "gt": {
+   "regime": "ROUTE_CHEAP",
+   "med_gain": 2.917163848876953,
+   "med_cheap_frac": 196.23288451718585,
+   "best_save": 3.237401247024536
+  }
+ },
+ {
+  "case": "LRB-sub4",
+  "pred": "ROUTE_CHEAP",
+  "true": "ROUTE_CHEAP",
+  "tool": {
+   "room": 24.591691535087307,
+   "vis": 0.5990998227646491,
+   "length_share": 108.29493306526714,
+   "gain": 10.244102847390781
+  },
+  "gt": {
+   "regime": "ROUTE_CHEAP",
+   "med_gain": 6.499782562255859,
+   "med_cheap_frac": 130.01433787258367,
+   "best_save": 8.657609939575195
+  }
+ },
+ {
+  "case": "FusionBench-sub0",
+  "pred": "ROUTE_CHEAP",
+  "true": "ROUTE_CHEAP",
+  "tool": {
+   "room": 27.227352265224866,
+   "vis": 0.5637379994139841,
+   "length_share": 0.0,
+   "gain": 0.0
+  },
+  "gt": {
+   "regime": "ROUTE_CHEAP",
+   "med_gain": 6.583740234375,
+   "med_cheap_frac": 148.61531412687125,
+   "best_save": 9.339273312555601
+  }
+ },
+ {
+  "case": "FusionBench-sub1",
+  "pred": "ROUTE_CHEAP",
+  "true": "ROUTE_CHEAP",
+  "tool": {
+   "room": 54.063139762011744,
+   "vis": 0.5574226348239474,
+   "length_share": 69.8075599954812,
+   "gain": 0.0
+  },
+  "gt": {
+   "regime": "ROUTE_CHEAP",
+   "med_gain": 16.357165336608887,
+   "med_cheap_frac": 108.7422144272345,
+   "best_save": 3.884533830566626
+  }
+ },
+ {
+  "case": "FusionBench-sub2",
+  "pred": "ROUTE_CHEAP",
+  "true": "ROUTE_CHEAP",
+  "tool": {
+   "room": 27.775469499579756,
+   "vis": 0.5694232596371632,
+   "length_share": 0.0,
+   "gain": 0.0
+  },
+  "gt": {
+   "regime": "ROUTE_CHEAP",
+   "med_gain": 6.259571075439453,
+   "med_cheap_frac": 156.17774426080365,
+   "best_save": 3.0266401595356016
+  }
+ },
+ {
+  "case": "FusionBench-sub3",
+  "pred": "ROUTE_CHEAP",
+  "true": "ROUTE_CHEAP",
+  "tool": {
+   "room": 39.20760541720547,
+   "vis": 0.5574938276417358,
+   "length_share": 58.852063744553654,
+   "gain": 0.0
+  },
+  "gt": {
+   "regime": "ROUTE_CHEAP",
+   "med_gain": 10.574592590332031,
+   "med_cheap_frac": 114.47865716580833,
+   "best_save": 7.211621894464615
+  }
+ },
+ {
+  "case": "FusionBench-sub4",
+  "pred": "ROUTE_CHEAP",
+  "true": "ROUTE_CHEAP",
+  "tool": {
+   "room": 37.50713235383289,
+   "vis": 0.5581987194149114,
+   "length_share": 74.78077272176505,
+   "gain": 0.0
+  },
+  "gt": {
+   "regime": "ROUTE_CHEAP",
+   "med_gain": 6.7092742919921875,
+   "med_cheap_frac": 123.0621979448319,
+   "best_save": 1.8661490376234169
+  }
+ }
+]

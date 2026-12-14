@@ -1,0 +1,24 @@
+F_knn_7b_s42|--backbone Qwen/Qwen2.5-7B --descriptor knn --split-seed 42 --bb-lr 1e-4
+F_knn_7b_s0|--backbone Qwen/Qwen2.5-7B --descriptor knn --split-seed 0 --bb-lr 1e-4
+F_knn_7b_s1|--backbone Qwen/Qwen2.5-7B --descriptor knn --split-seed 1 --bb-lr 1e-4
+F_knn_7b_s2|--backbone Qwen/Qwen2.5-7B --descriptor knn --split-seed 2 --bb-lr 1e-4
+F_knn_7b_s3|--backbone Qwen/Qwen2.5-7B --descriptor knn --split-seed 3 --bb-lr 1e-4
+F_knn_7b_s4|--backbone Qwen/Qwen2.5-7B --descriptor knn --split-seed 4 --bb-lr 1e-4
+K_E_rb_7b_s42|--pool RB --backbone Qwen/Qwen2.5-7B --descriptor owntask --split-seed 42 --bb-lr 1e-4
+K_E_rb_7b_s0|--pool RB --backbone Qwen/Qwen2.5-7B --descriptor owntask --split-seed 0 --bb-lr 1e-4
+K_E_rb_7b_s1|--pool RB --backbone Qwen/Qwen2.5-7B --descriptor owntask --split-seed 1 --bb-lr 1e-4
+K_E_rb_7b_s2|--pool RB --backbone Qwen/Qwen2.5-7B --descriptor owntask --split-seed 2 --bb-lr 1e-4
+K_E_rb_7b_s3|--pool RB --backbone Qwen/Qwen2.5-7B --descriptor owntask --split-seed 3 --bb-lr 1e-4
+K_E_rb_7b_s4|--pool RB --backbone Qwen/Qwen2.5-7B --descriptor owntask --split-seed 4 --bb-lr 1e-4
+H_cap_7b_s42_seed1|--backbone Qwen/Qwen2.5-7B --descriptor capability --split-seed 42 --seed 1 --bb-lr 1e-4
+H_cap_7b_s0_seed1|--backbone Qwen/Qwen2.5-7B --descriptor capability --split-seed 0 --seed 1 --bb-lr 1e-4
+H_cap_7b_s1_seed1|--backbone Qwen/Qwen2.5-7B --descriptor capability --split-seed 1 --seed 1 --bb-lr 1e-4
+H_cap_7b_s2_seed1|--backbone Qwen/Qwen2.5-7B --descriptor capability --split-seed 2 --seed 1 --bb-lr 1e-4
+H_cap_7b_s3_seed1|--backbone Qwen/Qwen2.5-7B --descriptor capability --split-seed 3 --seed 1 --bb-lr 1e-4
+H_cap_7b_s4_seed1|--backbone Qwen/Qwen2.5-7B --descriptor capability --split-seed 4 --seed 1 --bb-lr 1e-4
+H_cap_7b_s42_seed2|--backbone Qwen/Qwen2.5-7B --descriptor capability --split-seed 42 --seed 2 --bb-lr 1e-4
+H_cap_7b_s0_seed2|--backbone Qwen/Qwen2.5-7B --descriptor capability --split-seed 0 --seed 2 --bb-lr 1e-4
+H_cap_7b_s1_seed2|--backbone Qwen/Qwen2.5-7B --descriptor capability --split-seed 1 --seed 2 --bb-lr 1e-4
+H_cap_7b_s2_seed2|--backbone Qwen/Qwen2.5-7B --descriptor capability --split-seed 2 --seed 2 --bb-lr 1e-4
+H_cap_7b_s3_seed2|--backbone Qwen/Qwen2.5-7B --descriptor capability --split-seed 3 --seed 2 --bb-lr 1e-4
+H_cap_7b_s4_seed2|--backbone Qwen/Qwen2.5-7B --descriptor capability --split-seed 4 --seed 2 --bb-lr 1e-4

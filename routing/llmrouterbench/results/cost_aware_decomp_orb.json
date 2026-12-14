@@ -1,0 +1,55 @@
+{
+  "_doc": "ORB-mixed cost-aware Prop-1 decomposition; REALIZED-cost accounting only (8 clusters will not support a hull-share interval). Numbers quoted in the supplement's 'Third budget-sliced pool' paragraph.",
+  "pool": "ORB-mixed",
+  "n_models": 17,
+  "n_datasets": 8,
+  "n_test": 883,
+  "oracle_macro": 95.39599609375,
+  "headline_filter_gain_gt_1pp": {
+    "share_pct": 65.42367064059532,
+    "residual_pp": 3.3522233366966248,
+    "gain_pp": 9.749750435352325,
+    "length_share_pct": 13.42984938932548,
+    "n_cells": 40,
+    "n_lambdas": 40
+  },
+  "sensitivity_by_gain_filter": {
+    "0.5": {
+      "share_pct": 65.42367064059532,
+      "residual_pp": 3.3522233366966248,
+      "gain_pp": 9.749750435352325,
+      "length_share_pct": 13.42984938932548,
+      "n_cells": 40,
+      "n_lambdas": 40
+    },
+    "1.0": {
+      "share_pct": 65.42367064059532,
+      "residual_pp": 3.3522233366966248,
+      "gain_pp": 9.749750435352325,
+      "length_share_pct": 13.42984938932548,
+      "n_cells": 40,
+      "n_lambdas": 40
+    },
+    "2.0": {
+      "share_pct": 65.42367064059532,
+      "residual_pp": 3.3522233366966248,
+      "gain_pp": 9.749750435352325,
+      "length_share_pct": 13.42984938932548,
+      "n_cells": 40,
+      "n_lambdas": 40
+    }
+  },
+  "bootstrap": {
+    "B_effective": 2000,
+    "n_clusters": 8,
+    "share_ci95_pct": [
+      -12.051783318040023,
+      111.74638585361888
+    ],
+    "P_share_gt_50_pct": 59.9,
+    "residual_ci95_pp": [
+      -0.6121187098324299,
+      9.341261619701976
+    ]
+  }
+}

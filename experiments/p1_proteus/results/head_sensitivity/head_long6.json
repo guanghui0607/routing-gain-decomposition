@@ -1,0 +1,97 @@
+{
+ "name": "long6",
+ "args": {
+  "name": "long6",
+  "encoder": "microsoft/deberta-v3-small",
+  "truncate": "False",
+  "pooling": "mean",
+  "enc_lr": "2e-05",
+  "lr": "0.0003",
+  "epochs": "6",
+  "patience": "2",
+  "split_seed": "1001",
+  "seed": "0",
+  "out_dir": "/root/out_head"
+ },
+ "tokenization": {
+  "truncation": "none",
+  "max_chunk": 512,
+  "n_queries": 36497,
+  "n_chunked_queries": 145,
+  "max_chunks": 3,
+  "tok_p50": 177.0,
+  "tok_max": 1041
+ },
+ "stage1": [
+  {
+   "epoch": 0,
+   "val_bce": 0.5655443072319031
+  },
+  {
+   "epoch": 1,
+   "val_bce": 0.5597530007362366
+  },
+  {
+   "epoch": 2,
+   "val_bce": 0.568077027797699
+  },
+  {
+   "epoch": 3,
+   "val_bce": 0.5837343335151672
+  }
+ ],
+ "selected_val_bce": 0.5597530007362366,
+ "validation": {
+  "argmax_p_micro": 78.34307861328125,
+  "argmax_p_cost_per_1k": 2.7597698898815466,
+  "sweep_best_micro_at_le_0.40_per_1k": [
+   0.3358529151760479,
+   69.10303497314453
+  ],
+  "sweep_max_micro": [
+   2.7597698898815466,
+   78.34307861328125
+  ],
+  "reachable_bound_micro_raw": 80.4640121459961,
+  "reachable_models_per_query_raw": 1.320058458165875,
+  "reachable_bound_micro_minmax": 84.42729187011719,
+  "reachable_models_per_query_minmax": 2.259225429302156,
+  "within_task_auc": 0.6238881260368506,
+  "n_within_cells": 284,
+  "pooled_auc": 0.6560044382539977,
+  "query_oracle_micro": 90.86408233642578,
+  "best_single_micro": 77.86993408203125
+ },
+ "test": {
+  "argmax_p_micro": 78.37808990478516,
+  "argmax_p_cost_per_1k": 2.752625897790403,
+  "sweep_best_micro_at_le_0.40_per_1k": [
+   0.34398251888102993,
+   69.60273742675781
+  ],
+  "sweep_max_micro": [
+   2.752625897790403,
+   78.37808990478516
+  ],
+  "reachable_bound_micro_raw": 80.6018295288086,
+  "reachable_models_per_query_raw": 1.3187214611872147,
+  "reachable_bound_micro_minmax": 84.68858337402344,
+  "reachable_models_per_query_minmax": 2.2491324200913243,
+  "within_task_auc": 0.6232438580895332,
+  "n_within_cells": 301,
+  "pooled_auc": 0.6566949978664591,
+  "query_oracle_micro": 91.16712188720703,
+  "best_single_micro": 78.15433502197266
+ },
+ "reference": {
+  "paper_RB_accuracy": 90.1,
+  "paper_RB_cost_per_1k": 0.33,
+  "paper_RB_oracle": 91.4
+ },
+ "environment": {
+  "torch": "2.7.0+cu128",
+  "gpu": "NVIDIA L40S",
+  "platform": "Linux-6.8.0-1066-aws-x86_64-with-glibc2.35"
+ },
+ "wall_s": 548.9590728282928
+}

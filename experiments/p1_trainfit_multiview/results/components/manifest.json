@@ -1,0 +1,65 @@
+{
+  "row_order": "committed_train_then_committed_test",
+  "n_train": 8710,
+  "n_test": 3738,
+  "n_total": 12448,
+  "query_sha256": "d52cf22e91252e7a3aab3c6d160ed29c7536dc7f93b786a5f8c2cea1af96a7a4",
+  "components": {
+    "e5_mistral": {
+      "model": "intfloat/e5-mistral-7b-instruct",
+      "dim": 4096,
+      "max_length": 512,
+      "prompt": null,
+      "path": "e5_mistral.npy",
+      "l2_normalized": true
+    },
+    "bge_large": {
+      "model": "BAAI/bge-large-en-v1.5",
+      "dim": 1024,
+      "max_length": 512,
+      "prompt": null,
+      "path": "bge_large.npy",
+      "l2_normalized": true
+    },
+    "mini_lm": {
+      "model": "sentence-transformers/all-MiniLM-L6-v2",
+      "dim": 384,
+      "max_length": 256,
+      "prompt": null,
+      "path": "mini_lm.npy",
+      "l2_normalized": true
+    },
+    "mpnet_base": {
+      "model": "sentence-transformers/all-mpnet-base-v2",
+      "dim": 768,
+      "max_length": 512,
+      "prompt": null,
+      "path": "mpnet_base.npy",
+      "l2_normalized": true
+    },
+    "nomic_v1p5": {
+      "model": "nomic-ai/nomic-embed-text-v1.5",
+      "dim": 768,
+      "max_length": 512,
+      "prompt": "search_query: ",
+      "path": "nomic_v1p5.npy",
+      "l2_normalized": true
+    },
+    "bge_m3": {
+      "model": "BAAI/bge-m3",
+      "dim": 1024,
+      "max_length": 1024,
+      "prompt": null,
+      "path": "bge_m3.npy",
+      "l2_normalized": true
+    },
+    "ml_e5_large": {
+      "model": "intfloat/multilingual-e5-large-instruct",
+      "dim": 1024,
+      "max_length": 512,
+      "prompt": "Instruct: Given a query, retrieve relevant passages\nQuery: ",
+      "path": "ml_e5_large.npy",
+      "l2_normalized": true
+    }
+  }
+}

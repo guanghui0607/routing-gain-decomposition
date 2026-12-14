@@ -1,0 +1,39 @@
+S5.1 NUMBER VERIFICATION (re-run from canonical scripts, 2026-07-01)
+====================================================================
+
+(1) MLP OVERFIT  [router_diagnostics.py, official _score MACRO, partial-credit]
+  LLMRouterBench (M=13, Ntr=8710, Nte=3738):
+    best-single  train 65.83  test 65.11
+    MLP          train 72.29  test 65.95    <- paper 72.3 / 66.0  MATCH
+    ORACLE       train 86.09  test 84.71
+  RouterBench (M=11, Ntr=25240, Nte=10853):
+    best-single  train 79.27  test 79.39
+    MLP          train 84.17  test 75.09    <- paper 84.2 / 75.1  MATCH
+    ORACLE       train 93.86  test 93.93
+  => MLP overfits: beats best-single in-sample, collapses below OOS on RB
+     (75.1<79.4), ties on LRB (66.0~65.1). CONFIRMED.
+
+(2) PER-MODEL within-task AUC  [within_task_signal.py, train/test split, >=0.999]
+  LRB: within-task mean AUC 0.622 (n=116 cells, median 0.607)
+       across-task (global) mean AUC 0.795 (n=13)
+  => paper 0.622 / 0.795 (n=116).  MATCH EXACT.
+
+(3) realized within-task residual (router-taskpol)  [recomputed, 60-budget geomspace]
+  LRB: median +1.86pp, max +3.02pp
+  RB:  median +0.71pp, max +0.74pp
+  SUPERSEDED 2026-08-23: this item used an ad-hoc 60-budget geomspace grid. The
+  canonical grid is 40-point geomspace(1e-3,50); on it the LRB residual is
+  +1.712pp (drop_judged_decomp.json, LRB/all10/within). Use that value.
+
+(4) between-task share  [cost_aware_decomp.py, pre-repricing capture]
+  LRB 82% (median +10.1pp of gain), RB 95% (+13.7pp).
+  output-cost-blind oracle on same grid: also 82% (was mis-cited 84%, fixed).
+  SUPERSEDED 2026-08-23: the 82% predates the per-group cost repricing of per-task
+  policies to lambda*(D*n_d/N) (see bootstrap_share_ci_results.txt, note at the
+  end).  Canonical: LRB gain +11.641pp, between +10.077pp, share 86.56%, within
+  +1.712pp, oracle room +18.360pp; RB share 95%.  Authority is
+  drop_judged_decomp.json, NOT this file.  tab:costdecomp prints 86%/95%.
+
+NOTE: ad-hoc reimplementations give close-but-inexact numbers due to different
+methodology (cross-fit-in-train vs train/test-split; >0.5 vs >=0.999; MLP arch).
+The paper's numbers are the CANONICAL-script values and reproduce exactly.

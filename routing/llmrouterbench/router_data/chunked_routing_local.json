@@ -1,0 +1,295 @@
+{
+  "_disclosure": "K-means fit on 70% of TEST embeddings (leakage). Absolute macro accuracy is inflated vs the 5-seed 68.38% baseline. Only the relative delta between routing modes is trustworthy \u2014 all three modes use the exact same fit.",
+  "config": {
+    "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+    "fit_frac": 0.7,
+    "n_fit": 2612,
+    "n_eval": 1126,
+    "k_clusters": 60,
+    "seed": 42,
+    "chunk_threshold_tok": 512,
+    "chunk_tok": 512,
+    "overlap": 64,
+    "n_chunked_queries": 139,
+    "total_chunks": 2122
+  },
+  "single_chunk": {
+    "macro": 64.43757331992627,
+    "total_cost": 41.17577901,
+    "buckets": {
+      "<=512": {
+        "n": 985,
+        "acc": 62.03045685279188,
+        "cost": 27.82878323
+      },
+      "512-1024": {
+        "n": 72,
+        "acc": 65.27777777777779,
+        "cost": 6.45086164
+      },
+      "1024-2048": {
+        "n": 16,
+        "acc": 59.375,
+        "cost": 1.1595672
+      },
+      ">2048": {
+        "n": 53,
+        "acc": 34.90566037735849,
+        "cost": 5.73656694
+      }
+    },
+    "picks": {
+      "claude-sonnet-4": 52,
+      "deepseek-r1-0528": 49,
+      "deepseek-v3-0324": 0,
+      "deepseek-v3.1-terminus": 33,
+      "gemini-2.5-flash": 48,
+      "gemini-2.5-pro": 358,
+      "glm-4.6": 51,
+      "gpt-5": 282,
+      "gpt-5-chat": 0,
+      "intern-s1": 20,
+      "kimi-k2-0905": 0,
+      "qwen3-235b-a22b-2507": 195,
+      "qwen3-235b-a22b-thinking-2507": 38
+    },
+    "dataset_breakdown": {
+      "aime": {
+        "n": 6,
+        "acc": 83.33333333333334,
+        "cost": 0.09841653
+      },
+      "arenahard": {
+        "n": 68,
+        "acc": 82.35294117647058,
+        "cost": 1.27683937
+      },
+      "gpqa": {
+        "n": 18,
+        "acc": 83.33333333333334,
+        "cost": 1.15021637
+      },
+      "hle": {
+        "n": 195,
+        "acc": 21.53846153846154,
+        "cost": 11.8192206
+      },
+      "livecodebench": {
+        "n": 96,
+        "acc": 83.33333333333334,
+        "cost": 7.4695415
+      },
+      "livemathbench": {
+        "n": 12,
+        "acc": 66.66666666666666,
+        "cost": 0.41193617000000005
+      },
+      "mmlupro": {
+        "n": 270,
+        "acc": 85.18518518518519,
+        "cost": 4.23264646
+      },
+      "simpleqa": {
+        "n": 390,
+        "acc": 56.92307692307692,
+        "cost": 2.00342572
+      },
+      "swe-bench": {
+        "n": 45,
+        "acc": 35.55555555555556,
+        "cost": 5.50217829
+      },
+      "tau2": {
+        "n": 26,
+        "acc": 46.15384615384615,
+        "cost": 7.211358
+      }
+    }
+  },
+  "mean_pool": {
+    "macro": 65.25968870454165,
+    "total_cost": 40.42432149,
+    "buckets": {
+      "<=512": {
+        "n": 985,
+        "acc": 62.03045685279188,
+        "cost": 27.82878323
+      },
+      "512-1024": {
+        "n": 72,
+        "acc": 66.66666666666666,
+        "cost": 6.09488462
+      },
+      "1024-2048": {
+        "n": 16,
+        "acc": 65.625,
+        "cost": 1.0147358
+      },
+      ">2048": {
+        "n": 53,
+        "acc": 40.56603773584906,
+        "cost": 5.48591784
+      }
+    },
+    "picks": {
+      "claude-sonnet-4": 48,
+      "deepseek-r1-0528": 51,
+      "deepseek-v3-0324": 0,
+      "deepseek-v3.1-terminus": 33,
+      "gemini-2.5-flash": 47,
+      "gemini-2.5-pro": 359,
+      "glm-4.6": 50,
+      "gpt-5": 284,
+      "gpt-5-chat": 0,
+      "intern-s1": 19,
+      "kimi-k2-0905": 1,
+      "qwen3-235b-a22b-2507": 195,
+      "qwen3-235b-a22b-thinking-2507": 39
+    },
+    "dataset_breakdown": {
+      "aime": {
+        "n": 6,
+        "acc": 83.33333333333334,
+        "cost": 0.09841653
+      },
+      "arenahard": {
+        "n": 68,
+        "acc": 82.35294117647058,
+        "cost": 1.32005382
+      },
+      "gpqa": {
+        "n": 18,
+        "acc": 83.33333333333334,
+        "cost": 1.15021637
+      },
+      "hle": {
+        "n": 195,
+        "acc": 22.05128205128205,
+        "cost": 11.7711848
+      },
+      "livecodebench": {
+        "n": 96,
+        "acc": 84.375,
+        "cost": 6.8818592
+      },
+      "livemathbench": {
+        "n": 12,
+        "acc": 66.66666666666666,
+        "cost": 0.41193617000000005
+      },
+      "mmlupro": {
+        "n": 270,
+        "acc": 85.18518518518519,
+        "cost": 4.39920614
+      },
+      "simpleqa": {
+        "n": 390,
+        "acc": 56.92307692307692,
+        "cost": 2.00342572
+      },
+      "swe-bench": {
+        "n": 45,
+        "acc": 42.22222222222222,
+        "cost": 5.17666474
+      },
+      "tau2": {
+        "n": 26,
+        "acc": 46.15384615384615,
+        "cost": 7.211358
+      }
+    }
+  },
+  "max_pool": {
+    "macro": 63.10263742249036,
+    "total_cost": 37.86055954,
+    "buckets": {
+      "<=512": {
+        "n": 985,
+        "acc": 62.03045685279188,
+        "cost": 27.82878323
+      },
+      "512-1024": {
+        "n": 72,
+        "acc": 65.27777777777779,
+        "cost": 5.75811836
+      },
+      "1024-2048": {
+        "n": 16,
+        "acc": 59.375,
+        "cost": 0.9986423
+      },
+      ">2048": {
+        "n": 53,
+        "acc": 25.471698113207548,
+        "cost": 3.27501565
+      }
+    },
+    "picks": {
+      "claude-sonnet-4": 35,
+      "deepseek-r1-0528": 49,
+      "deepseek-v3-0324": 0,
+      "deepseek-v3.1-terminus": 37,
+      "gemini-2.5-flash": 48,
+      "gemini-2.5-pro": 342,
+      "glm-4.6": 53,
+      "gpt-5": 286,
+      "gpt-5-chat": 0,
+      "intern-s1": 20,
+      "kimi-k2-0905": 0,
+      "qwen3-235b-a22b-2507": 195,
+      "qwen3-235b-a22b-thinking-2507": 61
+    },
+    "dataset_breakdown": {
+      "aime": {
+        "n": 6,
+        "acc": 83.33333333333334,
+        "cost": 0.09841653
+      },
+      "arenahard": {
+        "n": 68,
+        "acc": 82.35294117647058,
+        "cost": 1.27683937
+      },
+      "gpqa": {
+        "n": 18,
+        "acc": 83.33333333333334,
+        "cost": 1.15021637
+      },
+      "hle": {
+        "n": 195,
+        "acc": 22.564102564102566,
+        "cost": 11.53061422
+      },
+      "livecodebench": {
+        "n": 96,
+        "acc": 82.29166666666666,
+        "cost": 6.90566925
+      },
+      "livemathbench": {
+        "n": 12,
+        "acc": 66.66666666666666,
+        "cost": 0.41193617000000005
+      },
+      "mmlupro": {
+        "n": 270,
+        "acc": 85.18518518518519,
+        "cost": 4.23264646
+      },
+      "simpleqa": {
+        "n": 390,
+        "acc": 56.92307692307692,
+        "cost": 2.00342572
+      },
+      "swe-bench": {
+        "n": 45,
+        "acc": 22.22222222222222,
+        "cost": 3.03943745
+      },
+      "tau2": {
+        "n": 26,
+        "acc": 46.15384615384615,
+        "cost": 7.211358
+      }
+    }
+  }
+}

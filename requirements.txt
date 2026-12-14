@@ -1,0 +1,32 @@
+# Environment for the CPU-only reproduction path (reproduce/run_all.sh).
+#
+# Honest scope of these pins: the only version dependence we have *measured* is
+# scikit-learn's, and it is load-bearing -- K-means differs across minor
+# versions, and the Avengers-Pro fidelity anchor (68.61 AvgAcc) reproduces under
+# 1.5.x while other minors land ~1pp lower (67.4x). That one is pinned tightly.
+# The remaining pins are lower bounds at the API level: the original runs did not
+# stamp their exact versions, so quoting a tighter pin would assert something we
+# did not record. Decomposition/MI numbers are insensitive to these within the
+# ranges below (embedding regeneration drifts to mean cosine 0.97 across
+# sentence-transformers/torch versions and hardware without moving the reported
+# figures -- see DATA.md).
+#
+#   python3 -m venv .venv && . .venv/bin/activate
+#   pip install -r requirements.txt
+
+# Python 3.11+ (3.13 tested).
+
+scikit-learn>=1.5,<1.6   # tight: K-means version-sensitivity, see REPRODUCE.md
+numpy>=1.26
+scipy>=1.11
+pandas>=2.1
+pyarrow>=15.0
+
+# Only the truncation / neural-decoder / fine-tuning scripts need these; the
+# CPU-only path in run_all.sh does not import them.
+torch>=2.1
+transformers>=4.44
+sentence-transformers>=3.0
+
+# Only the Bedrock experiments (verify/, routers/llm_as_router.py) need this.
+boto3>=1.34

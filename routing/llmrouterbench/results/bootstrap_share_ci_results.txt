@@ -1,0 +1,51 @@
+===== LRB: dataset-clustered bootstrap (B=2000, 10 clusters) =====
+  between-task share  : point 86%  median 84%  95% CI [37%, 103%]
+  within-task residual: point +1.7pp median +1.6pp 95% CI [-0.2, +4.1]pp
+  P(share > 50%)      : 94.8%   P(residual < 3pp): 87.0%
+  filter sensitivity (point estimates, full data):
+    gain>0.5pp: share 86%  residual +1.7pp  (n=40/40 cells)
+    gain>1.0pp: share 86%  residual +1.7pp  (n=40/40 cells)
+    gain>2.0pp: share 86%  residual +1.7pp  (n=40/40 cells)
+===== RB: dataset-clustered bootstrap (B=2000, 67 clusters) =====
+  between-task share  : point 95%  median 95%  95% CI [87%, 101%]
+  within-task residual: point +0.7pp median +0.7pp 95% CI [-0.2, +1.9]pp
+  P(share > 50%)      : 100.0%   P(residual < 3pp): 99.9%
+  filter sensitivity (point estimates, full data):
+    gain>0.5pp: share 95%  residual +0.7pp  (n=40/40 cells)
+    gain>1.0pp: share 95%  residual +0.7pp  (n=40/40 cells)
+    gain>2.0pp: share 95%  residual +0.7pp  (n=40/40 cells)
+
+====================================================================
+INTERPRETATION (W2: no uncertainty on the 86/95% shares)
+====================================================================
+Dataset-clustered percentile bootstrap (B=2000; resample datasets, the
+macro-averaging unit; train-side task-policy selection held fixed; full
+canonical pipeline incl. cost-matched best-single and gain>1pp cell
+inclusion recomputed per replicate).
+
+This is the REALIZED-COST accounting, which the paper reports as a
+sensitivity analysis (supplement App. B). The main text's headline is the
+fixed-budget HULL accounting; its intervals come from
+decomp/hull_share_bootstrap_ci.py (LRB residual +1.6 [-0.5,+3.3], share
+64% [19,112]%; RB residual +0.3 [-4.0,+0.9], share 82% [53,264]%).
+
+HONEST READING:
+- RB is tight on both statistics (67 clusters): share [87%,101%],
+  residual [-0.2,+1.9]pp.
+- LRB's share RATIO is cluster-limited (only 10 datasets): CI [37%,103%].
+  The wide interval comes from the DENOMINATOR (router gain shrinks on
+  some resamples), not from the residual blowing up: the ABSOLUTE
+  within-task residual is tight, [-0.2,+4.1]pp (median +1.6pp), and
+  P(share>50%)=94.8%, P(residual<3pp)=87%.
+- The filter-sensitivity block shows the "non-trivial budget" (gain>1pp)
+  threshold is not a researcher degree of freedom: all 40 lambda cells
+  pass even at a 2pp bar, and the point estimates are identical at
+  0.5/1/2pp.
+=> The robust, cluster-safe statement is the ABSOLUTE one: the realized
+   within-task residual is small (~2pp, CI [-0.2,+4.1]pp) under dataset
+   resampling; the ratio form (86%) is a point summary whose CI is wide
+   on LRB purely due to 10 clusters. Report both; lead with the residual.
+
+Source: decomp/bootstrap_share_ci.py (seed 42, B=2000). Regenerated after
+the per-group cost repricing of per-task policies to lambda*(D*n_d/N);
+the earlier capture predated it and read 82% / +1.9pp [+0.1,+4.2].

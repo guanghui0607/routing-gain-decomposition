@@ -1,0 +1,37 @@
+COMPUTED length rule on LLMRouterBench performance-oriented pool
+= OpenRouterBench-small (20 models incl Qwen3-8B, 15 datasets, seed42 30% split).
+CANONICAL TOKEN-LENGTH bins (MiniLM tokenizer), Q=5 quintiles, per-bin train-argmax.
+========================================================================
+CORRECTION: an earlier run used CHARACTER length as a proxy and wrongly found the
+length rule == best-single on every bin/dataset. With correct TOKEN length, bin 2's
+winner is NVIDIA-Nemotron-Nano (67.23) not Qwen3-8B (65.95) -- so length routes to a
+DIFFERENT model on some queries and is NOT identical to best-single.
+
+per-bin train winner (token length): [Qwen3-8B, Qwen3-8B, NVIDIA-Nemotron-Nano, Qwen3-8B, Qwen3-8B]
+best-single (overall): Qwen3-8B
+
+per-dataset (LENGTH | BEST-SINGLE | diff):
+ AIME 77.8|77.8|+0.0   M500 94.0|92.7|+1.3   MBen 95.6|97.8|-2.2   MBPP 52.6|52.6|+0.0
+ HE   46.0|58.0|-12.0  LCB  64.7|64.7|+0.0   KOR  54.7|54.1|+0.5   K&K  73.9|80.6|-6.6
+ BBH  87.0|84.6|+2.5   MP   69.8|68.4|+1.3   GPQA 56.7|61.7|-5.0   FQA  73.6|73.6|+0.0
+ MQA  77.5|78.3|-0.8   Emo  34.8|34.8|+0.0   MELD 55.4|55.4|+0.0
+MACRO: LENGTH 67.6 | BEST-SINGLE 69.0 | diff -1.40
+
+FINDING: on this single-model-dominated pool the length rule differs from best-single
+on 9/15 datasets and macro-UNDERPERFORMS it (67.6 < 69.0): the bin-2 Nemotron pick
+loses more than it gains. So "length ~ best-single" here is APPROXIMATE (within ~1.4pp
+macro), NOT exact -- and length does not beat best-single when one model dominates,
+consistent with the paper's point that a trained router is needed to recover the
+2-4pp that remain.
+
+========================================================================
+!!! DISCREPANCY WITH PAPER tab:lrbperf — NEEDS AUTHOR ADJUDICATION !!!
+The paper (main_aaai_supplement tab:lrbperf paragraph) claims Qwen3-8B is
+"most accurate in EVERY length quintile ... collapses EXACTLY onto best-single".
+This committed-data computation (OpenRouterBench-small, token-length bins)
+CONTRADICTS that: bin 2 -> NVIDIA-Nemotron-Nano, and length macro 67.6 != 68.0/69.0.
+Possible causes: (a) paper's tab:lrbperf ran on a different data snapshot/bin
+construction than the committed OpenRouterBench-small; (b) the paper's "exact
+collapse / wins every bin" claim is overstated. Do NOT edit the paper to match
+this number without resolving which data/construction the paper's tab:lrbperf
+actually used. FLAGGED for the author.

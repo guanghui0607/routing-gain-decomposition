@@ -1,0 +1,6 @@
+G6_cap_14b_s0|--backbone Qwen/Qwen2.5-14B --descriptor capability --split-seed 0 --bb-lr 1e-4 --max-epochs 6 --tag-suffix _ep6
+G6_cap_14b_s1|--backbone Qwen/Qwen2.5-14B --descriptor capability --split-seed 1 --bb-lr 1e-4 --max-epochs 6 --tag-suffix _ep6
+G6_cap_14b_s2|--backbone Qwen/Qwen2.5-14B --descriptor capability --split-seed 2 --bb-lr 1e-4 --max-epochs 6 --tag-suffix _ep6
+G6_cap_14b_s3|--backbone Qwen/Qwen2.5-14B --descriptor capability --split-seed 3 --bb-lr 1e-4 --max-epochs 6 --tag-suffix _ep6
+G6_cap_14b_s4|--backbone Qwen/Qwen2.5-14B --descriptor capability --split-seed 4 --bb-lr 1e-4 --max-epochs 6 --tag-suffix _ep6
+G6_cap_14b_s42|--backbone Qwen/Qwen2.5-14B --descriptor capability --split-seed 42 --bb-lr 1e-4 --max-epochs 6 --tag-suffix _ep6

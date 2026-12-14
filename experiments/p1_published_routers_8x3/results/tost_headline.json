@@ -1,0 +1,58 @@
+{
+ "LRB": {
+  "mean": 0.0033,
+  "se": 0.4997,
+  "ci90": [
+   -0.94,
+   0.95
+  ],
+  "delta_star": 0.95,
+  "mde80": 1.39,
+  "tost_1pp": true
+ },
+ "RB": {
+  "mean": -0.167,
+  "se": 0.0888,
+  "ci90": [
+   -0.34,
+   0.0
+  ],
+  "delta_star": 0.34,
+  "mde80": 0.25,
+  "tost_1pp": true
+ },
+ "FusionBench": {
+  "mean": -2.25,
+  "se": 0.376,
+  "ci90": [
+   -2.96,
+   -1.54
+  ],
+  "delta_star": 2.96,
+  "mde80": 1.05,
+  "tost_1pp": false
+ },
+ "SPROUT": {
+  "mean": -0.59,
+  "se": 0.33,
+  "ci90": [
+   -1.22,
+   0.04
+  ],
+  "delta_star": 1.22,
+  "mde80": 0.92,
+  "tost_1pp": false
+ },
+ "ORBF": {
+  "mean": -0.466,
+  "se": 0.18,
+  "ci90": [
+   -0.81,
+   -0.12
+  ],
+  "delta_star": 0.81,
+  "mde80": 0.5,
+  "tost_1pp": true
+ },
+ "note": "TOST on the Nadeau-Bengio corrected SE, t_7; delta_star = larger |end| of the 90% interval; MDE80=(t.95+t.80)*SE"
+}

@@ -1,0 +1,3 @@
+G_cap_14b_s42_lr1e-4|--backbone Qwen/Qwen2.5-14B --descriptor capability --split-seed 42 --bb-lr 1e-4
+G_cap_14b_s42_lr5e-5|--backbone Qwen/Qwen2.5-14B --descriptor capability --split-seed 42 --bb-lr 5e-5
+G_cap_14b_s42_lr2e-4|--backbone Qwen/Qwen2.5-14B --descriptor capability --split-seed 42 --bb-lr 2e-4

@@ -1,0 +1,13 @@
+date_utc=2026-09-02T03:07:28Z
+NVIDIA L4, 580.173.02, 23034 MiB
+torch 2.7.0+cu128
+transformers 4.55.4
+sentence_transformers 5.1.0
+sklearn 1.8.0
+numpy 2.4.4
+/opt/hf_cache/hub/models--BAAI--bge-large-en-v1.5/snapshots/d4aa6901d3a41ba39fb536a557fa166f842b0e09/1_Pooling
+/opt/hf_cache/hub/models--BAAI--bge-m3/snapshots/5617a9f61b028005a4858fdac845db406aefb181/1_Pooling
+/opt/hf_cache/hub/models--intfloat--multilingual-e5-large-instruct/snapshots/274baa43b0e13e37fafa6428dbc7938e62e5c439/1_Pooling
+/opt/hf_cache/hub/models--nomic-ai--nomic-embed-text-v1.5/snapshots/e9b6763023c676ca8431644204f50c2b100d9aab/1_Pooling
+/opt/hf_cache/hub/models--sentence-transformers--all-MiniLM-L6-v2/snapshots/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/1_Pooling
+/opt/hf_cache/hub/models--sentence-transformers--all-mpnet-base-v2/snapshots/e8c3b32edf5434bc2275fc9bab85f82640a19130/1_Pooling

@@ -1,0 +1,18 @@
+
+===== LRB: clean-protocol + bootstrap 95% CI on eval half =====
+   budget  gap pp (mean)             95% CI  verdict
+    <=$10          +0.11 [-1.53,+1.74]      tie
+    <=$20          -0.44 [-2.63,+0.00]      tie
+    <=$50          -0.60 [-3.62,+1.48]      tie
+   <=$100          +0.16 [-0.32,+0.82]      tie
+      unc          +0.16 [-0.31,+0.86]      tie
+  SIG = 95% CI excludes 0; tie = straddles 0 (saturation, selection-clean).
+
+===== RB: clean-protocol + bootstrap 95% CI on eval half =====
+   budget  gap pp (mean)             95% CI  verdict
+     <=$1          +1.52 [+0.14,+3.06]      SIG
+     <=$2          -0.10 [-0.73,+0.36]      tie
+     <=$5          -0.10 [-0.72,+0.40]      tie
+    <=$10          -0.11 [-0.75,+0.38]      tie
+      unc          -0.10 [-0.87,+0.35]      tie
+  SIG = 95% CI excludes 0; tie = straddles 0 (saturation, selection-clean).

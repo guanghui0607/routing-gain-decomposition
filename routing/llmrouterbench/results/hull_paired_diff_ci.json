@@ -1,0 +1,64 @@
+{
+  "clustering": "dataset",
+  "statistic": "median over budgets of (TASKPOL-BS) - (RTR-TASKPOL)",
+  "records": [
+    {
+      "pool": "LRB",
+      "B": 2000,
+      "B_valid": 2000,
+      "n_clusters": 10,
+      "seed": 42,
+      "tier_value_pp": {
+        "point": 3.1033652895150396
+      },
+      "residual_pp": {
+        "point": 1.582550048828125
+      },
+      "paired_diff_pp": {
+        "point": 1.4481959329889733,
+        "ci95": [
+          -2.01823297304056,
+          6.090964538302244
+        ],
+        "ci90": [
+          -1.4916615626242975,
+          5.507157625878223
+        ],
+        "one_sided_95_lower": -1.4916615626242975,
+        "p_gt_0": 0.7935
+      },
+      "frac_budgets_tv_gt_resid": {
+        "point": 0.7741935483870968
+      }
+    },
+    {
+      "pool": "RB",
+      "B": 2000,
+      "B_valid": 1998,
+      "n_clusters": 67,
+      "seed": 42,
+      "tier_value_pp": {
+        "point": 1.5077378215818271
+      },
+      "residual_pp": {
+        "point": 0.32866851593792035
+      },
+      "paired_diff_pp": {
+        "point": 1.1790693056439068,
+        "ci95": [
+          0.09733334332520943,
+          11.490319282802343
+        ],
+        "ci90": [
+          0.34713548420950824,
+          10.088310029947346
+        ],
+        "one_sided_95_lower": 0.34713548420950824,
+        "p_gt_0": 0.982982982982983
+      },
+      "frac_budgets_tv_gt_resid": {
+        "point": 1.0
+      }
+    }
+  ]
+}

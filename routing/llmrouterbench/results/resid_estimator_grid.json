@@ -1,0 +1,44 @@
+{
+  "statistic": "within-task residual RTR - TASKPOL, pp",
+  "note": "on a balanced grid the crossed-RE grand mean equals the plain mean over budgets; only the interval differs",
+  "records": [
+    {
+      "pool": "LRB",
+      "realized": {
+        "n_budgets": 40,
+        "n_datasets": 10,
+        "median_over_budgets": 1.7120544910430908,
+        "mean_over_budgets": 1.2260336875915527,
+        "crossed_re_grand_mean": 1.2260336875915527,
+        "min": -2.152348756790161,
+        "max": 2.3814964294433594
+      },
+      "hull": {
+        "n_points": 31,
+        "median_over_budgets": 1.582550048828125,
+        "mean_over_budgets": 1.258890487087182,
+        "min": -2.0469123731405148,
+        "max": 2.4236114469730268
+      }
+    },
+    {
+      "pool": "RB",
+      "realized": {
+        "n_budgets": 40,
+        "n_datasets": 67,
+        "median_over_budgets": 0.7288252711296082,
+        "mean_over_budgets": 0.47731131315231323,
+        "crossed_re_grand_mean": 0.47731131315231323,
+        "min": -6.5980072021484375,
+        "max": 1.0238800048828125
+      },
+      "hull": {
+        "n_points": 17,
+        "median_over_budgets": 0.32866852968581384,
+        "mean_over_budgets": -0.36265514013719685,
+        "min": -4.555000865363098,
+        "max": 0.40117431822160654
+      }
+    }
+  ]
+}

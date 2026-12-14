@@ -1,0 +1,62 @@
+{
+ "pool": "RB",
+ "router": "carrot",
+ "variants": {
+  "carrot_knn": {
+   "lambda0_macro_mean": 79.34001460671425,
+   "aggregate_router_gain_ge_1pp": {
+    "mean": -0.3562784316679064,
+    "median": -0.3204263232011151,
+    "split_sd": 0.1474057251667673,
+    "range": [
+     -0.6719214423652602,
+     -0.19807808757389012
+    ],
+    "bootstrap_95_ci_for_mean": [
+     -0.46069753264683977,
+     -0.2724218398218712
+    ],
+    "t_95_ci_for_mean": [
+     -0.47951270187532313,
+     -0.23304416146048967
+    ]
+   },
+   "aggregate_all_budgets": {
+    "mean": -0.3562784316679064,
+    "median": -0.3204263232011151,
+    "split_sd": 0.1474057251667673,
+    "range": [
+     -0.6719214423652602,
+     -0.19807808757389012
+    ],
+    "bootstrap_95_ci_for_mean": [
+     -0.46165771125307575,
+     -0.2725462635626803
+    ],
+    "t_95_ci_for_mean": [
+     -0.47951270187532313,
+     -0.23304416146048967
+    ]
+   },
+   "per_split": null,
+   "task_prediction_micro_mean": 0.8992834761773107
+  }
+ },
+ "split_seeds": [
+  1001,
+  1002,
+  1003,
+  1004,
+  1005,
+  1006,
+  1007,
+  1008
+ ],
+ "seeds": 1,
+ "fit_seconds": 707.3610291481018,
+ "runtime": {
+  "python": "3.11.17",
+  "numpy": "2.4.6"
+ },
+ "adapter_notes": "carrot_knn: CARROT's kNN accuracy estimator (official repo somerstep/CARROT @ 3e6acff, train_and_infer.py train_knn(task='regression')): one multi-output sklearn KNeighborsRegressor, metric='cosine', weights='uniform' (sklearn default; CARROT does not set it), k tuned over [2**i for i in 1..9] = 2..512 by 5-fold CV with scoring='r2' on the split's training rows only, refit on all training rows. Target = per-model score matrix (fractional LRB scores kept as-is, as CARROT regresses raw scores). Features = pool-default MiniLM-384, L2-normalized (CARROT's paper uses text-embedding-3-small; 'carrot-knn-sbert' uses MiniLM-L12). CV fold order: CARROT calls cross_val_score(cv=5) = unshuffled KFold on rows that train_test_split has already shuffled; our training rows arrive sorted by index (grouped by task), so we use KFold(5, shuffle=True, random_state=split_seed), which reproduces CARROT's effective random folds instead of task-blocked folds. Output = the estimated ACCURACY per model only. CARROT's router argmaxes (1-mu)*acc_hat - mu*cost_hat; its kNN also estimates per-query cost (RouterBench: standardized $ cost; SPROUT: output tokens). Our pools price each model at a per-model constant (ctx['costs']), so no cost estimator is fitted and the shared hull lambda grid prices cost (equivalent to CARROT's own route_routerbench static-average-cost rule). The RoBERTa variant (carrot-roberta) is not run: it needs text fine-tuning of roberta-base."
+}

@@ -1,0 +1,9 @@
+bge-m3 same-encoder truncation control: N=12448 tasks=10 frac>256tok=30.5%
+encoding FULL ...
+encoding FIRST-256-tok ...
+
+       arm     est  within%  between%
+      full  linear     2.7%     94.0%
+      full     kNN     0.0%     81.6%
+  trunc256  linear     2.6%     93.8%
+  trunc256     kNN     0.0%     84.0%

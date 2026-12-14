@@ -1,0 +1,93 @@
+{
+ "name": "debertabase",
+ "args": {
+  "name": "debertabase",
+  "encoder": "microsoft/deberta-v3-base",
+  "truncate": "False",
+  "pooling": "mean",
+  "enc_lr": "2e-05",
+  "lr": "0.0003",
+  "epochs": "3",
+  "patience": "1",
+  "split_seed": "1001",
+  "seed": "0",
+  "out_dir": "/root/out_head2"
+ },
+ "tokenization": {
+  "truncation": "none",
+  "max_chunk": 512,
+  "n_queries": 36497,
+  "n_chunked_queries": 141,
+  "max_chunks": 3,
+  "tok_p50": 177.0,
+  "tok_max": 1027
+ },
+ "stage1": [
+  {
+   "epoch": 0,
+   "val_bce": 0.5663818717002869
+  },
+  {
+   "epoch": 1,
+   "val_bce": 0.564357578754425
+  },
+  {
+   "epoch": 2,
+   "val_bce": 0.5669797658920288
+  }
+ ],
+ "selected_val_bce": 0.564357578754425,
+ "validation": {
+  "argmax_p_micro": 78.15309143066406,
+  "argmax_p_cost_per_1k": 2.499623135126366,
+  "sweep_best_micro_at_le_0.40_per_1k": [
+   0.288084272626597,
+   68.77328491210938
+  ],
+  "sweep_max_micro": [
+   2.499623135126366,
+   78.15309143066406
+  ],
+  "reachable_bound_micro_raw": 80.1854248046875,
+  "reachable_models_per_query_raw": 1.2857142857142858,
+  "reachable_bound_micro_minmax": 84.40171813964844,
+  "reachable_models_per_query_minmax": 2.2820606503470953,
+  "within_task_auc": 0.624680623878363,
+  "n_within_cells": 284,
+  "pooled_auc": 0.6635940370403235,
+  "query_oracle_micro": 90.86408233642578,
+  "best_single_micro": 77.86993408203125
+ },
+ "test": {
+  "argmax_p_micro": 78.0831069946289,
+  "argmax_p_cost_per_1k": 2.511163434360844,
+  "sweep_best_micro_at_le_0.40_per_1k": [
+   0.3132787825591271,
+   69.39908599853516
+  ],
+  "sweep_max_micro": [
+   2.511163434360844,
+   78.0831069946289
+  ],
+  "reachable_bound_micro_raw": 80.21826934814453,
+  "reachable_models_per_query_raw": 1.2812785388127854,
+  "reachable_bound_micro_minmax": 84.855712890625,
+  "reachable_models_per_query_minmax": 2.27324200913242,
+  "within_task_auc": 0.6247240203783189,
+  "n_within_cells": 301,
+  "pooled_auc": 0.6648805131414126,
+  "query_oracle_micro": 91.16712188720703,
+  "best_single_micro": 78.15433502197266
+ },
+ "reference": {
+  "paper_RB_accuracy": 90.1,
+  "paper_RB_cost_per_1k": 0.33,
+  "paper_RB_oracle": 91.4
+ },
+ "environment": {
+  "torch": "2.7.0+cu128",
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "platform": "Linux-6.8.0-1066-aws-x86_64-with-glibc2.35"
+ },
+ "wall_s": 401.18973326683044
+}

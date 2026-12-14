@@ -1,0 +1,278 @@
+{
+ "protocol": {
+  "pool": "ORBF_native",
+  "draws": 8,
+  "split_seeds": [
+   1001,
+   1002,
+   1003,
+   1004,
+   1005,
+   1006,
+   1007,
+   1008
+  ],
+  "train_fraction": 0.6998751755344047,
+  "stratification": "native_dataset",
+  "features": "routing_artifacts/ORBF_minilm_384d.npy",
+  "router_feature": "raw_minilm384",
+  "feature_transform": "l2_normalized",
+  "routers": {
+   "avengers": {
+    "kmeans_clusters": 60,
+    "seeds": [
+     0,
+     1,
+     2
+    ],
+    "score": "nearest-cluster train-mean correctness"
+   },
+   "prox": {
+    "k": 200,
+    "inv_tau": 2.0,
+    "seeds": [
+     0
+    ]
+   },
+   "shnitzer": {
+    "k": 5,
+    "metric": "cosine",
+    "seeds": [
+     0
+    ]
+   },
+   "ridge": {
+    "alphas": [
+     1.0,
+     10.0,
+     100.0,
+     1000.0
+    ],
+    "per": "out-of-split predicted task",
+    "seeds": [
+     0
+    ]
+   }
+  },
+  "fit": "training rows only, per redraw",
+  "comparator": "predicted_task_hull.py with --prediction-root (unchanged code path)"
+ },
+ "runtime": {
+  "python": "3.11.15",
+  "platform": "Linux-6.1.180-225.360.amzn2023.x86_64-x86_64-with-glibc2.34",
+  "numpy": "2.4.6"
+ },
+ "pool": {
+  "N": 12818,
+  "M": 13,
+  "D": 12
+ },
+ "routers": {
+  "ridge": {
+   "n_seeds": 1,
+   "prediction_dir": "experiments/p1_published_routers_8x3/results/ORBF_native/predictions/ridge",
+   "lambda0_macro_mean": 71.75509587612777,
+   "fit_seconds": 8.453531265258789,
+   "aggregate_router_gain_ge_1pp": {
+    "mean": 0.6629118072035869,
+    "median": 0.6394991601193318,
+    "split_sd": 0.4788035664194995,
+    "range": [
+     0.07593777045593697,
+     1.4849131529918935
+    ],
+    "bootstrap_95_ci_for_mean": [
+     0.35996807684381604,
+     0.987048013984428
+    ],
+    "t_95_ci_for_mean": [
+     0.2626220083259643,
+     1.0632016060812095
+    ]
+   },
+   "aggregate_all_budgets": {
+    "mean": 0.4454384278329835,
+    "median": 0.19149060447651323,
+    "split_sd": 0.5077989746133095,
+    "range": [
+     -0.01723847537213885,
+     1.2310775013912618
+    ],
+    "bootstrap_95_ci_for_mean": [
+     0.1434865075904653,
+     0.7827535740652651
+    ],
+    "t_95_ci_for_mean": [
+     0.020907861074142164,
+     0.8699689945918248
+    ]
+   },
+   "task_prediction_micro_mean": 0.8155876235049402,
+   "router_feature": "raw_minilm384"
+  },
+  "avengers": {
+   "n_seeds": 3,
+   "prediction_dir": "experiments/p1_published_routers_8x3/results/ORBF_native/predictions/avengers",
+   "lambda0_macro_mean": 72.54656999115441,
+   "fit_seconds": 146.13972353935242,
+   "aggregate_router_gain_ge_1pp": {
+    "mean": 0.4603377736094371,
+    "median": 0.32407898940738394,
+    "split_sd": 0.6904736386709905,
+    "range": [
+     -0.28956084704020313,
+     1.6640936288901902
+    ],
+    "bootstrap_95_ci_for_mean": [
+     0.041339267753071354,
+     0.9355667051021468
+    ],
+    "t_95_ci_for_mean": [
+     -0.1169126341533046,
+     1.0375881813721788
+    ]
+   },
+   "aggregate_all_budgets": {
+    "mean": -0.8936057095094465,
+    "median": -0.7562032421297218,
+    "split_sd": 0.663138826203741,
+    "range": [
+     -2.0082926642089256,
+     -0.02314516002182169
+    ],
+    "bootstrap_95_ci_for_mean": [
+     -1.3352567317436288,
+     -0.48342497564354814
+    ],
+    "t_95_ci_for_mean": [
+     -1.4480036421607427,
+     -0.3392077768581502
+    ]
+   },
+   "task_prediction_micro_mean": 0.8155876235049402,
+   "router_feature": "raw_minilm384"
+  },
+  "prox": {
+   "n_seeds": 1,
+   "prediction_dir": "experiments/p1_published_routers_8x3/results/ORBF_native/predictions/prox",
+   "lambda0_macro_mean": 73.09322795274511,
+   "fit_seconds": 5.961861610412598,
+   "aggregate_router_gain_ge_1pp": {
+    "mean": 1.320154860853349,
+    "median": 1.1278531404900392,
+    "split_sd": 0.8448999700034507,
+    "range": [
+     0.36949776755227504,
+     2.55476842829912
+    ],
+    "bootstrap_95_ci_for_mean": [
+     0.7981970653775713,
+     1.8935149315407487
+    ],
+    "t_95_ci_for_mean": [
+     0.6138008092461489,
+     2.0265089124605495
+    ]
+   },
+   "aggregate_all_budgets": {
+    "mean": -0.5992872695803739,
+    "median": -0.6382460184692018,
+    "split_sd": 1.2384497304191227,
+    "range": [
+     -2.5918829558849694,
+     0.7343221974022534
+    ],
+    "bootstrap_95_ci_for_mean": [
+     -1.410508146426428,
+     0.17402599694374077
+    ],
+    "t_95_ci_for_mean": [
+     -1.6346571545974362,
+     0.43608261543668836
+    ]
+   },
+   "task_prediction_micro_mean": 0.8155876235049402,
+   "router_feature": "raw_minilm384"
+  },
+  "shnitzer": {
+   "n_seeds": 1,
+   "prediction_dir": "experiments/p1_published_routers_8x3/results/ORBF_native/predictions/shnitzer",
+   "lambda0_macro_mean": 70.4639542604913,
+   "fit_seconds": 3.969682455062866,
+   "aggregate_router_gain_ge_1pp": {
+    "mean": -2.007632629757481,
+    "median": -1.849543604783463,
+    "split_sd": 1.6485150673220312,
+    "range": [
+     -4.649136944785212,
+     0.18028245941120247
+    ],
+    "bootstrap_95_ci_for_mean": [
+     -3.129367034939323,
+     -0.9635252372375724
+    ],
+    "t_95_ci_for_mean": [
+     -3.385825715660511,
+     -0.6294395438544511
+    ]
+   },
+   "aggregate_all_budgets": {
+    "mean": -2.3057239311662894,
+    "median": -2.011958557731152,
+    "split_sd": 1.4735866740612902,
+    "range": [
+     -4.6257029046632425,
+     -0.31617687370298597
+    ],
+    "bootstrap_95_ci_for_mean": [
+     -3.302984878244372,
+     -1.3961259658091176
+    ],
+    "t_95_ci_for_mean": [
+     -3.53767322051627,
+     -1.0737746418163088
+    ]
+   },
+   "task_prediction_micro_mean": 0.8155876235049402,
+   "router_feature": "raw_minilm384"
+  },
+  "head": {
+   "n_seeds": 3,
+   "note": "predicted_task_hull.py head refit on raw pool-default features",
+   "aggregate_router_gain_ge_1pp": {
+    "mean": -0.5094117731607558,
+    "median": -0.49524880593796955,
+    "split_sd": 0.8450525218607567,
+    "range": [
+     -1.5864796553346519,
+     0.6402491582712836
+    ],
+    "bootstrap_95_ci_for_mean": [
+     -1.0532051475146902,
+     0.039669839962571146
+    ],
+    "t_95_ci_for_mean": [
+     -1.2158933613122973,
+     0.19706981499078569
+    ]
+   },
+   "aggregate_all_budgets": {
+    "mean": -0.5992215899368487,
+    "median": -0.4809729334078945,
+    "split_sd": 0.7989550757928924,
+    "range": [
+     -1.5681646761984378,
+     0.47024246430326855
+    ],
+    "bootstrap_95_ci_for_mean": [
+     -1.121676002066923,
+     -0.09172986384271237
+    ],
+    "t_95_ci_for_mean": [
+     -1.2671647487419584,
+     0.06872156886826097
+    ]
+   }
+  }
+ }
+}

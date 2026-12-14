@@ -1,0 +1,84 @@
+[
+ {
+  "pool": "LRB",
+  "n_models": 13,
+  "n_datasets": 10,
+  "conditions": {
+   "all10": {
+    "summary": {
+     "n": 40,
+     "gain": 11.64083480834961,
+     "between": 10.076618194580078,
+     "within": 1.7120552062988281,
+     "within_min": -2.152355194091797,
+     "within_max": 2.381500244140625,
+     "orc_room": 18.35968780517578,
+     "share": 86.56267665058208
+    },
+    "n_test": 3738,
+    "n_datasets": 10,
+    "dropped": []
+   },
+   "drop_judged": {
+    "summary": {
+     "n": 40,
+     "gain": 10.203224182128906,
+     "between": 8.760147094726562,
+     "within": 1.7832374572753906,
+     "within_min": -2.12811279296875,
+     "within_max": 3.951862335205078,
+     "orc_room": 15.866622924804688,
+     "share": 85.85665607612627
+    },
+    "n_test": 1792,
+    "n_datasets": 8,
+    "dropped": [
+     "hle",
+     "simpleqa"
+    ]
+   },
+   "autograded_only": {
+    "summary": {
+     "n": 40,
+     "gain": 5.136981964111328,
+     "between": 4.178810119628906,
+     "within": 1.9143257141113281,
+     "within_min": -1.7449951171875,
+     "within_max": 2.6696395874023438,
+     "orc_room": 13.33837890625,
+     "share": 81.34757234546412
+    },
+    "n_test": 1482,
+    "n_datasets": 6,
+    "dropped": [
+     "arenahard",
+     "hle",
+     "simpleqa",
+     "tau2"
+    ]
+   }
+  }
+ },
+ {
+  "pool": "RB",
+  "n_models": 11,
+  "n_datasets": 67,
+  "conditions": {
+   "all10": {
+    "summary": {
+     "n": 40,
+     "gain": 14.461883544921875,
+     "between": 13.739173889160156,
+     "within": 0.7288284301757812,
+     "within_min": -6.5980072021484375,
+     "within_max": 1.0238800048828125,
+     "orc_room": 15.017333984375,
+     "share": 95.00265886171175
+    },
+    "n_test": 10853,
+    "n_datasets": 67,
+    "dropped": []
+   }
+  }
+ }
+]

@@ -1,0 +1,75 @@
+{
+ "split_seed": 1001,
+ "smoke": null,
+ "n_rows": 12448,
+ "n_train": 8711,
+ "n_test": 3737,
+ "n_fit": 7840,
+ "n_val": 871,
+ "models": [
+  "claude-sonnet-4",
+  "deepseek-r1-0528",
+  "deepseek-v3-0324",
+  "deepseek-v3.1-terminus",
+  "gemini-2.5-flash",
+  "gemini-2.5-pro",
+  "glm-4.6",
+  "gpt-5",
+  "gpt-5-chat",
+  "intern-s1",
+  "kimi-k2-0905",
+  "qwen3-235b-a22b-2507",
+  "qwen3-235b-a22b-thinking-2507"
+ ],
+ "n_missing_cells_filled_0": {
+  "fit": 0,
+  "val": 0,
+  "test": 0
+ },
+ "n_fractional_cells_fit": 1320,
+ "n_items": {
+  "fit": 101920,
+  "val": 11323,
+  "test": 48581
+ },
+ "n_truncated_queries": {
+  "fit": {
+   "aime": 0,
+   "arenahard": 2,
+   "gpqa": 0,
+   "hle": 5,
+   "livecodebench": 0,
+   "livemathbench": 0,
+   "mmlupro": 0,
+   "simpleqa": 0,
+   "swe-bench": 251,
+   "tau2": 0
+  },
+  "val": {
+   "aime": 0,
+   "arenahard": 0,
+   "gpqa": 0,
+   "hle": 0,
+   "livecodebench": 0,
+   "livemathbench": 0,
+   "mmlupro": 0,
+   "simpleqa": 0,
+   "swe-bench": 28,
+   "tau2": 0
+  },
+  "test": {
+   "aime": 0,
+   "arenahard": 0,
+   "gpqa": 0,
+   "hle": 1,
+   "livecodebench": 0,
+   "livemathbench": 0,
+   "mmlupro": 0,
+   "simpleqa": 0,
+   "swe-bench": 112,
+   "tau2": 0
+  }
+ },
+ "truncation_rule": "if > 6144 Qwen2.5 tokens (add_special_tokens=False): first 4608 + last 1536 tokens, decoded separately and concatenated",
+ "steps_per_epoch": 3185
+}

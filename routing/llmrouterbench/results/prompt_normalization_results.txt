@@ -1,0 +1,10 @@
+Prompt-template stripping (LRB). All values from this script.
+  mean chars stripped per query: 620
+(i) task-ID recovery (10-way, 3-fold logistic, MiniLM, chance 10%):
+    RAW 97.0% -> STRIPPED 94.9%  (drop 2.1pp)
+(ii) token-length rule frontier:
+    RAW      lambda=0 65.3 / peak 65.8
+    STRIPPED lambda=0 65.2 / peak 65.2
+  => stripping barely dents task-ID recovery and the length frontier still
+     clears best-single: the between-task signal is query CONTENT, not boilerplate.
+Source: prompt_normalization.py

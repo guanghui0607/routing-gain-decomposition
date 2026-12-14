@@ -1,0 +1,347 @@
+{
+  "_doc": "a reviewer: is ORB-mixed's +3.4pp within-task residual driven by its four ~8B\nopen-weight models or by its task mix?\n\nORB-mixed shares its 13 frontier models with LRB (whose residual is ~0), so the\npool differs from LRB in two ways only: four added ~8B models and three\narenahard sub-category subsets that LRB does not have. This script re-runs the\nexact protocol of decomp/cost_aware_decomp_orb.py (per-model logistic proxy on\nMiniLM, realized-cost accounting, model-mean cost, 40 lambdas, median over\ncells with gain > 1pp) under four arms:\n\n  full          17 models x 8 subsets   (positive control: must reproduce +3.35pp)\n  frontier13    drop the four ~8B models\n  shared5       keep only the five subsets shared with LRB\n  frontier13_shared5\n\nEach arm runs on the committed seed-42 split (comparable to the published\nnumber) and on 8 dataset-stratified 70/30 redraws of the pooled rows, with an\napproximate Nadeau-Bengio corrected 95% interval over redraw means.\n",
+  "small_models": [
+    "DeepSeek-R1-0528-Qwen3-8B",
+    "Qwen3-8B",
+    "gemma-2-9b-it",
+    "glm-4-9b-chat"
+  ],
+  "shared_subsets": [
+    "aime/hybrid",
+    "arenahard",
+    "gpqa/test",
+    "livecodebench/test",
+    "livemathbench/test"
+  ],
+  "arms": {
+    "full": {
+      "committed_split": {
+        "residual_pp": 3.3522262573242188,
+        "gain_pp": 9.749755859375,
+        "n_cells": 40,
+        "n_test": 883,
+        "n_datasets": 8,
+        "n_models": 17
+      },
+      "redraws": [
+        {
+          "residual_pp": 0.7889328002929688,
+          "gain_pp": 8.173065185546875,
+          "n_cells": 39,
+          "n_test": 880,
+          "n_datasets": 8,
+          "n_models": 17
+        },
+        {
+          "residual_pp": 1.0006256103515625,
+          "gain_pp": 6.4929656982421875,
+          "n_cells": 40,
+          "n_test": 880,
+          "n_datasets": 8,
+          "n_models": 17
+        },
+        {
+          "residual_pp": 1.4852828979492188,
+          "gain_pp": 5.4495697021484375,
+          "n_cells": 39,
+          "n_test": 880,
+          "n_datasets": 8,
+          "n_models": 17
+        },
+        {
+          "residual_pp": 0.8258285522460938,
+          "gain_pp": 8.826347351074219,
+          "n_cells": 40,
+          "n_test": 880,
+          "n_datasets": 8,
+          "n_models": 17
+        },
+        {
+          "residual_pp": 0.6810302734375,
+          "gain_pp": 5.004508972167969,
+          "n_cells": 39,
+          "n_test": 880,
+          "n_datasets": 8,
+          "n_models": 17
+        },
+        {
+          "residual_pp": 2.3236541748046875,
+          "gain_pp": 8.902183532714844,
+          "n_cells": 34,
+          "n_test": 880,
+          "n_datasets": 8,
+          "n_models": 17
+        },
+        {
+          "residual_pp": 1.5200538635253906,
+          "gain_pp": 6.1448516845703125,
+          "n_cells": 36,
+          "n_test": 880,
+          "n_datasets": 8,
+          "n_models": 17
+        },
+        {
+          "residual_pp": 3.4508819580078125,
+          "gain_pp": 6.3797607421875,
+          "n_cells": 35,
+          "n_test": 880,
+          "n_datasets": 8,
+          "n_models": 17
+        }
+      ],
+      "redraw_mean_pp": 1.5095362663269043,
+      "redraw_nb95": [
+        -0.16803243617696317,
+        3.1871049688307718
+      ],
+      "n_positive": 8
+    },
+    "frontier13": {
+      "committed_split": {
+        "residual_pp": 3.3522262573242188,
+        "gain_pp": 9.749755859375,
+        "n_cells": 40,
+        "n_test": 883,
+        "n_datasets": 8,
+        "n_models": 13
+      },
+      "redraws": [
+        {
+          "residual_pp": 0.7889328002929688,
+          "gain_pp": 8.238059997558594,
+          "n_cells": 37,
+          "n_test": 880,
+          "n_datasets": 8,
+          "n_models": 13
+        },
+        {
+          "residual_pp": 1.0006256103515625,
+          "gain_pp": 6.4929656982421875,
+          "n_cells": 40,
+          "n_test": 880,
+          "n_datasets": 8,
+          "n_models": 13
+        },
+        {
+          "residual_pp": 1.6541976928710938,
+          "gain_pp": 5.6184844970703125,
+          "n_cells": 40,
+          "n_test": 880,
+          "n_datasets": 8,
+          "n_models": 13
+        },
+        {
+          "residual_pp": 0.8230323791503906,
+          "gain_pp": 8.86578369140625,
+          "n_cells": 40,
+          "n_test": 880,
+          "n_datasets": 8,
+          "n_models": 13
+        },
+        {
+          "residual_pp": 0.3732452392578125,
+          "gain_pp": 4.696723937988281,
+          "n_cells": 40,
+          "n_test": 880,
+          "n_datasets": 8,
+          "n_models": 13
+        },
+        {
+          "residual_pp": 2.313579559326172,
+          "gain_pp": 8.902183532714844,
+          "n_cells": 34,
+          "n_test": 880,
+          "n_datasets": 8,
+          "n_models": 13
+        },
+        {
+          "residual_pp": 1.5200538635253906,
+          "gain_pp": 6.148643493652344,
+          "n_cells": 36,
+          "n_test": 880,
+          "n_datasets": 8,
+          "n_models": 13
+        },
+        {
+          "residual_pp": 3.5366859436035156,
+          "gain_pp": 6.373935699462891,
+          "n_cells": 36,
+          "n_test": 880,
+          "n_datasets": 8,
+          "n_models": 13
+        }
+      ],
+      "redraw_mean_pp": 1.5012941360473633,
+      "redraw_nb95": [
+        -0.2974403795589271,
+        3.300028651653654
+      ],
+      "n_positive": 8
+    },
+    "shared5": {
+      "committed_split": {
+        "residual_pp": 0.39642333984375,
+        "gain_pp": 3.8359756469726562,
+        "n_cells": 39,
+        "n_test": 657,
+        "n_datasets": 5,
+        "n_models": 17
+      },
+      "redraws": [
+        {
+          "residual_pp": -3.7001876831054688,
+          "gain_pp": 3.3504180908203125,
+          "n_cells": 38,
+          "n_test": 655,
+          "n_datasets": 5,
+          "n_models": 17
+        },
+        {
+          "residual_pp": -3.8983688354492188,
+          "gain_pp": 2.2423057556152344,
+          "n_cells": 14,
+          "n_test": 655,
+          "n_datasets": 5,
+          "n_models": 17
+        },
+        {
+          "residual_pp": 0.8056411743164062,
+          "gain_pp": 5.081817626953125,
+          "n_cells": 29,
+          "n_test": 655,
+          "n_datasets": 5,
+          "n_models": 17
+        },
+        {
+          "residual_pp": -1.9602813720703125,
+          "gain_pp": 1.6170501708984375,
+          "n_cells": 7,
+          "n_test": 655,
+          "n_datasets": 5,
+          "n_models": 17
+        },
+        {
+          "residual_pp": -1.1877822875976562,
+          "gain_pp": 6.0475311279296875,
+          "n_cells": 39,
+          "n_test": 655,
+          "n_datasets": 5,
+          "n_models": 17
+        },
+        {
+          "residual_pp": -1.8678207397460938,
+          "gain_pp": 2.3958892822265625,
+          "n_cells": 27,
+          "n_test": 655,
+          "n_datasets": 5,
+          "n_models": 17
+        },
+        {
+          "residual_pp": -2.9380569458007812,
+          "gain_pp": 1.5373458862304688,
+          "n_cells": 31,
+          "n_test": 655,
+          "n_datasets": 5,
+          "n_models": 17
+        },
+        {
+          "residual_pp": -0.21617889404296875,
+          "gain_pp": 3.2646408081054688,
+          "n_cells": 33,
+          "n_test": 655,
+          "n_datasets": 5,
+          "n_models": 17
+        }
+      ],
+      "redraw_mean_pp": -1.8703794479370117,
+      "redraw_nb95": [
+        -4.766794013371888,
+        1.0260351174978646
+      ],
+      "n_positive": 1
+    },
+    "frontier13_shared5": {
+      "committed_split": {
+        "residual_pp": 0.39642333984375,
+        "gain_pp": 3.8359756469726562,
+        "n_cells": 38,
+        "n_test": 657,
+        "n_datasets": 5,
+        "n_models": 13
+      },
+      "redraws": [
+        {
+          "residual_pp": -3.7001876831054688,
+          "gain_pp": 3.3597488403320312,
+          "n_cells": 39,
+          "n_test": 655,
+          "n_datasets": 5,
+          "n_models": 13
+        },
+        {
+          "residual_pp": -1.5152740478515625,
+          "gain_pp": 1.0360183715820312,
+          "n_cells": 21,
+          "n_test": 655,
+          "n_datasets": 5,
+          "n_models": 13
+        },
+        {
+          "residual_pp": 0.8056411743164062,
+          "gain_pp": 5.081817626953125,
+          "n_cells": 31,
+          "n_test": 655,
+          "n_datasets": 5,
+          "n_models": 13
+        },
+        {
+          "residual_pp": -2.0878639221191406,
+          "gain_pp": 1.4038124084472656,
+          "n_cells": 8,
+          "n_test": 655,
+          "n_datasets": 5,
+          "n_models": 13
+        },
+        {
+          "residual_pp": -1.6544418334960938,
+          "gain_pp": 5.88104248046875,
+          "n_cells": 39,
+          "n_test": 655,
+          "n_datasets": 5,
+          "n_models": 13
+        },
+        {
+          "residual_pp": -1.912261962890625,
+          "gain_pp": 2.3958892822265625,
+          "n_cells": 27,
+          "n_test": 655,
+          "n_datasets": 5,
+          "n_models": 13
+        },
+        {
+          "residual_pp": -0.9611358642578125,
+          "gain_pp": 1.6179466247558594,
+          "n_cells": 12,
+          "n_test": 655,
+          "n_datasets": 5,
+          "n_models": 13
+        },
+        {
+          "residual_pp": -0.020587921142578125,
+          "gain_pp": 3.2646408081054688,
+          "n_cells": 34,
+          "n_test": 655,
+          "n_datasets": 5,
+          "n_models": 13
+        }
+      ],
+      "redraw_mean_pp": -1.3807640075683594,
+      "redraw_nb95": [
+        -3.7840218106185866,
+        1.0224937954818678
+      ],
+      "n_positive": 1
+    }
+  },
+  "positive_control_ok": true
+}

@@ -1,0 +1,12 @@
+K_A_rb_7b_s42|ft_scale.py --pool RB --backbone Qwen/Qwen2.5-7B --token-budget 32768 --max-chunk 32768 --val-seed 0 --arm lora --lora-r 8 --bb-lr 1e-4 --max-epochs 3 --split-seed 42
+K_A_rb_7b_s0|ft_scale.py --pool RB --backbone Qwen/Qwen2.5-7B --token-budget 32768 --max-chunk 32768 --val-seed 0 --arm lora --lora-r 8 --bb-lr 1e-4 --max-epochs 3 --split-seed 0
+K_A_rb_7b_s1|ft_scale.py --pool RB --backbone Qwen/Qwen2.5-7B --token-budget 32768 --max-chunk 32768 --val-seed 0 --arm lora --lora-r 8 --bb-lr 1e-4 --max-epochs 3 --split-seed 1
+K_A_rb_7b_s2|ft_scale.py --pool RB --backbone Qwen/Qwen2.5-7B --token-budget 32768 --max-chunk 32768 --val-seed 0 --arm lora --lora-r 8 --bb-lr 1e-4 --max-epochs 3 --split-seed 2
+K_A_rb_7b_s3|ft_scale.py --pool RB --backbone Qwen/Qwen2.5-7B --token-budget 32768 --max-chunk 32768 --val-seed 0 --arm lora --lora-r 8 --bb-lr 1e-4 --max-epochs 3 --split-seed 3
+K_A_rb_7b_s4|ft_scale.py --pool RB --backbone Qwen/Qwen2.5-7B --token-budget 32768 --max-chunk 32768 --val-seed 0 --arm lora --lora-r 8 --bb-lr 1e-4 --max-epochs 3 --split-seed 4
+K_frozen_rb_7b_s42|ft_scale.py --pool RB --backbone Qwen/Qwen2.5-7B --token-budget 32768 --max-chunk 32768 --val-seed 0 --arm frozen --split-seed 42
+K_frozen_rb_7b_s0|ft_scale.py --pool RB --backbone Qwen/Qwen2.5-7B --token-budget 32768 --max-chunk 32768 --val-seed 0 --arm frozen --split-seed 0
+K_frozen_rb_7b_s1|ft_scale.py --pool RB --backbone Qwen/Qwen2.5-7B --token-budget 32768 --max-chunk 32768 --val-seed 0 --arm frozen --split-seed 1
+K_frozen_rb_7b_s2|ft_scale.py --pool RB --backbone Qwen/Qwen2.5-7B --token-budget 32768 --max-chunk 32768 --val-seed 0 --arm frozen --split-seed 2
+K_frozen_rb_7b_s3|ft_scale.py --pool RB --backbone Qwen/Qwen2.5-7B --token-budget 32768 --max-chunk 32768 --val-seed 0 --arm frozen --split-seed 3
+K_frozen_rb_7b_s4|ft_scale.py --pool RB --backbone Qwen/Qwen2.5-7B --token-budget 32768 --max-chunk 32768 --val-seed 0 --arm frozen --split-seed 4

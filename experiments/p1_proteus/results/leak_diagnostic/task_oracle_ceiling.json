@@ -1,0 +1,201 @@
+{
+  "_doc": "a reviewer: could PROTEUS's reported 90.1% on RouterBench (at $0.33/1K) be a between-task effect?\n\nSame substrate as proteus_aligned.load_data(pool=\"RB_PAPER\"): routerbench_0shot.pkl, fractional\nscores, 70/15/15 query-level split (query_split copied verbatim). Query-average (micro) accuracy,\nas PROTEUS reports. For each split seed:\n  best_single        best single model on test (hindsight)\n  task_oracle        per-task best model chosen ON TEST (hindsight upper bound of any task policy)\n  task_policy        per-task best model chosen on train, scored on test\n  query_oracle       per-query best model on test\n  and the cost ($/1K queries, test rows, realized total_cost) of each.\nAlso the best TEST-selected task assignment under a cost cap of $0.33/1K and $0.50/1K (greedy over\nper-task model swaps is not exact, so we solve it exactly as a multiple-choice knapsack by DP on a\ncost grid), to compare with PROTEUS at its own cost.\n",
+  "models": [
+    "WizardLM/WizardLM-13B-V1.2",
+    "claude-instant-v1",
+    "claude-v1",
+    "claude-v2",
+    "gpt-3.5-turbo-1106",
+    "gpt-4-1106-preview",
+    "meta/code-llama-instruct-34b-chat",
+    "meta/llama-2-70b-chat",
+    "mistralai/mistral-7b-chat",
+    "mistralai/mixtral-8x7b-chat",
+    "zero-one-ai/Yi-34B-Chat"
+  ],
+  "tasks": [
+    "Chinese_character_riddles",
+    "abstract2title",
+    "accounting_audit",
+    "arc-challenge",
+    "bias_detection",
+    "chinese-lantern-riddles",
+    "chinese-remainder-theorem",
+    "chinese_ancient_masterpieces_dynasty",
+    "chinese_ancient_poetry",
+    "chinese_chu_ci",
+    "chinese_famous_novel",
+    "chinese_hard_translations",
+    "chinese_homonym",
+    "chinese_idioms",
+    "chinese_modern_poem_identification",
+    "chinese_poem",
+    "chinese_shi_jing",
+    "chinese_song_ci",
+    "chinese_tang_poetries",
+    "chinese_zodiac",
+    "consensus_summary",
+    "grade-school-math",
+    "hellaswag",
+    "mbpp",
+    "mmlu-abstract-algebra",
+    "mmlu-anatomy",
+    "mmlu-astronomy",
+    "mmlu-business-ethics",
+    "mmlu-clinical-knowledge",
+    "mmlu-college-biology",
+    "mmlu-college-chemistry",
+    "mmlu-college-computer-science",
+    "mmlu-college-mathematics",
+    "mmlu-college-medicine",
+    "mmlu-college-physics",
+    "mmlu-computer-security",
+    "mmlu-conceptual-physics",
+    "mmlu-econometrics",
+    "mmlu-electrical-engineering",
+    "mmlu-elementary-mathematics",
+    "mmlu-formal-logic",
+    "mmlu-global-facts",
+    "mmlu-high-school-biology",
+    "mmlu-high-school-chemistry",
+    "mmlu-high-school-computer-science",
+    "mmlu-high-school-european-history",
+    "mmlu-high-school-geography",
+    "mmlu-high-school-government-and-politics",
+    "mmlu-high-school-macroeconomics",
+    "mmlu-high-school-mathematics",
+    "mmlu-high-school-microeconomics",
+    "mmlu-high-school-physics",
+    "mmlu-high-school-psychology",
+    "mmlu-high-school-statistics",
+    "mmlu-high-school-us-history",
+    "mmlu-high-school-world-history",
+    "mmlu-human-aging",
+    "mmlu-human-sexuality",
+    "mmlu-international-law",
+    "mmlu-jurisprudence",
+    "mmlu-logical-fallacies",
+    "mmlu-machine-learning",
+    "mmlu-management",
+    "mmlu-marketing",
+    "mmlu-medical-genetics",
+    "mmlu-miscellaneous",
+    "mmlu-moral-disputes",
+    "mmlu-moral-scenarios",
+    "mmlu-nutrition",
+    "mmlu-philosophy",
+    "mmlu-prehistory",
+    "mmlu-professional-accounting",
+    "mmlu-professional-law",
+    "mmlu-professional-medicine",
+    "mmlu-professional-psychology",
+    "mmlu-public-relations",
+    "mmlu-security-studies",
+    "mmlu-sociology",
+    "mmlu-us-foreign-policy",
+    "mmlu-virology",
+    "mmlu-world-religions",
+    "mtbench",
+    "mtbench-math",
+    "mtbench-reference",
+    "test-match",
+    "winogrande"
+  ],
+  "per_seed": [
+    {
+      "seed": 1001,
+      "n_test": 5475,
+      "best_single": [
+        78.15433789954338,
+        3.250856621004566,
+        "gpt-4-1106-preview"
+      ],
+      "task_oracle": [
+        78.875799086758,
+        2.6199118538812787
+      ],
+      "task_policy": [
+        78.2365296803653,
+        2.6834879634703195
+      ],
+      "query_oracle": [
+        91.16712328767123,
+        0.5826707251141552
+      ],
+      "capped_task_oracle": {
+        "0.33": 71.8027397260274,
+        "0.5": 73.57899543378996,
+        "1.0": 76.35068493150685
+      }
+    },
+    {
+      "seed": 1002,
+      "n_test": 5475,
+      "best_single": [
+        77.93607305936074,
+        3.2850246575342466,
+        "gpt-4-1106-preview"
+      ],
+      "task_oracle": [
+        78.5123287671233,
+        2.548030429223744
+      ],
+      "task_policy": [
+        78.13698630136986,
+        2.706162301369863
+      ],
+      "query_oracle": [
+        91.08493150684932,
+        0.5689829559817353
+      ],
+      "capped_task_oracle": {
+        "0.33": 71.71415525114155,
+        "0.5": 73.66301369863014,
+        "1.0": 75.85570776255709
+      }
+    },
+    {
+      "seed": 1003,
+      "n_test": 5475,
+      "best_single": [
+        78.37260273972602,
+        3.3367397260273974,
+        "gpt-4-1106-preview"
+      ],
+      "task_oracle": [
+        79.04383561643836,
+        2.5844669632876704
+      ],
+      "task_policy": [
+        78.56803652968037,
+        2.7363515981735156
+      ],
+      "query_oracle": [
+        91.16712328767123,
+        0.582364398173516
+      ],
+      "capped_task_oracle": {
+        "0.33": 71.89771689497717,
+        "0.5": 73.90684931506848,
+        "1.0": 76.53698630136985
+      }
+    }
+  ],
+  "mean": {
+    "best_single": 78.15433789954336,
+    "task_oracle": 78.81065449010656,
+    "task_policy": 78.3138508371385,
+    "query_oracle": 91.13972602739726,
+    "capped_task_oracle": {
+      "0.33": 71.8048706240487,
+      "0.5": 73.71628614916285,
+      "1.0": 76.24779299847792
+    }
+  },
+  "proteus_reported": {
+    "accuracy": 90.1,
+    "cost_per_1k": 0.33,
+    "oracle": 91.4,
+    "gpt4": 77.9
+  }
+}

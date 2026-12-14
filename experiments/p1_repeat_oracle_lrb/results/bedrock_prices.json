@@ -1,0 +1,7 @@
+{"_note": "USD per 1M tokens, us-west-2 on-demand standard. Source: AWS Pricing API (service AmazonBedrock), queried 2026-10-31, except claude-sonnet-4.5 (Anthropic/Bedrock list price $3/$15; not looked up in this query) and gpt-5.4 (not in the Pricing API; PLAN Amendment 3 assumed $5/$20).",
+ "qwen3-235b-a22b-2507": {"in": 0.22, "out": 0.88, "source": "pricing-api USW2-Qwen3-235B-A22B-*-tokens"},
+ "deepseek-r1": {"in": 1.35, "out": 5.40, "source": "pricing-api USW2-DeepSeek-R1-*-tokens"},
+ "deepseek-v3.1": {"in": 0.58, "out": 1.68, "source": "pricing-api USW2-DeepSeek-V3.1-*-tokens"},
+ "glm-4.7": {"in": 0.60, "out": 2.20, "source": "pricing-api USW2-zai.glm-4.7-*-tokens"},
+ "claude-sonnet-4.5": {"in": 3.00, "out": 15.00, "source": "list price (not from this query)"},
+ "gpt-5.4": {"in": 5.00, "out": 20.00, "source": "ASSUMED (PLAN Amendment 3)"}}

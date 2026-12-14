@@ -1,0 +1,15 @@
+
+=== LRB: M=13 tasks=10 N_routable=10235 ===
+        encoder  decoder  within%  between%
+     MiniLM-384   linear     2.0%     92.1%
+     MiniLM-384      MLP     0.0%     95.7%
+     MiniLM-384  HistGBM     0.0%     91.4%
+ Qwen7B-prefill   linear     2.0%     83.5%
+ Qwen7B-prefill      MLP     0.0%     98.9%
+ Qwen7B-prefill  HistGBM (skipped: redundant+expensive)
+
+=== RB: M=11 tasks=67 N_routable=34832 ===
+        encoder  decoder  within%  between%
+     MiniLM-384   linear     1.6%     85.7%
+     MiniLM-384      MLP     0.1%     82.2%
+     MiniLM-384  HistGBM     0.0%     84.5%

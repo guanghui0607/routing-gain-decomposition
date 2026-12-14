@@ -1,0 +1,62 @@
+====================================================================
+(A) WITHIN-TASK per-(task,model) correctness probe (LRB, MiniLM)
+    target: is model m correct on x?  minority = whichever class is rarer
+====================================================================
+    auc:  naive=0.622  balanced=0.621  oversample=0.617
+     pr:  naive=0.409  balanced=0.407  oversample=0.403
+   lift:  naive=1.546  balanced=1.528  oversample=1.506
+   recP:  naive=0.360  balanced=0.357  oversample=0.356
+  (n=116 task-model cells, mean minority base rate 0.289)
+
+====================================================================
+(B) ESCALATION target (the routing decision): within a task, does x need
+    a model other than the task-default best-single? minority = escalate
+====================================================================
+    auc:  naive=0.576  balanced=0.568  oversample=0.554
+     pr:  naive=0.270  balanced=0.264  oversample=0.254
+   lift:  naive=1.795  balanced=1.746  oversample=1.683
+   recP:  naive=0.107  balanced=0.105  oversample=0.120
+  (n=9 tasks, mean escalation base rate 0.174)
+
+READING: lift = PR-AUC / base_rate. lift~1 and recP~base => query cannot
+detect the minority even with imbalance-aware learners -> plateau is REAL
+under the correct instrument. lift>>1 => signal was suppressed by the
+naive probe + AvgAcc, and imbalance-aware routing is a genuine new method.
+
+====================================================================
+INTERPRETATION (root-cause: imbalance + wrong metric)
+====================================================================
+Hypothesis: within-task blindness is an artefact of (i) imbalance-naive
+classifiers collapsing to the majority "default model", and (ii) AvgAcc /
+plain-AUC being unable to see the routing-relevant minority. Test on LRB
+(load-bearing pool), task-controlled, with imbalance-aware learners and
+imbalance-aware metrics (PR-AUC lift over base rate, recall@precision>=0.5).
+
+FINDING 1 (method side -- hypothesis REJECTED): imbalance-aware learners do
+NOT beat the naive probe. class_weight='balanced' and random oversampling are
+at or slightly BELOW naive on every metric, for both correctness (A) and the
+escalation decision (B). Reweighting/resampling does not unlock the minority
+-> the plateau is NOT a class-weighting artefact. (Closes the "you used a
+balanced classifier" objection.)
+
+FINDING 2 (metric side -- hypothesis PARTLY CONFIRMED): the signal is weak but
+NONZERO, and AvgAcc/plain-AUC hide it. Escalation ROC-AUC 0.576 looks like
+noise, but PR-AUC lift is 1.8x base rate and recall@P>=0.5 ~ 0.11 -- i.e. the
+query weakly flags "does the task-default model fail here". Correctness probe:
+lift 1.55x, recP 0.36. So the honest claim is "weak-but-real, not literally
+absent" on the decision-relevant minority -- visible ONLY under PR-AUC, not
+AvgAcc.
+
+NET (sharpens the paper, does NOT overturn it):
+ - the within-task residual is query-UNRECOVERABLE at deployment-useful
+   operating points (recall@P>=0.5 ~ 0.11 escalation): you cannot act on it;
+ - imbalance-aware methods do not help -> not a learner/weighting failure;
+ - AvgAcc IS too coarse to locate the bottleneck (metric critique VINDICATED):
+   PR-AUC lift is the right instrument and shows a small real signal AvgAcc
+   erases. Recommend reporting minority PR-AUC lift alongside AvgAcc.
+ - This is a stronger, better-instrumented plateau claim, and it CONFIRMS the
+   reviewer/author metric critique -- but it is NOT a new winning method
+   (imbalance-aware routing does not beat naive). Naive within-task AUC 0.622
+   reproduces the canonical within_task_signal.py exactly.
+
+Source: imbalance_within_task.py  (LRB, MiniLM-384, seed42, task-controlled).

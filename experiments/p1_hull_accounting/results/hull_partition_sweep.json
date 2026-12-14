@@ -1,0 +1,286 @@
+{
+  "accounting": "hull (300-point mu sweep, cost-matched at the router's realized cost)",
+  "gain_min_pp": 1.0,
+  "pools": {
+    "LRB": {
+      "dataset (default)": {
+        "n_points": 31,
+        "share_pct_median": 63.57763486418456,
+        "share_pct_range": [
+          41.89066389833517,
+          132.85938779492807
+        ],
+        "residual_median": 1.582550048828125,
+        "residual_range": [
+          -2.046912336481739,
+          2.423610478637208
+        ],
+        "room_median": 15.66192128919512,
+        "room_range": [
+          15.619544982910156,
+          20.078700600723714
+        ],
+        "slack_median": -1.1510601190950638,
+        "slack_max": -0.19491382064741458,
+        "n_slack_negative": 31,
+        "gain_median": 5.315128324704872,
+        "between_median": 3.1033660339931615,
+        "n_cells": 10
+      },
+      "_parity_published": {
+        "published": {
+          "share_pct": 63.57763486418456,
+          "residual": 1.582550048828125,
+          "room": 15.661921276729956,
+          "gain": 5.315128324704872,
+          "between": 3.1033650017839136
+        },
+        "recomputed": {
+          "share_pct": 63.57763486418456,
+          "residual": 1.582550048828125,
+          "room": 15.66192128919512,
+          "gain": 5.315128324704872,
+          "between": 3.1033660339931615
+        },
+        "n_points_published": 31,
+        "n_points_recomputed": 31
+      },
+      "coarse 5-domain": {
+        "n_points": 28,
+        "share_pct_median": 54.42587379494152,
+        "share_pct_range": [
+          25.361221908181697,
+          120.66142031574203
+        ],
+        "residual_median": 1.864186927186168,
+        "residual_range": [
+          -0.5710128371314127,
+          2.2312948877845713
+        ],
+        "room_median": 16.71576543997424,
+        "room_range": [
+          16.624707653847125,
+          20.254417348215185
+        ],
+        "slack_median": 0.3326562918755158,
+        "slack_max": 0.6715977174147696,
+        "n_slack_negative": 9,
+        "gain_median": 3.132711532047928,
+        "between_median": 1.805457977565009,
+        "n_cells": 5
+      },
+      "length quintiles": {
+        "n_points": 31,
+        "share_pct_median": 43.84759402140358,
+        "share_pct_range": [
+          34.504712726617164,
+          71.3720380320647
+        ],
+        "residual_median": 3.0018272399902344,
+        "residual_range": [
+          0.6802892202952435,
+          3.371723175048828
+        ],
+        "room_median": 21.536284422927416,
+        "room_range": [
+          18.05474779229595,
+          26.826037012378094
+        ],
+        "slack_median": 2.462052277752292,
+        "slack_max": 3.0225994798532625,
+        "n_slack_negative": 0,
+        "gain_median": 5.604763902449413,
+        "between_median": 2.3761672462380403,
+        "n_cells": 5
+      },
+      "dataset x length": {
+        "n_points": 31,
+        "share_pct_median": 71.45042991509597,
+        "share_pct_range": [
+          22.104302462261938,
+          125.04286161028391
+        ],
+        "residual_median": 1.4595864761686101,
+        "residual_range": [
+          -1.1609397453063082,
+          2.2163925170898438
+        ],
+        "room_median": 13.292515676142543,
+        "room_range": [
+          13.184291375164278,
+          16.08101284386393
+        ],
+        "slack_median": -2.0449333307899167,
+        "slack_max": -1.3638067597320855,
+        "n_slack_negative": 31,
+        "gain_median": 4.128262229562161,
+        "between_median": 3.522887538166742,
+        "n_cells": 31
+      },
+      "K-means (K=10)": {
+        "n_points": 31,
+        "share_pct_median": 88.72365027392371,
+        "share_pct_range": [
+          35.78340509119794,
+          108.70809641353803
+        ],
+        "residual_median": 0.8167574853448443,
+        "residual_range": [
+          -0.5746961199002811,
+          2.0494701496589443
+        ],
+        "room_median": 22.674309596006047,
+        "room_range": [
+          22.370625352341186,
+          26.489549161530192
+        ],
+        "slack_median": 0.772808311312474,
+        "slack_max": 1.167368590180061,
+        "n_slack_negative": 9,
+        "gain_median": 7.261179980121199,
+        "between_median": 6.260855960522953,
+        "n_cells": 10
+      }
+    },
+    "RB": {
+      "dataset (default)": {
+        "n_points": 17,
+        "share_pct_median": 82.1026269093464,
+        "share_pct_range": [
+          74.48542414237167,
+          259.48949237703454
+        ],
+        "residual_median": 0.3286685488728125,
+        "residual_range": [
+          -4.555000475475097,
+          0.40117433312541095
+        ],
+        "room_median": 13.95038485653241,
+        "room_range": [
+          13.935379910334248,
+          17.000602421769656
+        ],
+        "slack_median": -0.44287228458087213,
+        "slack_max": -0.34378095907275963,
+        "n_slack_negative": 17,
+        "gain_median": 1.8364066458694452,
+        "between_median": 1.5077380969966327,
+        "n_cells": 67
+      },
+      "_parity_published": {
+        "published": {
+          "share_pct": 82.10262795415849,
+          "residual": 0.32866852968581384,
+          "room": 13.95038473631206,
+          "gain": 1.8364066458694452,
+          "between": 1.5077381161836314
+        },
+        "recomputed": {
+          "share_pct": 82.1026269093464,
+          "residual": 0.3286685488728125,
+          "room": 13.95038485653241,
+          "gain": 1.8364066458694452,
+          "between": 1.5077380969966327
+        },
+        "n_points_published": 17,
+        "n_points_recomputed": 17
+      },
+      "coarse 5-domain": {
+        "n_points": 17,
+        "share_pct_median": 52.752742095160656,
+        "share_pct_range": [
+          42.97710924127669,
+          165.3940118348313
+        ],
+        "residual_median": 0.9601586812336933,
+        "residual_range": [
+          -2.8408391662325414,
+          1.1674181300297732
+        ],
+        "room_median": 15.267873320680295,
+        "room_range": [
+          15.16120029295557,
+          19.314350347927615
+        ],
+        "slack_median": 0.9601586812336933,
+        "slack_max": 1.1674181300297732,
+        "n_slack_negative": 2,
+        "gain_median": 2.137654314792087,
+        "between_median": 1.1327243362059107,
+        "n_cells": 5
+      },
+      "length quintiles": {
+        "n_points": 18,
+        "share_pct_median": 13.585797455240172,
+        "share_pct_range": [
+          13.05803108519607,
+          22.056642636467185
+        ],
+        "residual_median": 1.5866149145419826,
+        "residual_range": [
+          1.3528803553186606,
+          4.395810855387424
+        ],
+        "room_median": 13.150091477041983,
+        "room_range": [
+          12.882737342439171,
+          24.820875494775223
+        ],
+        "slack_median": 1.5866149145419826,
+        "slack_max": 4.40392908364241,
+        "n_slack_negative": 0,
+        "gain_median": 1.835418007314587,
+        "between_median": 0.24880309277260437,
+        "n_cells": 5
+      },
+      "dataset x length": {
+        "n_points": 15,
+        "share_pct_median": 57.82020982723501,
+        "share_pct_range": [
+          53.79556301513734,
+          175.13106285948447
+        ],
+        "residual_median": 0.6679800110818235,
+        "residual_range": [
+          -2.8185131569706527,
+          0.8519824212066425
+        ],
+        "room_median": 10.018848515370877,
+        "room_range": [
+          10.012886047363281,
+          11.636178775253
+        ],
+        "slack_median": -4.7145777380743255,
+        "slack_max": -4.663185119628906,
+        "n_slack_negative": 15,
+        "gain_median": 1.9417013852241354,
+        "between_median": 1.1177560634585575,
+        "n_cells": 209
+      },
+      "K-means (K=67)": {
+        "n_points": 19,
+        "share_pct_median": 139.84125169947276,
+        "share_pct_range": [
+          127.57462275121438,
+          265.5632036652093
+        ],
+        "residual_median": -0.5721841218748978,
+        "residual_range": [
+          -3.4364619998863475,
+          -0.45488739013671875
+        ],
+        "room_median": 12.906158447265625,
+        "room_range": [
+          12.906158447265625,
+          17.90675834451136
+        ],
+        "slack_median": -0.7093429565429688,
+        "slack_max": -0.5882110595703125,
+        "n_slack_negative": 19,
+        "gain_median": 1.4361600036839945,
+        "between_median": 2.0083441255588923,
+        "n_cells": 67
+      }
+    }
+  }
+}

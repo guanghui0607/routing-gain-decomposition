@@ -1,0 +1,39 @@
+
+===== LRB (M=13, N=3738, lambda=1.0) =====
+  [T2 escalation-needed]  base rate 0.11  within-task probe AUC 0.564 (n=6 tasks)
+  [T3 cheap-model-fails]  base rate 0.41  within-task probe AUC 0.596 (n=9 tasks)
+  [T1 accuracy-only re-ranking] task-policy 66.3  oracle 84.7  (room +18.4pp)
+       query kNN recovers +0.7pp = +4% of accuracy-relevant room
+
+===== RB (M=11, N=10853, lambda=1.0) =====
+  [T2 escalation-needed]  base rate 0.00  within-task probe AUC 0.682 (n=3 tasks)
+  [T3 cheap-model-fails]  base rate 0.67  within-task probe AUC 0.535 (n=66 tasks)
+  [T1 accuracy-only re-ranking] task-policy 78.9  oracle 93.9  (room +15.0pp)
+       query kNN recovers -0.1pp = -1% of accuracy-relevant room
+
+If T1 recovery ~0%, T2/T3 AUC ~chance: near-optimal/escalation targets are
+ALSO query-unrecoverable within task -> plateau is not an exact-M* artefact.
+
+====================================================================
+INTERPRETATION (reviewer ask, raised by all 3 reviewers)
+====================================================================
+Objection: predicting EXACT cheapest-correct M* is too strict; a router only
+needs a good-enough model, so near-zero exact-M* recovery may understate
+usable within-task signal. We relaxed to three decision-relevant targets,
+each controlled for task (per-dataset probe/router):
+
+ T1 accuracy-only re-ranking (relax M* to pure-accuracy gain, ignore cost ties):
+    LRB room +18.4pp, query kNN recovers +0.7pp = +4%.
+    RB  room +15.0pp, query kNN recovers -0.1pp = -1%.
+ T2 escalation-needed (does x need a costlier model than its task default?):
+    LRB within-task probe AUC 0.564 (~chance). RB base rate 0.00 (degenerate:
+    one model dominates, escalation never needed -> uninformative cell).
+ T3 cheap-model-fails (cheapest wrong, some model right):
+    LRB AUC 0.596, RB AUC 0.535 (both ~chance).
+
+CONCLUSION: relaxing the exact-M* label to near-optimal-set / escalation /
+cheap-fails targets does NOT surface recoverable within-task signal -- query
+recovery stays ~0% (T1) and ~chance (T2/T3) within task. The recoverability
+plateau is not an artefact of the strict cheapest-correct label. (LRB is the
+load-bearing pool; RB's T2=0.00 base rate reflects its single-model-dominated
+composition, as noted in the RB pool-degeneracy caveat.)

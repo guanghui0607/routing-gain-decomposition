@@ -1,0 +1,7 @@
+(1) LEAVE-ONE-DATASET-OUT (LRB, macro over folds, lambda=0)
+    task-agnostic best-single 56.3   length rule 65.5   router 68.6
+    length recovers 75% of the router's +12.3pp gain on UNSEEN datasets
+
+(2) OUTPUT-COST-BLIND ORACLE: between-task share 82% (paper 82%,
+    identical to the standard oracle -- the split is not an artefact of the
+    oracle seeing output-length cost the router cannot). Source: loto_costblind.py

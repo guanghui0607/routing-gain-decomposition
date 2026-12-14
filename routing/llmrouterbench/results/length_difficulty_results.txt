@@ -1,0 +1,62 @@
+== LRB: N=3738, tasks with n>=30: 9
+  (a) corr(length, difficulty)
+      pooled                = -0.108
+      between-task (means)  = +0.283
+      within-task           = mean +0.139  median +0.146  range [-0.13, +0.42]
+        |r| largest: livecodebench                            n=  317 r=+0.420
+        |r| largest: livemathbench                            n=   37 r=+0.251
+        |r| largest: swe-bench                                n=  150 r=+0.240
+  (b) length-quintile -> task-ID: 62.4%  (majority-class chance 34.7%, 10 tasks)
+  (c) length-quintile bin composition (train split):
+      bin 0: n= 1741  [simpleqa 94%, arenahard 6%                ]  best=qwen3-235b-a22b-2507
+      bin 1: n= 1741  [simpleqa 79%, arenahard 11%               ]  best=gemini-2.5-pro
+      bin 2: n= 1743  [mmlupro 51%, hle 32%                      ]  best=gpt-5
+      bin 3: n= 1743  [mmlupro 49%, hle 32%                      ]  best=gpt-5
+      bin 4: n= 1742  [livecodebench 37%, swe-bench 20%          ]  best=gpt-5
+
+== RB: N=10853, tasks with n>=30: 67
+  (a) corr(length, difficulty)
+      pooled                = -0.080
+      between-task (means)  = -0.093
+      within-task           = mean +0.005  median +0.018  range [-0.45, +0.39]
+        |r| largest: Chinese_character_riddles                n=   30 r=-0.454
+        |r| largest: mmlu-college-chemistry                   n=   30 r=-0.432
+        |r| largest: mmlu-public-relations                    n=   33 r=-0.410
+  (b) length-quintile -> task-ID: 36.4%  (majority-class chance 27.8%, 67 tasks)
+  (c) length-quintile bin composition (train split):
+      bin 0: n= 5035  [winogrande 18%, arc-challenge 11%         ]  best=gpt-4-1106-preview
+      bin 1: n= 5045  [hellaswag 25%, arc-challenge 8%           ]  best=gpt-4-1106-preview
+      bin 2: n= 5029  [hellaswag 42%, mmlu-moral-scenarios 10%   ]  best=gpt-4-1106-preview
+      bin 3: n= 5069  [grade-school-math 59%, hellaswag 33%      ]  best=gpt-4-1106-preview
+      bin 4: n= 5062  [grade-school-math 38%, hellaswag 32%      ]  best=gpt-4-1106-preview
+
+== LRB (d) per-task length (chars), global quintile edges [93, 339, 629, 1292]
+    simpleqa                         n= 1298 p50=    89 p90=    150  bin0 (55%)
+    arenahard                        n=  226 p50=   352 p90=   2141  bin1 (33%)
+    livemathbench                    n=   37 p50=   477 p90=    706  bin2 (68%)
+    aime                             n=   18 p50=   575 p90=    773  bin2 (72%)
+    mmlupro                          n=  900 p50=   659 p90=   1473  bin2 (44%)
+    hle                              n=  648 p50=   696 p90=   1969  bin2 (37%)
+    gpqa                             n=   60 p50=   779 p90=   1187  bin3 (65%)
+    tau2                             n=   84 p50=   853 p90=   1513  bin3 (43%)
+    livecodebench                    n=  317 p50=  1812 p90=   2763  bin4 (90%)
+    swe-bench                        n=  150 p50= 44329 p90= 133832  bin4 (100%)
+    mean dominant-bin share = 0.61
+    task-best == bin-best: 68% of queries (collisions are harmless iff co-binned tasks share a best model)
+
+== RB (d) per-task length (chars), global quintile edges [349, 528, 1033, 1159]
+    mbpp                             n=  129 p50=    83 p90=    139  bin0 (100%)
+    Chinese_character_riddles        n=   30 p50=    89 p90=    107  bin0 (100%)
+    winogrande                       n=  381 p50=   199 p90=    224  bin0 (100%)
+    mmlu-world-religions             n=   52 p50=   275 p90=    330  bin0 (90%)
+    mmlu-miscellaneous               n=  235 p50=   277 p90=    513  bin0 (77%)
+    mmlu-global-facts                n=   30 p50=   284 p90=    421  bin0 (87%)
+    bias_detection                   n=   86 p50=  1199 p90=   1269  bin4 (76%)
+    abstract2title                   n=   77 p50=  1225 p90=   1515  bin4 (60%)
+    mmlu-professional-law            n=  461 p50=  1346 p90=   2016  bin4 (67%)
+    mmlu-high-school-us-history      n=   62 p50=  1540 p90=   2023  bin4 (85%)
+    mmlu-high-school-world-history   n=   72 p50=  1636 p90=   2465  bin4 (86%)
+    mmlu-high-school-european-histor n=   50 p50=  1687 p90=   2466  bin4 (84%)
+    mean dominant-bin share = 0.60
+    task-best == bin-best: 97% of queries (collisions are harmless iff co-binned tasks share a best model)
+

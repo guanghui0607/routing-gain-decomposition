@@ -1,0 +1,3 @@
+E2_trend_7b_lr5e-05|--backbone Qwen/Qwen2.5-7B --bb-lr 5e-05 --descriptor capability --split-seed 42 --max-epochs 6 --no-early-stop
+E2_trend_7b_lr0.0001|--backbone Qwen/Qwen2.5-7B --bb-lr 0.0001 --descriptor capability --split-seed 42 --max-epochs 6 --no-early-stop
+E2_trend_7b_lr0.0002|--backbone Qwen/Qwen2.5-7B --bb-lr 0.0002 --descriptor capability --split-seed 42 --max-epochs 6 --no-early-stop

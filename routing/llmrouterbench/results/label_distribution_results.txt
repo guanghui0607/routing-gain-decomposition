@@ -1,0 +1,10 @@
+Label distribution: tied-best size and decision-relevant fraction
+pool              N    M  mean tied-best  routing-needed
+RB            36093   11          6.5/11           11.7%
+LRB           12448   13          8.3/13           23.9%
+FusionBench    6359   20         13.2/20           19.5%
+EmbedLLM      32673  112         48.0/112           37.6%
+
+=> tied-best sets are large (easy queries tie), but routing must move off
+   best-single on only 11.7-40.1% of queries; the router is scored on
+   exactly that decision-relevant subset, so AvgAcc is NOT degenerate.

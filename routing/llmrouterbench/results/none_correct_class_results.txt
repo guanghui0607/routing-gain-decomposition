@@ -1,0 +1,13 @@
+Within-task MI: does excluding none-correct queries hide signal?
+
+== LRB (M=13, tasks=10, N=12448) ==
+  none-correct: 2213/12448 = 17.8%   (routable 82.2%)
+  routable-only (as shipped)  : I(phi;label|T) >= 0.0464 bits   H(label|T)=2.321   -> 2.00%
+  none-correct as own class   : I(phi;label|T) >= 0.0624 bits   H(label|T)=2.468   -> 2.53%
+
+== RB (M=11, tasks=67, N=36093) ==
+  none-correct: 1261/36093 = 3.5%   (routable 96.5%)
+  routable-only (as shipped)  : I(phi;label|T) >= 0.0362 bits   H(label|T)=2.303   -> 1.57%
+  none-correct as own class   : I(phi;label|T) >= 0.0356 bits   H(label|T)=2.409   -> 1.48%
+
+Both pools stay in the same near-zero within-task regime; the routable conditioning is not what makes the column small.

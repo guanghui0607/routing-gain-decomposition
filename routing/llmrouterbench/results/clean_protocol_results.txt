@@ -1,0 +1,18 @@
+
+===== LRB: VAL-selected, EVAL-once (5 stratified splits) =====
+   budget   TriPrior(eval)  best-baseline(eval)   gap pp mean[min,max]
+    <=$10  61.17+-1.60       61.26+-1.47        -0.09[-0.42,+0.00]
+    <=$20  62.08+-1.62       62.52+-1.36        -0.44[-1.56,+0.00]
+    <=$50  66.87+-1.52       66.51+-1.54        +0.36[-0.03,+0.84]
+   <=$100  69.32+-1.30       68.93+-1.16        +0.40[+0.14,+0.98]
+      unc  69.32+-1.30       68.93+-1.16        +0.40[+0.14,+0.98]
+  gap>0 across splits with CI excluding 0 => TriPrior really better; else tie (saturation, selection-clean).
+
+===== RB: VAL-selected, EVAL-once (5 stratified splits) =====
+   budget   TriPrior(eval)  best-baseline(eval)   gap pp mean[min,max]
+     <=$1  64.46+-1.04       62.93+-0.90        +1.54[+0.98,+2.31]
+     <=$2  68.04+-0.82       68.15+-0.83        -0.11[-0.30,+0.00]
+     <=$5  73.30+-0.77       73.59+-0.93        -0.30[-0.61,+0.00]
+    <=$10  73.30+-0.77       73.59+-0.93        -0.30[-0.61,+0.00]
+      unc  79.47+-0.84       79.59+-0.61        -0.13[-0.63,+0.09]
+  gap>0 across splits with CI excluding 0 => TriPrior really better; else tie (saturation, selection-clean).

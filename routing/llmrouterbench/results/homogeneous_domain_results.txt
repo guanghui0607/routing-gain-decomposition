@@ -1,0 +1,48 @@
+MMLU-only pool: 4233 test / 9809 train rows, 57 subjects, 11 models
+(all identical 4-choice MC format = the reviewer's format-homogeneous single-domain stream)
+
+[A: T=MMLU subject (57, capability-aligned, single format)]  n=40 budgets
+   router gain vs best-single : median +14.7pp
+   between-task/tier share    : median +13.7pp (94% of gain)
+   within-task realized resid : median +0.9pp (6% of gain)
+
+--- (B) homogeneous single stream: is the within-task room query-recoverable? (lambda=0) ---
+   best-single (=task policy, one bucket) : 80.8
+   ORACLE per-query                       : 95.3   (within-task room = +14.5pp = 100% of opportunity)
+   trained query router realized          : 80.8266 (-0.0039pp)  (recovers -0.027% of the room)
+   within-stream kNN router (k=100)         : 80.8302 (-0.0004pp)  (recovers -0.003% of the room)
+   probe AUC pooled-over-MMLU             : mean 0.696 (has between-subject difficulty signal)
+   probe AUC WITHIN-subject (controlled)  : mean 0.569 (n=553 cells; the per-query signal)
+
+   VERDICT: the homogeneous stream makes within-task 100% of the opportunity,
+   but both a trained head and a kNN recover ~0% of the +14.5pp room. The
+   reviewer's limiting case is a STRONGER within-task-blindness result, not a refutation.
+
+====================================================================
+INTERPRETATION (reviewer construct-validity / T-dependence objection)
+====================================================================
+Reviewer's ask (option a): run the decomposition on a genuinely
+format-homogeneous, single-domain pool and show the split survives.
+
+Pool: RouterBench's 57 MMLU subjects only (all identical 4-choice MC,
+one knowledge-QA domain) = the reviewer's homogeneous single-domain stream.
+
+(A) T = subject (57 fine, capability-aligned, ONE format):
+    between-task 94% / within-task residual 6% (+0.9pp of +14.7pp gain).
+    The split SURVIVES inside a single format — it is NOT an artifact of
+    cross-dataset format/length heterogeneity.
+
+(B) T = single bucket (the literal homogeneous stream, between=0 by constr.):
+    within-task is now 100% of the opportunity. Oracle room = +14.5pp, but
+    - trained supervised query head lands -0.0039pp below best-single
+      (-0.027% of the room)
+    - within-stream kNN (k=100) lands -0.0004pp below (-0.003%)
+    - within-SUBJECT probe AUC = 0.569 (~chance; the 0.696 pooled value is
+      between-subject difficulty, which is exactly the cost-tier signal).
+
+CONCLUSION: On the homogeneous stream the reviewer says would flip the result,
+within-task DOES become "the whole game" — and query-based routing recovers
+~none of it. The limiting case is a STRONGER within-task-blindness result,
+not a refutation. The practical recommendation ("cost-tier value is the
+recoverable part; the within-task room is real but query-unrecoverable")
+holds in exactly the deployment regime the objection invokes.

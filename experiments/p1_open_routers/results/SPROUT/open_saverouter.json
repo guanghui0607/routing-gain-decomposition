@@ -1,0 +1,101 @@
+{
+ "pool": "SPROUT",
+ "router": "saverouter",
+ "variants": {
+  "saverouter": {
+   "lambda0_macro_mean": 84.1729268671167,
+   "aggregate_router_gain_ge_1pp": {
+    "mean": -0.3918630839851538,
+    "median": -0.44188231201059125,
+    "split_sd": 0.6102614103934911,
+    "range": [
+     -0.91952809667049,
+     0.23584038475105729
+    ],
+    "bootstrap_95_ci_for_mean": [
+     -0.9151756476873913,
+     0.13144947971708376
+    ],
+    "t_95_ci_for_mean": [
+     -1.3629251693673183,
+     0.5791990013970107
+    ]
+   },
+   "aggregate_all_budgets": {
+    "mean": -1.2560942940070996,
+    "median": -1.3312250150132492,
+    "split_sd": 0.9268367403800177,
+    "range": [
+     -2.309149546853668,
+     0.2156476841471644
+    ],
+    "bootstrap_95_ci_for_mean": [
+     -1.8384325522241234,
+     -0.6488559682398085
+    ],
+    "t_95_ci_for_mean": [
+     -2.0309491998998794,
+     -0.48123938811431977
+    ]
+   },
+   "per_split": null,
+   "task_prediction_micro_mean": 0.9682318359963823
+  },
+  "saverouter_taskonly": {
+   "lambda0_macro_mean": 85.3684622439979,
+   "aggregate_router_gain_ge_1pp": {
+    "mean": 0.35222214238013994,
+    "median": 0.3127408634304274,
+    "split_sd": 0.280659312626295,
+    "range": [
+     0.0016368325314388699,
+     0.8209548582463952
+    ],
+    "bootstrap_95_ci_for_mean": [
+     0.17671304155310072,
+     0.5406630230191967
+    ],
+    "t_95_ci_for_mean": [
+     0.11758508517434349,
+     0.5868591995859364
+    ]
+   },
+   "aggregate_all_budgets": {
+    "mean": 0.15090871086933166,
+    "median": 0.10079922798207974,
+    "split_sd": 0.309400865942028,
+    "range": [
+     -0.23096667859522313,
+     0.6665119402433604
+    ],
+    "bootstrap_95_ci_for_mean": [
+     -0.04326578350157284,
+     0.3568650633131858
+    ],
+    "t_95_ci_for_mean": [
+     -0.10775688622855328,
+     0.4095743079672166
+    ]
+   },
+   "per_split": null,
+   "task_prediction_micro_mean": 0.9682318359963823
+  }
+ },
+ "split_seeds": [
+  1001,
+  1002,
+  1003,
+  1004,
+  1005,
+  1006,
+  1007,
+  1008
+ ],
+ "seeds": 1,
+ "fit_seconds": 991.0031979084015,
+ "runtime": {
+  "python": "3.11.17",
+  "numpy": "2.3.5"
+ },
+ "adapter_notes": "Official SaveRouter package (pinned git clone, see runtime file saverouter_meta.json in each workdir), paper profile 'llmrouterbench' (= 'routerbench'): prior_strength 40, prior_ridge_alpha 10, residual_ridge_alpha 200, residual_gamma 2.0, min_model_observations 8, seed 42, acquisition beta 0.35 / prior_strength 10 / Beta(1,1), seed_stride 1009, reset_each_pass. FULL SUPERVISION: simulate_fixed_k_supervision(..., k = n_models), so every training row reveals every model's outcome (density 1.0; acquisition order is then irrelevant because fit() lexsorts observations). Rewards are the pool's (fractional where applicable) training scores; no cost passed to the collector (costs only enter SaveRouter's own cost-aware routing, which we do not use - the hull lambda-grid prices cost). GROUPS: SaveRouter's own GroupAssigner(strategy='auto', seed=42) fitted on the training rows with labels = ctx['labels_train']; it fits LogisticRegression(C=10, class_weight='balanced', max_iter=1000) on the grouping representation and keeps label groups if training accuracy >= 0.8 and <= 128 classes (else latent KMeans; the chosen strategy and training accuracy are logged per split). Test rows get the classifier's predicted group - this is SaveRouter's own unseen-query assignment, no test labels used. Grouping representation = the pool-default MiniLM-384 (all-MiniLM-L6-v2) features, L2-normalized by the driver, matching SaveRouter's MiniLMEncoder(normalize_embeddings=True). RESIDUAL FEATURES: SaveRouter's TextFeatureEncoder (word 1-2gram TF-IDF max 30k, min_df 2 + char_wb 3-5 TF-IDF max 30k, min_df 3, sublinear tf), fitted on the TRAINING rows' full query text (no truncation), include_dense_context=False as in the LLMRouterBench/RouterBench profiles. Query text is read from the pool's committed train/test JSONL ('query' field) in committed row order; split indices are recomputed with the same seed_split_hull.stratified_split and checked against ctx labels and embeddings. SCORES: saverouter = router.predict_scores (unclipped, as the paper's final equation); saverouter_taskonly = router.group_scores_[predicted group] (the 'w/o Query Residual' arm: residual term dropped, same fit). Protocol differences from the paper: 70/30 stratified redraws instead of 20/80 seed-42 split; K = M instead of K = 4 (full supervision, as pre-registered). SPROUT (no committed JSONL): text from experiments/p1_proteus/data/sprout_prompts.jsonl (key, prompt), asserted to list exactly the matrix tr_key + te_key in pool row order; labels from the matrix tr_ds + te_ds."
+}

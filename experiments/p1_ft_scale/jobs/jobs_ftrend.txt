@@ -1,0 +1,1 @@
+F_trend_knn_7b_s42|--backbone Qwen/Qwen2.5-7B --descriptor knn --split-seed 42 --bb-lr 1e-4 --max-epochs 6 --no-early-stop

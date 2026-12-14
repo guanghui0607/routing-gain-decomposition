@@ -1,0 +1,51 @@
+{
+ "saverouter_version": "0.1.0",
+ "saverouter_file": "/opt/or_saverouter/venv/lib64/python3.11/site-packages/saverouter/__init__.py",
+ "group_strategy": "labels",
+ "group_training_accuracy": 0.9869692203999101,
+ "n_groups": 14,
+ "n_train_labels": 14,
+ "residual_models": 20,
+ "context_dim": 60000,
+ "training_summary": {
+  "queries": 4451,
+  "models": 20,
+  "groups": 14,
+  "k": 20,
+  "observations": 89020,
+  "density": 1.0,
+  "residual_models": 20
+ },
+ "profile": {
+  "prior_strength": 40.0,
+  "prior_ridge_alpha": 10.0,
+  "residual_ridge_alpha": 200.0,
+  "residual_gamma": 2.0,
+  "min_model_observations": 8,
+  "seed": 42,
+  "acquisition_beta": 0.35,
+  "acquisition_prior_strength": 10.0,
+  "prior_alpha": 1.0,
+  "prior_beta": 1.0,
+  "seed_stride": 1009,
+  "group_strategy": "auto",
+  "n_groups": null,
+  "include_dense_context": false
+ },
+ "test_group_hist": [
+  147,
+  142,
+  150,
+  122,
+  151,
+  148,
+  35,
+  150,
+  102,
+  141,
+  162,
+  155,
+  161,
+  142
+ ]
+}

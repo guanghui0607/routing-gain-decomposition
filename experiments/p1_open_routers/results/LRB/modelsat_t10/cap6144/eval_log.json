@@ -1,0 +1,217 @@
+{
+ "evals": [
+  {
+   "step": 3000,
+   "time": 1793518539.0605767,
+   "per_task_printed": {
+    "aime": 1.0,
+    "arenahard": 0.8462,
+    "gpqa": 0.7857,
+    "hle": 0.2318,
+    "livecodebench": 0.8378,
+    "livemathbench": 0.625,
+    "mmlupro": 0.8667,
+    "simpleqa": 0.5974,
+    "swe-bench": 0.3143,
+    "tau2": 0.6
+   },
+   "val_loss": 0.4806,
+   "overall_sc_printed": 0.6705,
+   "per_task_correct": {
+    "aime": 4,
+    "arenahard": 44,
+    "gpqa": 11,
+    "hle": 35,
+    "livecodebench": 62,
+    "livemathbench": 5,
+    "mmlupro": 182,
+    "simpleqa": 181,
+    "swe-bench": 11,
+    "tau2": 12
+   },
+   "macro_exact": 0.6704806166102146,
+   "ckpt": "/opt/dlami/nvme/msat_t10/runs/split_1001/checkpoints/nonlinear_sft_router_1e-05_1e-06_1e-06_5_gte_Qwen2-7B-instruct_Qwen2.5-7B-Instruct_train_proj_llm_embed_202611010419/step_3000"
+  },
+  {
+   "step": 6000,
+   "time": 1793531048.4285862,
+   "per_task_printed": {
+    "aime": 1.0,
+    "arenahard": 0.8462,
+    "gpqa": 0.7143,
+    "hle": 0.2517,
+    "livecodebench": 0.8649,
+    "livemathbench": 0.625,
+    "mmlupro": 0.8762,
+    "simpleqa": 0.5776,
+    "swe-bench": 0.3143,
+    "tau2": 0.7
+   },
+   "val_loss": 0.4819,
+   "overall_sc_printed": 0.677,
+   "per_task_correct": {
+    "aime": 4,
+    "arenahard": 44,
+    "gpqa": 10,
+    "hle": 38,
+    "livecodebench": 64,
+    "livemathbench": 5,
+    "mmlupro": 184,
+    "simpleqa": 175,
+    "swe-bench": 11,
+    "tau2": 14
+   },
+   "macro_exact": 0.6769994000695266,
+   "ckpt": "/opt/dlami/nvme/msat_t10/runs/split_1001/checkpoints/nonlinear_sft_router_1e-05_1e-06_1e-06_5_gte_Qwen2-7B-instruct_Qwen2.5-7B-Instruct_train_proj_llm_embed_202611010419/step_6000"
+  },
+  {
+   "step": 9000,
+   "time": 1793543735.6493115,
+   "per_task_printed": {
+    "aime": 1.0,
+    "arenahard": 0.8846,
+    "gpqa": 0.8571,
+    "hle": 0.2517,
+    "livecodebench": 0.8649,
+    "livemathbench": 0.625,
+    "mmlupro": 0.8714,
+    "simpleqa": 0.6073,
+    "swe-bench": 0.2857,
+    "tau2": 0.7
+   },
+   "val_loss": 0.4766,
+   "overall_sc_printed": 0.6948,
+   "per_task_correct": {
+    "aime": 4,
+    "arenahard": 46,
+    "gpqa": 12,
+    "hle": 38,
+    "livecodebench": 64,
+    "livemathbench": 5,
+    "mmlupro": 183,
+    "simpleqa": 184,
+    "swe-bench": 10,
+    "tau2": 14
+   },
+   "macro_exact": 0.6947682318977644,
+   "ckpt": "/opt/dlami/nvme/msat_t10/runs/split_1001/checkpoints/nonlinear_sft_router_1e-05_1e-06_1e-06_5_gte_Qwen2-7B-instruct_Qwen2.5-7B-Instruct_train_proj_llm_embed_202611010419/step_9000"
+  },
+  {
+   "step": 12000,
+   "time": 1793556245.6927302,
+   "per_task_printed": {
+    "aime": 1.0,
+    "arenahard": 0.8654,
+    "gpqa": 0.7857,
+    "hle": 0.2384,
+    "livecodebench": 0.8514,
+    "livemathbench": 0.625,
+    "mmlupro": 0.8476,
+    "simpleqa": 0.5842,
+    "swe-bench": 0.2857,
+    "tau2": 0.6
+   },
+   "val_loss": 0.5036,
+   "overall_sc_printed": 0.6683,
+   "per_task_correct": {
+    "aime": 4,
+    "arenahard": 45,
+    "gpqa": 11,
+    "hle": 36,
+    "livecodebench": 63,
+    "livemathbench": 5,
+    "mmlupro": 178,
+    "simpleqa": 177,
+    "swe-bench": 10,
+    "tau2": 12
+   },
+   "macro_exact": 0.668335259765166,
+   "ckpt": "/opt/dlami/nvme/msat_t10/runs/split_1001/checkpoints/nonlinear_sft_router_1e-05_1e-06_1e-06_5_gte_Qwen2-7B-instruct_Qwen2.5-7B-Instruct_train_proj_llm_embed_202611010419/step_12000"
+  },
+  {
+   "step": 15000,
+   "time": 1793568527.2419944,
+   "per_task_printed": {
+    "aime": 1.0,
+    "arenahard": 0.8462,
+    "gpqa": 0.7857,
+    "hle": 0.1921,
+    "livecodebench": 0.8514,
+    "livemathbench": 0.75,
+    "mmlupro": 0.8286,
+    "simpleqa": 0.5644,
+    "swe-bench": 0.2857,
+    "tau2": 0.6
+   },
+   "val_loss": 0.6239,
+   "overall_sc_printed": 0.6704,
+   "per_task_correct": {
+    "aime": 4,
+    "arenahard": 44,
+    "gpqa": 11,
+    "hle": 29,
+    "livecodebench": 63,
+    "livemathbench": 6,
+    "mmlupro": 174,
+    "simpleqa": 171,
+    "swe-bench": 10,
+    "tau2": 12
+   },
+   "macro_exact": 0.6703914613281212,
+   "ckpt": "/opt/dlami/nvme/msat_t10/runs/split_1001/checkpoints/nonlinear_sft_router_1e-05_1e-06_1e-06_5_gte_Qwen2-7B-instruct_Qwen2.5-7B-Instruct_train_proj_llm_embed_202611010419/step_15000"
+  },
+  {
+   "step": 15925,
+   "time": 1793572455.96891,
+   "per_task_printed": {
+    "aime": 1.0,
+    "arenahard": 0.8846,
+    "gpqa": 0.7857,
+    "hle": 0.1987,
+    "livecodebench": 0.8514,
+    "livemathbench": 0.75,
+    "mmlupro": 0.8286,
+    "simpleqa": 0.5644,
+    "swe-bench": 0.2857,
+    "tau2": 0.6
+   },
+   "val_loss": 0.616,
+   "overall_sc_printed": 0.6749,
+   "per_task_correct": {
+    "aime": 4,
+    "arenahard": 46,
+    "gpqa": 11,
+    "hle": 30,
+    "livecodebench": 63,
+    "livemathbench": 6,
+    "mmlupro": 174,
+    "simpleqa": 171,
+    "swe-bench": 10,
+    "tau2": 12
+   },
+   "macro_exact": 0.6748998668299041,
+   "ckpt": "/opt/dlami/nvme/msat_t10/runs/split_1001/checkpoints/nonlinear_sft_router_1e-05_1e-06_1e-06_5_gte_Qwen2-7B-instruct_Qwen2.5-7B-Instruct_train_proj_llm_embed_202611010419/step_15925"
+  }
+ ],
+ "saves": {
+  "step_3000": "/opt/dlami/nvme/msat_t10/runs/split_1001/checkpoints/nonlinear_sft_router_1e-05_1e-06_1e-06_5_gte_Qwen2-7B-instruct_Qwen2.5-7B-Instruct_train_proj_llm_embed_202611010419/step_3000",
+  "step_6000": "/opt/dlami/nvme/msat_t10/runs/split_1001/checkpoints/nonlinear_sft_router_1e-05_1e-06_1e-06_5_gte_Qwen2-7B-instruct_Qwen2.5-7B-Instruct_train_proj_llm_embed_202611010419/step_6000",
+  "step_9000": "/opt/dlami/nvme/msat_t10/runs/split_1001/checkpoints/nonlinear_sft_router_1e-05_1e-06_1e-06_5_gte_Qwen2-7B-instruct_Qwen2.5-7B-Instruct_train_proj_llm_embed_202611010419/step_9000",
+  "step_12000": "/opt/dlami/nvme/msat_t10/runs/split_1001/checkpoints/nonlinear_sft_router_1e-05_1e-06_1e-06_5_gte_Qwen2-7B-instruct_Qwen2.5-7B-Instruct_train_proj_llm_embed_202611010419/step_12000",
+  "step_15000": "/opt/dlami/nvme/msat_t10/runs/split_1001/checkpoints/nonlinear_sft_router_1e-05_1e-06_1e-06_5_gte_Qwen2-7B-instruct_Qwen2.5-7B-Instruct_train_proj_llm_embed_202611010419/step_15000",
+  "step_15925": "/opt/dlami/nvme/msat_t10/runs/split_1001/checkpoints/nonlinear_sft_router_1e-05_1e-06_1e-06_5_gte_Qwen2-7B-instruct_Qwen2.5-7B-Instruct_train_proj_llm_embed_202611010419/step_15925"
+ },
+ "deleted": [
+  "/opt/dlami/nvme/msat_t10/runs/split_1001/checkpoints/nonlinear_sft_router_1e-05_1e-06_1e-06_5_gte_Qwen2-7B-instruct_Qwen2.5-7B-Instruct_train_proj_llm_embed_202611010419/step_3000",
+  "/opt/dlami/nvme/msat_t10/runs/split_1001/checkpoints/nonlinear_sft_router_1e-05_1e-06_1e-06_5_gte_Qwen2-7B-instruct_Qwen2.5-7B-Instruct_train_proj_llm_embed_202611010419/step_6000",
+  "/opt/dlami/nvme/msat_t10/runs/split_1001/checkpoints/nonlinear_sft_router_1e-05_1e-06_1e-06_5_gte_Qwen2-7B-instruct_Qwen2.5-7B-Instruct_train_proj_llm_embed_202611010419/step_12000",
+  "/opt/dlami/nvme/msat_t10/runs/split_1001/checkpoints/nonlinear_sft_router_1e-05_1e-06_1e-06_5_gte_Qwen2-7B-instruct_Qwen2.5-7B-Instruct_train_proj_llm_embed_202611010419/step_15000",
+  "/opt/dlami/nvme/msat_t10/runs/split_1001/checkpoints/nonlinear_sft_router_1e-05_1e-06_1e-06_5_gte_Qwen2-7B-instruct_Qwen2.5-7B-Instruct_train_proj_llm_embed_202611010419/step_15925"
+ ],
+ "skipped_batches": [],
+ "best": {
+  "step": 9000,
+  "macro_exact": 0.6947682318977644,
+  "ckpt": "/opt/dlami/nvme/msat_t10/runs/split_1001/checkpoints/nonlinear_sft_router_1e-05_1e-06_1e-06_5_gte_Qwen2-7B-instruct_Qwen2.5-7B-Instruct_train_proj_llm_embed_202611010419/step_9000"
+ }
+}

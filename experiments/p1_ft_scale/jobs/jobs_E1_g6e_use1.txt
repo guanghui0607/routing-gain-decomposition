@@ -1,0 +1,2 @@
+0|--backbone Qwen/Qwen2.5-1.5B --descriptor capability --split-seed 42 --bb-lr 5e-5
+1|--backbone Qwen/Qwen2.5-1.5B --descriptor capability --split-seed 42 --bb-lr 1e-4

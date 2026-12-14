@@ -1,0 +1,3 @@
+M_ft14b_s42_lr2e-6|ft_fsdp.py --backbone Qwen/Qwen2.5-14B --split-seed 42 --bb-lr 2e-6
+M_ft14b_s42_lr1e-6|ft_fsdp.py --backbone Qwen/Qwen2.5-14B --split-seed 42 --bb-lr 1e-6
+M_ft14b_s42_lr5e-6|ft_fsdp.py --backbone Qwen/Qwen2.5-14B --split-seed 42 --bb-lr 5e-6

@@ -1,0 +1,64 @@
+========================================================================
+BAD-CASE DIRECTION ANALYSIS (LRB, task-controlled): which signal separates
+the ESCALATION corner cases (default fails, some model wins)?
+========================================================================
+n_tasks=9, mean escalation base rate=0.174
+
+  channel        ROC-AUC  PR-lift recall@P>=0.5   what it is
+  ----------------------------------------------------------------------
+  Q_embed          0.531     1.66         0.101   query embedding (pre-gen, blind)
+  L_length         0.541     1.38         0.046   query length
+  NN_vote          0.577     1.75         0.093   kNN train-label vote (locality)
+  X1_cheap1        0.582     1.29         0.000   observe 1 cheap model outcome
+  X2_cheap2        0.584     1.40         0.000   observe 2 cheap model outcomes
+  ALLB_others      0.614     1.28         0.111   observe all others (near-oracle)
+
+READING: pre-generation channels (Q, L, NN) vs observed-outcome channels
+(X1, X2, ALLB). If Q/L/NN ~ chance (AUC~0.5, lift~1) but X1/X2 jump, the
+correct direction is 'spend one cheap observed outcome + exploit cross-model
+correctness structure' (cascade/CF/answer-side), NOT a better query encoder.
+ALLB is the near-oracle ceiling (definitionally high).
+
+====================================================================
+INTERPRETATION (what the bad cases reveal about the correct direction)
+====================================================================
+Question: for the escalation corner cases the classifier misses (default
+best-single fails but some model wins, base rate 0.174), WHICH observable
+would have caught them? The channel that jumps is the correct direction.
+
+FINDING: NO cheap channel separates them at a usable operating point.
+  pre-generation:  Q_embed AUC 0.531, L_length 0.541, NN_vote 0.577
+  observed-outcome: X1_cheap1 0.582, X2_cheap2 0.584 (recall@P>=0.5 = 0.000)
+  near-oracle:     ALLB_others 0.614 (recall@P>=0.5 = 0.111)
+All lifts 1.3-1.8x, all recall@P>=0.5 <= 0.11.
+
+TWO IMPORTANT CONSEQUENCES:
+
+(1) REFUTES the collaborative-filtering / "observe one cheap model" direction
+    (which THIS analysis was built to test, and which earlier math-first
+    reasoning had proposed). If within-task correctness were low-rank/
+    correlated, observing cheap models (X1/X2) would predict whether the
+    default fails -- but they DON'T (AUC 0.58, recall 0.00). Within a task,
+    model correctness is closer to INDEPENDENT than low-rank, so a cheap
+    binary outcome carries almost no information about the default's failure.
+    The cheap-observation shortcut does not exist.
+
+(2) LOCALIZES the blindness precisely: the irreducible hard core is
+    "will THIS specific (strong default) model fail on THIS query?" -- and
+    that is near-unpredictable from any cheap channel (query OR cheap outcomes).
+
+NO CONTRADICTION WITH C3 (agreement AUC 0.78): C3 uses the full ANSWER
+CONTENT (semantic cross-model agreement of completed generations), not a
+binary cheap-correctness bit. This analysis shows the binary outcome of a
+cheap model (0.58) is far weaker than the answer-agreement features (0.78).
+So the only thing that recovers the corner cases is actual GENERATED CONTENT
+agreement -- expensive, answer-side, = C3/ABC/Kalayci -- not any cheap
+pre-generation or cheap-observation shortcut.
+
+CORRECT DIRECTION (confirmed, negative for cheap routing): there is no cheap
+observable that predicts within-task escalation; the signal lives only in
+generated answer content. This CLOSES the collaborative-filtering / cascade-
+on-correctness escape hatch and re-confirms the answer-side regime as the
+only working one. Not a new method -- it sharpens WHERE the wall is.
+
+Source: badcase_direction_analysis.py (LRB, MiniLM-384, seed42, task-controlled).

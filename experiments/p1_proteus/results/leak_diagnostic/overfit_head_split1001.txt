@@ -1,0 +1,29 @@
+ stage1 ep0 val_bce=0.5655
+ stage1 ep1 val_bce=0.5603
+ stage1 ep2 val_bce=0.5692
+ stage1 ep3 val_bce=0.5888
+ stage1 ep4 val_bce=0.6143
+ stage1 ep5 val_bce=0.6472
+ stage1 ep6 val_bce=0.6547
+ stage1 ep7 val_bce=0.6815
+ stage1 ep8 val_bce=0.7088
+ stage1 ep9 val_bce=0.7315
+ stage1 ep10 val_bce=0.7706
+ stage1 ep11 val_bce=0.8196
+ stage1 ep12 val_bce=0.8629
+ stage1 ep13 val_bce=0.9026
+ stage1 ep14 val_bce=1.0040
+ stage1 ep15 val_bce=1.1311
+ stage1 ep16 val_bce=1.1084
+ stage1 ep17 val_bce=1.2191
+ stage1 ep18 val_bce=1.2711
+ stage1 ep19 val_bce=1.3284
+===
+== TRAIN rows (in-sample): n=25548 argmax-p acc 89.3% | oracle 91.3% | GPT-4 78.2%
+   mu 0.0: 85.4% $0.15; mu 0.1: 87.3% $0.22; mu 0.2: 87.6% $0.28; mu 0.3: 87.9% $0.31; mu 0.4: 88.4% $0.41; mu 0.5: 88.8% $0.67; mu 0.6: 88.9% $2.79; mu 0.7: 88.7% $2.91; mu 0.8: 88.7% $2.94; mu 0.9: 88.6% $2.95; mu 1.0: 88.6% $2.96
+   corr(mu, acc) +0.771
+== TEST rows: n=5475 argmax-p acc 71.3% | oracle 91.2% | GPT-4 78.2%
+   mu 0.0: 59.0% $0.15; mu 0.1: 62.2% $0.19; mu 0.2: 65.8% $0.25; mu 0.3: 66.4% $0.29; mu 0.4: 67.0% $0.41; mu 0.5: 69.2% $0.75; mu 0.6: 75.6% $2.70; mu 0.7: 76.1% $2.87; mu 0.8: 76.4% $2.92; mu 0.9: 76.4% $2.94; mu 1.0: 76.4% $2.96
+   corr(mu, acc) +0.955
+rc=0
+

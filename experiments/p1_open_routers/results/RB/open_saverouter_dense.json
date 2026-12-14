@@ -1,0 +1,62 @@
+{
+ "pool": "RB",
+ "router": "saverouter_dense",
+ "variants": {
+  "saverouter_dense": {
+   "lambda0_macro_mean": 79.05870378017426,
+   "aggregate_router_gain_ge_1pp": {
+    "mean": -0.5863162031810507,
+    "median": -0.561022396167548,
+    "split_sd": 0.11808692893658797,
+    "range": [
+     -0.8192960263202735,
+     -0.43825951398688545
+    ],
+    "bootstrap_95_ci_for_mean": [
+     -0.6677473988623905,
+     -0.5159315548003658
+    ],
+    "t_95_ci_for_mean": [
+     -0.6850393463430392,
+     -0.4875930600190622
+    ]
+   },
+   "aggregate_all_budgets": {
+    "mean": -0.599298302055999,
+    "median": -0.561022396167548,
+    "split_sd": 0.14901710688213204,
+    "range": [
+     -0.9231528173198598,
+     -0.43825951398688545
+    ],
+    "bootstrap_95_ci_for_mean": [
+     -0.7042558052582981,
+     -0.5165600533543051
+    ],
+    "t_95_ci_for_mean": [
+     -0.7238797210901922,
+     -0.47471688302180576
+    ]
+   },
+   "per_split": null,
+   "task_prediction_micro_mean": 0.8992834761773107
+  }
+ },
+ "split_seeds": [
+  1001,
+  1002,
+  1003,
+  1004,
+  1005,
+  1006,
+  1007,
+  1008
+ ],
+ "seeds": 1,
+ "fit_seconds": 155.96435952186584,
+ "runtime": {
+  "python": "3.11.17",
+  "numpy": "2.3.5"
+ },
+ "adapter_notes": "Official SaveRouter package (pinned git clone, see runtime file saverouter_meta.json in each workdir), paper profile 'llmrouterbench' (= 'routerbench'): prior_strength 40, prior_ridge_alpha 10, residual_ridge_alpha 200, residual_gamma 2.0, min_model_observations 8, seed 42, acquisition beta 0.35 / prior_strength 10 / Beta(1,1), seed_stride 1009, reset_each_pass. FULL SUPERVISION: simulate_fixed_k_supervision(..., k = n_models), so every training row reveals every model's outcome (density 1.0; acquisition order is then irrelevant because fit() lexsorts observations). Rewards are the pool's (fractional where applicable) training scores; no cost passed to the collector (costs only enter SaveRouter's own cost-aware routing, which we do not use - the hull lambda-grid prices cost). GROUPS: SaveRouter's own GroupAssigner(strategy='auto', seed=42) fitted on the training rows with labels = ctx['labels_train']; it fits LogisticRegression(C=10, class_weight='balanced', max_iter=1000) on the grouping representation and keeps label groups if training accuracy >= 0.8 and <= 128 classes (else latent KMeans; the chosen strategy and training accuracy are logged per split). Test rows get the classifier's predicted group - this is SaveRouter's own unseen-query assignment, no test labels used. Grouping representation = the pool-default MiniLM-384 (all-MiniLM-L6-v2) features, L2-normalized by the driver, matching SaveRouter's MiniLMEncoder(normalize_embeddings=True). RESIDUAL FEATURES: SaveRouter's TextFeatureEncoder (word 1-2gram TF-IDF max 30k, min_df 2 + char_wb 3-5 TF-IDF max 30k, min_df 3, sublinear tf), fitted on the TRAINING rows' full query text (no truncation), include_dense_context=False as in the LLMRouterBench/RouterBench profiles. Query text is read from the pool's committed train/test JSONL ('query' field) in committed row order; split indices are recomputed with the same seed_split_hull.stratified_split and checked against ctx labels and embeddings. SCORES: saverouter = router.predict_scores (unclipped, as the paper's final equation); saverouter_taskonly = router.group_scores_[predicted group] (the 'w/o Query Residual' arm: residual term dropped, same fit). Protocol differences from the paper: 70/30 stratified redraws instead of 20/80 seed-42 split; K = M instead of K = 4 (full supervision, as pre-registered)."
+}

@@ -1,0 +1,3130 @@
+{
+  "protocol": {
+    "pool": "FUSION",
+    "accounting": "exact_randomized_mixing_hull",
+    "task_classifier": "LogisticRegression(C=1, lbfgs) on L2-normalized MiniLM",
+    "task_classifier_fit": "train split only",
+    "task_policy_selection": "train split only",
+    "predicted_policy_groups": "(true task, predicted task) cells",
+    "evaluation_budgets": "query-router realized costs",
+    "draws": 8,
+    "head_seeds_per_draw": 1,
+    "split_seeds": [
+      1001,
+      1002,
+      1003,
+      1004,
+      1005,
+      1006,
+      1007,
+      1008
+    ],
+    "head_seeds": [
+      0
+    ],
+    "train_fraction": 0.6999528227708759,
+    "stratification": "native_dataset",
+    "feature_label": "raw_minilm384",
+    "feature_source": "routing/llmrouterbench/baselines/FusionBench/emb_minilm_l6.npy",
+    "bootstrap_seed": 20260831,
+    "bootstrap_repetitions": 20000,
+    "router_prediction_source": "/opt/pr8x3/repo/experiments/p1_open_routers/results/FUSION/predictions/saverouter"
+  },
+  "runtime": {
+    "python": "3.11.17",
+    "platform": "Linux-6.1.189-236.399.amzn2023.x86_64-x86_64-with-glibc2.34",
+    "numpy": "2.3.5",
+    "torch": "2.14.0+cpu"
+  },
+  "pool": {
+    "N": 6359,
+    "M": 20,
+    "D": 14
+  },
+  "task_prediction": {
+    "split_rows": [
+      {
+        "split_seed": 1001,
+        "n_train": 4451,
+        "n_test": 1908,
+        "micro": 0.9150943396226415,
+        "macro": 0.9163618206664566,
+        "per_task": {
+          "arc_challenge": 0.8466666666666667,
+          "boolq": 0.9066666666666666,
+          "commonsense_qa": 0.94,
+          "gpqa": 0.9666666666666667,
+          "gsm8k": 1.0,
+          "hellaswag": 0.98,
+          "human_eval": 0.8888888888888888,
+          "math": 0.9735099337748344,
+          "mbpp": 1.0,
+          "mmlu": 0.88,
+          "natural_qa": 0.84,
+          "openbook_qa": 0.8,
+          "squad": 0.9733333333333334,
+          "trivia_qa": 0.8333333333333334
+        }
+      },
+      {
+        "split_seed": 1002,
+        "n_train": 4451,
+        "n_test": 1908,
+        "micro": 0.9203354297693921,
+        "macro": 0.922506307158625,
+        "per_task": {
+          "arc_challenge": 0.8733333333333333,
+          "boolq": 0.96,
+          "commonsense_qa": 0.9533333333333334,
+          "gpqa": 0.9583333333333334,
+          "gsm8k": 1.0,
+          "hellaswag": 0.9666666666666667,
+          "human_eval": 0.9166666666666666,
+          "math": 0.9867549668874173,
+          "mbpp": 1.0,
+          "mmlu": 0.86,
+          "natural_qa": 0.8733333333333333,
+          "openbook_qa": 0.78,
+          "squad": 0.9666666666666667,
+          "trivia_qa": 0.82
+        }
+      },
+      {
+        "split_seed": 1003,
+        "n_train": 4451,
+        "n_test": 1908,
+        "micro": 0.9166666666666666,
+        "macro": 0.9150157678965626,
+        "per_task": {
+          "arc_challenge": 0.8,
+          "boolq": 0.98,
+          "commonsense_qa": 0.92,
+          "gpqa": 0.9833333333333333,
+          "gsm8k": 1.0,
+          "hellaswag": 0.9666666666666667,
+          "human_eval": 0.8333333333333334,
+          "math": 0.9668874172185431,
+          "mbpp": 1.0,
+          "mmlu": 0.8666666666666667,
+          "natural_qa": 0.9,
+          "openbook_qa": 0.8266666666666667,
+          "squad": 0.96,
+          "trivia_qa": 0.8066666666666666
+        }
+      },
+      {
+        "split_seed": 1004,
+        "n_train": 4451,
+        "n_test": 1908,
+        "micro": 0.9140461215932913,
+        "macro": 0.9169236833806371,
+        "per_task": {
+          "arc_challenge": 0.84,
+          "boolq": 0.9666666666666667,
+          "commonsense_qa": 0.92,
+          "gpqa": 0.9666666666666667,
+          "gsm8k": 1.0,
+          "hellaswag": 0.9733333333333334,
+          "human_eval": 0.9166666666666666,
+          "math": 0.9602649006622517,
+          "mbpp": 1.0,
+          "mmlu": 0.8666666666666667,
+          "natural_qa": 0.84,
+          "openbook_qa": 0.8066666666666666,
+          "squad": 0.9133333333333333,
+          "trivia_qa": 0.8666666666666667
+        }
+      },
+      {
+        "split_seed": 1005,
+        "n_train": 4451,
+        "n_test": 1908,
+        "micro": 0.9082809224318659,
+        "macro": 0.9133125722695257,
+        "per_task": {
+          "arc_challenge": 0.8,
+          "boolq": 0.94,
+          "commonsense_qa": 0.88,
+          "gpqa": 0.975,
+          "gsm8k": 1.0,
+          "hellaswag": 0.98,
+          "human_eval": 0.9444444444444444,
+          "math": 0.9602649006622517,
+          "mbpp": 1.0,
+          "mmlu": 0.8933333333333333,
+          "natural_qa": 0.86,
+          "openbook_qa": 0.7933333333333333,
+          "squad": 0.92,
+          "trivia_qa": 0.84
+        }
+      },
+      {
+        "split_seed": 1006,
+        "n_train": 4451,
+        "n_test": 1908,
+        "micro": 0.9208595387840671,
+        "macro": 0.9241332912856094,
+        "per_task": {
+          "arc_challenge": 0.8333333333333334,
+          "boolq": 0.96,
+          "commonsense_qa": 0.9533333333333334,
+          "gpqa": 0.9333333333333333,
+          "gsm8k": 1.0,
+          "hellaswag": 0.98,
+          "human_eval": 0.9444444444444444,
+          "math": 0.9867549668874173,
+          "mbpp": 1.0,
+          "mmlu": 0.88,
+          "natural_qa": 0.88,
+          "openbook_qa": 0.82,
+          "squad": 0.9133333333333333,
+          "trivia_qa": 0.8533333333333334
+        }
+      },
+      {
+        "split_seed": 1007,
+        "n_train": 4451,
+        "n_test": 1908,
+        "micro": 0.9219077568134172,
+        "macro": 0.9269665194996322,
+        "per_task": {
+          "arc_challenge": 0.8533333333333334,
+          "boolq": 0.96,
+          "commonsense_qa": 0.9466666666666667,
+          "gpqa": 0.9583333333333334,
+          "gsm8k": 1.0,
+          "hellaswag": 0.98,
+          "human_eval": 0.9722222222222222,
+          "math": 0.9536423841059603,
+          "mbpp": 1.0,
+          "mmlu": 0.88,
+          "natural_qa": 0.8933333333333333,
+          "openbook_qa": 0.82,
+          "squad": 0.9266666666666666,
+          "trivia_qa": 0.8333333333333334
+        }
+      },
+      {
+        "split_seed": 1008,
+        "n_train": 4451,
+        "n_test": 1908,
+        "micro": 0.9135220125786163,
+        "macro": 0.913544360348996,
+        "per_task": {
+          "arc_challenge": 0.8533333333333334,
+          "boolq": 0.92,
+          "commonsense_qa": 0.94,
+          "gpqa": 0.975,
+          "gsm8k": 1.0,
+          "hellaswag": 0.96,
+          "human_eval": 0.8611111111111112,
+          "math": 0.9735099337748344,
+          "mbpp": 1.0,
+          "mmlu": 0.86,
+          "natural_qa": 0.86,
+          "openbook_qa": 0.7733333333333333,
+          "squad": 0.9733333333333334,
+          "trivia_qa": 0.84
+        }
+      }
+    ],
+    "micro_mean": 0.9163390985324948,
+    "micro_range": [
+      0.9082809224318659,
+      0.9219077568134172
+    ],
+    "micro_bootstrap_95_ci": [
+      0.9132599580712788,
+      0.9192216981132075
+    ],
+    "macro_mean": 0.9185955403132556,
+    "macro_range": [
+      0.9133125722695257,
+      0.9269665194996322
+    ],
+    "macro_bootstrap_95_ci": [
+      0.9154659741932092,
+      0.9220957177020919
+    ]
+  },
+  "cells": [
+    {
+      "split_seed": 1001,
+      "head_seed": 0,
+      "summary_all": {
+        "n_cells": 13,
+        "router_gain": 9.078495820575121,
+        "router_gain_range": [
+          -5.361317647611941e-07,
+          9.856936052720116
+        ],
+        "true_task_gain": 9.313915356348346,
+        "true_task_gain_range": [
+          1.8342559194195474e-05,
+          10.264401540268778
+        ],
+        "predicted_task_gain": 9.163028215841976,
+        "predicted_task_gain_range": [
+          0.00019265221137487742,
+          9.909871095421863
+        ],
+        "predicted_minus_true": -0.24532997032444825,
+        "predicted_minus_true_range": [
+          -0.6792352150352201,
+          0.00017430965218068195
+        ],
+        "router_minus_true": -0.37869458470353834,
+        "router_minus_true_range": [
+          -2.1299508286324667,
+          0.025420906931117315
+        ],
+        "router_minus_predicted": -0.0027250714256012998,
+        "router_minus_predicted_range": [
+          -2.0198868300387574,
+          0.3066453997175529
+        ],
+        "true_task_share": 104.13379457236326,
+        "true_task_share_range": [
+          -3421.278200586695,
+          152.96454651422596
+        ],
+        "predicted_task_share": 100.0284191064297,
+        "predicted_task_share_range": [
+          -35933.74316492688,
+          150.22763367347224
+        ]
+      },
+      "summary_gain_ge_1pp": {
+        "n_cells": 12,
+        "router_gain": 9.225933653082322,
+        "router_gain_range": [
+          4.02146524196214,
+          9.856936052720116
+        ],
+        "true_task_gain": 9.458481134749032,
+        "true_task_gain_range": [
+          6.151416070594607,
+          10.264401540268778
+        ],
+        "predicted_task_gain": 9.172725953654819,
+        "predicted_task_gain_range": [
+          6.0413520720008975,
+          9.909871095421863
+        ],
+        "predicted_minus_true": -0.2510470150440369,
+        "predicted_minus_true_range": [
+          -0.6792352150352201,
+          -0.1100639985937093
+        ],
+        "router_minus_true": -0.39308003612610065,
+        "router_minus_true_range": [
+          -2.1299508286324667,
+          0.025420906931117315
+        ],
+        "router_minus_predicted": -0.015938165725692954,
+        "router_minus_predicted_range": [
+          -2.0198868300387574,
+          0.3066453997175529
+        ],
+        "true_task_share": 104.1860088021796,
+        "true_task_share_range": [
+          99.74169546326372,
+          152.96454651422596
+        ],
+        "predicted_task_share": 100.16700556078396,
+        "predicted_task_share_range": [
+          96.76181659298472,
+          150.22763367347224
+        ]
+      },
+      "budget_rows": [
+        {
+          "lambda": 0.001,
+          "cost": 42.98443603515625,
+          "best_single_accuracy": 59.21944069386834,
+          "router_accuracy": 67.79467010498047,
+          "true_task_accuracy": 68.2467243644562,
+          "predicted_task_accuracy": 67.56748914942098,
+          "router_gain": 8.575229411112126,
+          "true_task_gain": 9.027283670587856,
+          "predicted_task_gain": 8.348048455552636,
+          "predicted_minus_true": -0.6792352150352201,
+          "router_minus_true": -0.4520542594757302,
+          "router_minus_predicted": 0.22718095555948992,
+          "true_task_share": 105.27162875537697,
+          "predicted_task_share": 97.35073028757574
+        },
+        {
+          "lambda": 0.0013197340148878116,
+          "cost": 41.51346206665039,
+          "best_single_accuracy": 58.80595352278345,
+          "router_accuracy": 67.6875228881836,
+          "true_task_accuracy": 68.11361536619788,
+          "predicted_task_accuracy": 67.48263740648284,
+          "router_gain": 8.881569365400146,
+          "true_task_gain": 9.30766184341443,
+          "predicted_task_gain": 8.67668388369939,
+          "predicted_minus_true": -0.6309779597150396,
+          "router_minus_true": -0.42609247801428296,
+          "router_minus_predicted": 0.2048854817007566,
+          "true_task_share": 104.79749085419755,
+          "predicted_task_share": 97.69313875429575
+        },
+        {
+          "lambda": 0.0017416978700519029,
+          "cost": 39.33658218383789,
+          "best_single_accuracy": 58.194037932292034,
+          "router_accuracy": 67.66371154785156,
+          "true_task_accuracy": 67.91662867116874,
+          "predicted_task_accuracy": 67.35706614813401,
+          "router_gain": 9.469673615559529,
+          "true_task_gain": 9.722590738876704,
+          "predicted_task_gain": 9.163028215841976,
+          "predicted_minus_true": -0.5595625230347281,
+          "router_minus_true": -0.2529171233171752,
+          "router_minus_predicted": 0.3066453997175529,
+          "true_task_share": 102.67081140897622,
+          "predicted_task_share": 96.76181659298472
+        },
+        {
+          "lambda": 0.0022985779227651477,
+          "cost": 37.52202224731445,
+          "best_single_accuracy": 57.68396958915257,
+          "router_accuracy": 67.2232437133789,
+          "true_task_accuracy": 67.75242844696241,
+          "predicted_task_accuracy": 67.25239497340469,
+          "router_gain": 9.539274124226338,
+          "true_task_gain": 10.068458857809844,
+          "predicted_task_gain": 9.568425384252123,
+          "predicted_minus_true": -0.5000334735577212,
+          "router_minus_true": -0.5291847335835058,
+          "router_minus_predicted": -0.02915126002578461,
+          "true_task_share": 105.5474318768088,
+          "predicted_task_share": 100.30559201513825
+        },
+        {
+          "lambda": 0.003033511470543335,
+          "cost": 34.99435043334961,
+          "best_single_accuracy": 56.973447248061134,
+          "router_accuracy": 66.83038330078125,
+          "true_task_accuracy": 67.23784878832991,
+          "predicted_task_accuracy": 66.883318343483,
+          "router_gain": 9.856936052720116,
+          "true_task_gain": 10.264401540268778,
+          "predicted_task_gain": 9.909871095421863,
+          "predicted_minus_true": -0.3545304448469153,
+          "router_minus_true": -0.40746548754866296,
+          "router_minus_predicted": -0.05293504270174765,
+          "true_task_share": 104.13379457236326,
+          "predicted_task_share": 100.53703343938342
+        },
+        {
+          "lambda": 0.0040034282722283855,
+          "cost": 30.968183517456055,
+          "best_single_accuracy": 55.84170161284815,
+          "router_accuracy": 65.43057250976562,
+          "true_task_accuracy": 65.69006164095485,
+          "predicted_task_accuracy": 65.43329758119123,
+          "router_gain": 9.588870896917477,
+          "true_task_gain": 9.848360028106704,
+          "predicted_task_gain": 9.591595968343078,
+          "predicted_minus_true": -0.2567640597636256,
+          "router_minus_true": -0.2594891311892269,
+          "router_minus_predicted": -0.0027250714256012998,
+          "true_task_share": 102.70614897185283,
+          "predicted_task_share": 100.0284191064297
+        },
+        {
+          "lambda": 0.005283460467023342,
+          "cost": 30.770490646362305,
+          "best_single_accuracy": 55.786130632149394,
+          "router_accuracy": 65.62757873535156,
+          "true_task_accuracy": 65.60215782842045,
+          "predicted_task_accuracy": 65.356827858096,
+          "router_gain": 9.841448103202168,
+          "true_task_gain": 9.816027196271051,
+          "predicted_task_gain": 9.570697225946603,
+          "predicted_minus_true": -0.24532997032444825,
+          "router_minus_true": 0.025420906931117315,
+          "router_minus_predicted": 0.27075087725556557,
+          "true_task_share": 99.74169546326372,
+          "predicted_task_share": 97.24887156426229
+        },
+        {
+          "lambda": 0.0069727624946457475,
+          "cost": 29.61224937438965,
+          "best_single_accuracy": 55.46055185425423,
+          "router_accuracy": 64.83392333984375,
+          "true_task_accuracy": 65.06359876740395,
+          "predicted_task_accuracy": 64.87489535559219,
+          "router_gain": 9.373371485589523,
+          "true_task_gain": 9.603046913149718,
+          "predicted_task_gain": 9.41434350133796,
+          "predicted_minus_true": -0.18870341181175831,
+          "router_minus_true": -0.22967542756019554,
+          "router_minus_predicted": -0.04097201574843723,
+          "true_task_share": 102.45029686397572,
+          "predicted_task_share": 100.43711076437573
+        },
+        {
+          "lambda": 0.009202191841917987,
+          "cost": 28.827516555786133,
+          "best_single_accuracy": 55.239965385581755,
+          "router_accuracy": 64.17518615722656,
+          "true_task_accuracy": 64.5538807419301,
+          "predicted_task_accuracy": 64.42238907704942,
+          "router_gain": 8.935220771644808,
+          "true_task_gain": 9.313915356348346,
+          "predicted_task_gain": 9.182423691467662,
+          "predicted_minus_true": -0.1314916648806843,
+          "router_minus_true": -0.37869458470353834,
+          "router_minus_predicted": -0.24720291982285403,
+          "true_task_share": 104.23822303199596,
+          "predicted_task_share": 102.76661233270622
+        },
+        {
+          "lambda": 0.012144445585302291,
+          "cost": 28.518827438354492,
+          "best_single_accuracy": 55.15319363254988,
+          "router_accuracy": 64.231689453125,
+          "true_task_accuracy": 64.22372333449522,
+          "predicted_task_accuracy": 64.06684388578101,
+          "router_gain": 9.078495820575121,
+          "true_task_gain": 9.07052970194534,
+          "predicted_task_gain": 8.913650253231133,
+          "predicted_minus_true": -0.15687944871420711,
+          "router_minus_true": 0.00796611862978125,
+          "router_minus_predicted": 0.16484556734398836,
+          "true_task_share": 99.91225287991291,
+          "predicted_task_share": 98.18421938389409
+        },
+        {
+          "lambda": 0.016027437930877554,
+          "cost": 26.6214542388916,
+          "best_single_accuracy": 54.61984668451714,
+          "router_accuracy": 61.1585807800293,
+          "true_task_accuracy": 61.689571027768196,
+          "predicted_task_accuracy": 61.55172271594561,
+          "router_gain": 6.5387340955121545,
+          "true_task_gain": 7.069724343251053,
+          "predicted_task_gain": 6.931876031428466,
+          "predicted_minus_true": -0.13784831182258728,
+          "router_minus_true": -0.5309902477388988,
+          "router_minus_predicted": -0.3931419359163115,
+          "true_task_share": 108.12068880585528,
+          "predicted_task_share": 106.01250838730608
+        },
+        {
+          "lambda": 0.021151955008882235,
+          "cost": 26.231159210205078,
+          "best_single_accuracy": 54.5101357101863,
+          "router_accuracy": 58.53160095214844,
+          "true_task_accuracy": 60.661551780780904,
+          "predicted_task_accuracy": 60.551487782187195,
+          "router_gain": 4.02146524196214,
+          "true_task_gain": 6.151416070594607,
+          "predicted_task_gain": 6.0413520720008975,
+          "predicted_minus_true": -0.1100639985937093,
+          "router_minus_true": -2.1299508286324667,
+          "router_minus_predicted": -2.0198868300387574,
+          "true_task_share": 152.96454651422596,
+          "predicted_task_share": 150.22763367347224
+        },
+        {
+          "lambda": 0.02791495450659851,
+          "cost": 24.444059371948242,
+          "best_single_accuracy": 54.007786333250905,
+          "router_accuracy": 54.00778579711914,
+          "true_task_accuracy": 54.0078046758101,
+          "predicted_task_accuracy": 54.00797898546228,
+          "router_gain": -5.361317647611941e-07,
+          "true_task_gain": 1.8342559194195474e-05,
+          "predicted_task_gain": 0.00019265221137487742,
+          "predicted_minus_true": 0.00017430965218068195,
+          "router_minus_true": -1.8878690958956668e-05,
+          "router_minus_predicted": -0.00019318834313963862,
+          "true_task_share": -3421.278200586695,
+          "predicted_task_share": -35933.74316492688
+        }
+      ]
+    },
+    {
+      "split_seed": 1002,
+      "head_seed": 0,
+      "summary_all": {
+        "n_cells": 13,
+        "router_gain": 8.900494407964203,
+        "router_gain_range": [
+          -5.287167894607592e-07,
+          9.987275677546883
+        ],
+        "true_task_gain": 9.32125299773606,
+        "true_task_gain_range": [
+          1.255236162478468e-05,
+          10.06835254498501
+        ],
+        "predicted_task_gain": 8.999556495690626,
+        "predicted_task_gain_range": [
+          1.2783950602113237e-05,
+          10.018162156327683
+        ],
+        "predicted_minus_true": -0.2152587079048942,
+        "predicted_minus_true_range": [
+          -0.39562626990063166,
+          2.315889773285562e-07
+        ],
+        "router_minus_true": -0.32509478966254335,
+        "router_minus_true_range": [
+          -2.5798893065738824,
+          -1.308107841424544e-05
+        ],
+        "router_minus_predicted": -0.1536188476613205,
+        "router_minus_predicted_range": [
+          -2.371024948366056,
+          0.20601098876629464
+        ],
+        "true_task_share": 103.51503065652317,
+        "true_task_share_range": [
+          -2374.1182188647526,
+          168.97666846336884
+        ],
+        "predicted_task_share": 101.56933770332463,
+        "predicted_task_share_range": [
+          -2417.9203038268656,
+          163.39241042826427
+        ]
+      },
+      "summary_gain_ge_1pp": {
+        "n_cells": 12,
+        "router_gain": 9.016684259072807,
+        "router_gain_range": [
+          3.7402347258101827,
+          9.987275677546883
+        ],
+        "true_task_gain": 9.447526017901055,
+        "true_task_gain_range": [
+          6.320124032384065,
+          10.06835254498501
+        ],
+        "predicted_task_gain": 9.17904841292589,
+        "predicted_task_gain_range": [
+          6.111259674176239,
+          10.018162156327683
+        ],
+        "predicted_minus_true": -0.22106128311163786,
+        "predicted_minus_true_range": [
+          -0.39562626990063166,
+          -0.05019038865732739
+        ],
+        "router_minus_true": -0.3757940941251334,
+        "router_minus_true_range": [
+          -2.5798893065738824,
+          -0.020852869552086872
+        ],
+        "router_minus_predicted": -0.22932040983589275,
+        "router_minus_predicted_range": [
+          -2.371024948366056,
+          0.20601098876629464
+        ],
+        "true_task_share": 104.00414291581322,
+        "true_task_share_range": [
+          100.21693612622666,
+          168.97666846336884
+        ],
+        "predicted_task_share": 102.39142473439648,
+        "predicted_task_share_range": [
+          97.85683089075808,
+          163.39241042826427
+        ]
+      },
+      "budget_rows": [
+        {
+          "lambda": 0.001,
+          "cost": 42.957820892333984,
+          "best_single_accuracy": 59.31245725219205,
+          "router_accuracy": 68.21295166015625,
+          "true_task_accuracy": 68.43800655978984,
+          "predicted_task_accuracy": 68.04238028988921,
+          "router_gain": 8.900494407964203,
+          "true_task_gain": 9.125549307597794,
+          "predicted_task_gain": 8.729923037697162,
+          "predicted_minus_true": -0.39562626990063166,
+          "router_minus_true": -0.22505489963359082,
+          "router_minus_predicted": 0.17057137026704083,
+          "true_task_share": 102.52856627191643,
+          "predicted_task_share": 98.08357421005273
+        },
+        {
+          "lambda": 0.0013197340148878116,
+          "cost": 41.81888198852539,
+          "best_single_accuracy": 58.996749302904526,
+          "router_accuracy": 68.12962341308594,
+          "true_task_accuracy": 68.31800230064059,
+          "predicted_task_accuracy": 67.98742262512623,
+          "router_gain": 9.132874110181412,
+          "true_task_gain": 9.32125299773606,
+          "predicted_task_gain": 8.990673322221703,
+          "predicted_minus_true": -0.3305796755143575,
+          "router_minus_true": -0.1883788875546486,
+          "router_minus_predicted": 0.14220078795970892,
+          "true_task_share": 102.06264627413009,
+          "predicted_task_share": 98.44297877925217
+        },
+        {
+          "lambda": 0.0017416978700519029,
+          "cost": 40.00286102294922,
+          "best_single_accuracy": 58.49335772238341,
+          "router_accuracy": 68.10580444335938,
+          "true_task_accuracy": 68.12665731291146,
+          "predicted_task_accuracy": 67.89979345459308,
+          "router_gain": 9.612446720975967,
+          "true_task_gain": 9.633299590528054,
+          "predicted_task_gain": 9.406435732209673,
+          "predicted_minus_true": -0.22686385831838152,
+          "router_minus_true": -0.020852869552086872,
+          "router_minus_predicted": 0.20601098876629464,
+          "true_task_share": 100.21693612622666,
+          "predicted_task_share": 97.85683089075808
+        },
+        {
+          "lambda": 0.0022985779227651477,
+          "cost": 37.33088302612305,
+          "best_single_accuracy": 57.752699298039055,
+          "router_accuracy": 67.73997497558594,
+          "true_task_accuracy": 67.82105184302407,
+          "predicted_task_accuracy": 67.77086145436674,
+          "router_gain": 9.987275677546883,
+          "true_task_gain": 10.06835254498501,
+          "predicted_task_gain": 10.018162156327683,
+          "predicted_minus_true": -0.05019038865732739,
+          "router_minus_true": -0.08107686743812792,
+          "router_minus_predicted": -0.03088647878080053,
+          "true_task_share": 100.81180163696094,
+          "predicted_task_share": 100.30925829803856
+        },
+        {
+          "lambda": 0.003033511470543335,
+          "cost": 34.691471099853516,
+          "best_single_accuracy": 57.02106801932771,
+          "router_accuracy": 66.8098373413086,
+          "true_task_accuracy": 67.0698168141503,
+          "predicted_task_accuracy": 66.96345618896991,
+          "router_gain": 9.788769321980887,
+          "true_task_gain": 10.048748794822593,
+          "predicted_task_gain": 9.942388169642207,
+          "predicted_minus_true": -0.10636062518038614,
+          "router_minus_true": -0.25997947284170664,
+          "router_minus_predicted": -0.1536188476613205,
+          "true_task_share": 102.65589538674608,
+          "predicted_task_share": 101.56933770332463
+        },
+        {
+          "lambda": 0.0040034282722283855,
+          "cost": 32.44135665893555,
+          "best_single_accuracy": 56.39734798181828,
+          "router_accuracy": 65.88920593261719,
+          "true_task_accuracy": 66.31569933120491,
+          "predicted_task_accuracy": 66.19422790462765,
+          "router_gain": 9.49185795079891,
+          "true_task_gain": 9.918351349386633,
+          "predicted_task_gain": 9.796879922809374,
+          "predicted_minus_true": -0.12147142657725851,
+          "router_minus_true": -0.4264933985877235,
+          "router_minus_predicted": -0.305021972010465,
+          "true_task_share": 104.49325517510327,
+          "predicted_task_share": 103.21351176546834
+        },
+        {
+          "lambda": 0.005283460467023342,
+          "cost": 30.85807228088379,
+          "best_single_accuracy": 55.958469774688666,
+          "router_accuracy": 64.7780990600586,
+          "true_task_accuracy": 65.6994919257264,
+          "predicted_task_accuracy": 65.56938121002929,
+          "router_gain": 8.819629285369928,
+          "true_task_gain": 9.74102215103774,
+          "predicted_task_gain": 9.610911435340626,
+          "predicted_minus_true": -0.1301107156971142,
+          "router_minus_true": -0.9213928656678121,
+          "router_minus_predicted": -0.7912821499706979,
+          "true_task_share": 110.44707023226277,
+          "predicted_task_share": 108.97183004373305
+        },
+        {
+          "lambda": 0.0069727624946457475,
+          "cost": 29.825532913208008,
+          "best_single_accuracy": 55.672255224252744,
+          "router_accuracy": 64.92095947265625,
+          "true_task_accuracy": 65.2460542623188,
+          "predicted_task_accuracy": 65.0307955544139,
+          "router_gain": 9.248704248403506,
+          "true_task_gain": 9.57379903806605,
+          "predicted_task_gain": 9.358540330161155,
+          "predicted_minus_true": -0.2152587079048942,
+          "router_minus_true": -0.32509478966254335,
+          "router_minus_predicted": -0.10983608175764914,
+          "true_task_share": 103.51503065652317,
+          "predicted_task_share": 101.18758345826237
+        },
+        {
+          "lambda": 0.009202191841917987,
+          "cost": 28.82313346862793,
+          "best_single_accuracy": 55.39439530397338,
+          "router_accuracy": 63.825714111328125,
+          "true_task_accuracy": 64.67921191479716,
+          "predicted_task_accuracy": 64.39395179966401,
+          "router_gain": 8.431318807354742,
+          "true_task_gain": 9.284816610823782,
+          "predicted_task_gain": 8.999556495690626,
+          "predicted_minus_true": -0.2852601151331555,
+          "router_minus_true": -0.8534978034690397,
+          "router_minus_predicted": -0.5682376883358842,
+          "true_task_share": 110.12294544863519,
+          "predicted_task_share": 106.7396062385899
+        },
+        {
+          "lambda": 0.012144445585302291,
+          "cost": 28.605304718017578,
+          "best_single_accuracy": 55.33401430555363,
+          "router_accuracy": 63.277774810791016,
+          "true_task_accuracy": 64.47050246618704,
+          "predicted_task_accuracy": 64.17183445676936,
+          "router_gain": 7.943760505237385,
+          "true_task_gain": 9.136488160633412,
+          "predicted_task_gain": 8.83782015121573,
+          "predicted_minus_true": -0.2986680094176819,
+          "router_minus_true": -1.1927276553960269,
+          "router_minus_predicted": -0.894059645978345,
+          "true_task_share": 115.01464771766031,
+          "predicted_task_share": 111.2548665759609
+        },
+        {
+          "lambda": 0.016027437930877554,
+          "cost": 26.568035125732422,
+          "best_single_accuracy": 54.76929375471866,
+          "router_accuracy": 60.99800491333008,
+          "true_task_accuracy": 61.87426841835401,
+          "predicted_task_accuracy": 61.63521621155888,
+          "router_gain": 6.228711158611418,
+          "true_task_gain": 7.104974663635353,
+          "predicted_task_gain": 6.865922456840217,
+          "predicted_minus_true": -0.2390522067951366,
+          "router_minus_true": -0.8762635050239354,
+          "router_minus_predicted": -0.6372112982287987,
+          "true_task_share": 114.06813516809925,
+          "predicted_task_share": 110.23022712086804
+        },
+        {
+          "lambda": 0.021151955008882235,
+          "cost": 26.240135192871094,
+          "best_single_accuracy": 54.6784015962113,
+          "router_accuracy": 58.418636322021484,
+          "true_task_accuracy": 60.99852562859537,
+          "predicted_task_accuracy": 60.78966127038754,
+          "router_gain": 3.7402347258101827,
+          "true_task_gain": 6.320124032384065,
+          "predicted_task_gain": 6.111259674176239,
+          "predicted_minus_true": -0.20886435820782623,
+          "router_minus_true": -2.5798893065738824,
+          "router_minus_predicted": -2.371024948366056,
+          "true_task_share": 168.97666846336884,
+          "predicted_task_share": 163.39241042826427
+        },
+        {
+          "lambda": 0.02791495450659851,
+          "cost": 24.444059371948242,
+          "best_single_accuracy": 54.180538706207024,
+          "router_accuracy": 54.180538177490234,
+          "true_task_accuracy": 54.18055125856865,
+          "predicted_task_accuracy": 54.180551490157626,
+          "router_gain": -5.287167894607592e-07,
+          "true_task_gain": 1.255236162478468e-05,
+          "predicted_task_gain": 1.2783950602113237e-05,
+          "predicted_minus_true": 2.315889773285562e-07,
+          "router_minus_true": -1.308107841424544e-05,
+          "router_minus_predicted": -1.3312667391573996e-05,
+          "true_task_share": -2374.1182188647526,
+          "predicted_task_share": -2417.9203038268656
+        }
+      ]
+    },
+    {
+      "split_seed": 1003,
+      "head_seed": 0,
+      "summary_all": {
+        "n_cells": 13,
+        "router_gain": 8.622857061709702,
+        "router_gain_range": [
+          -5.28866245019799e-07,
+          9.751701749528443
+        ],
+        "true_task_gain": 9.142704496375615,
+        "true_task_gain_range": [
+          1.3425085171547835e-05,
+          10.01333968148463
+        ],
+        "predicted_task_gain": 8.885644457755319,
+        "predicted_task_gain_range": [
+          1.3075473873414012e-05,
+          9.75593836276905
+        ],
+        "predicted_minus_true": -0.3134404185663371,
+        "predicted_minus_true_range": [
+          -0.7264615407314281,
+          -3.4961129813382286e-07
+        ],
+        "router_minus_true": -0.5794868005595077,
+        "router_minus_true_range": [
+          -2.484049472996986,
+          0.26110652077959173
+        ],
+        "router_minus_predicted": -0.16612034397542175,
+        "router_minus_predicted_range": [
+          -1.8254322133812266,
+          0.6989711062168169
+        ],
+        "true_task_share": 106.48857652600856,
+        "true_task_share_range": [
+          -2538.4651219412285,
+          170.1423389886832
+        ],
+        "predicted_task_share": 102.84859544489545,
+        "predicted_task_share_range": [
+          -2472.3593151467835,
+          151.5449013812792
+        ]
+      },
+      "summary_gain_ge_1pp": {
+        "n_cells": 12,
+        "router_gain": 8.632982941879835,
+        "router_gain_range": [
+          3.5414408883595456,
+          9.751701749528443
+        ],
+        "true_task_gain": 9.188579171123159,
+        "true_task_gain_range": [
+          6.025490361356532,
+          10.01333968148463
+        ],
+        "predicted_task_gain": 8.926055649939801,
+        "predicted_task_gain_range": [
+          5.366873101740772,
+          9.75593836276905
+        ],
+        "predicted_minus_true": -0.33191953597708945,
+        "predicted_minus_true_range": [
+          -0.7264615407314281,
+          -0.22246802922674647
+        ],
+        "router_minus_true": -0.5946571948902246,
+        "router_minus_true_range": [
+          -2.484049472996986,
+          0.26110652077959173
+        ],
+        "router_minus_predicted": -0.2160833629842962,
+        "router_minus_predicted_range": [
+          -1.8254322133812266,
+          0.6989711062168169
+        ],
+        "true_task_share": 106.68800675295053,
+        "true_task_share_range": [
+          97.29855468344913,
+          170.1423389886832
+        ],
+        "predicted_task_share": 103.0053326036022,
+        "predicted_task_share_range": [
+          92.76834521154022,
+          151.5449013812792
+        ]
+      },
+      "budget_rows": [
+        {
+          "lambda": 0.001,
+          "cost": 43.457664489746094,
+          "best_single_accuracy": 58.32607812483868,
+          "router_accuracy": 66.67623901367188,
+          "true_task_accuracy": 66.98085810202458,
+          "predicted_task_accuracy": 66.38976219182773,
+          "router_gain": 8.350160888833194,
+          "true_task_gain": 8.654779977185903,
+          "predicted_task_gain": 8.063684066989047,
+          "predicted_minus_true": -0.5910959101968558,
+          "router_minus_true": -0.3046190883527089,
+          "router_minus_predicted": 0.2864768218441469,
+          "true_task_share": 103.64806250332352,
+          "predicted_task_share": 96.56920596311795
+        },
+        {
+          "lambda": 0.0013197340148878116,
+          "cost": 42.0576286315918,
+          "best_single_accuracy": 57.937900089082845,
+          "router_accuracy": 66.58100891113281,
+          "true_task_accuracy": 66.85412446585343,
+          "predicted_task_accuracy": 66.31647581625393,
+          "router_gain": 8.643108822049967,
+          "true_task_gain": 8.916224376770586,
+          "predicted_task_gain": 8.378575727171082,
+          "predicted_minus_true": -0.5376486495995039,
+          "router_minus_true": -0.27311555472061855,
+          "router_minus_predicted": 0.2645330948788853,
+          "true_task_share": 103.15992266606497,
+          "predicted_task_share": 96.93937563062936
+        },
+        {
+          "lambda": 0.0017416978700519029,
+          "cost": 39.44381332397461,
+          "best_single_accuracy": 57.21318601406124,
+          "router_accuracy": 66.87862396240234,
+          "true_task_accuracy": 66.61751744162275,
+          "predicted_task_accuracy": 66.17965285618553,
+          "router_gain": 9.6654379483411,
+          "true_task_gain": 9.404331427561509,
+          "predicted_task_gain": 8.966466842124284,
+          "predicted_minus_true": -0.4378645854372252,
+          "router_minus_true": 0.26110652077959173,
+          "router_minus_predicted": 0.6989711062168169,
+          "true_task_share": 97.29855468344913,
+          "predicted_task_share": 92.76834521154022
+        },
+        {
+          "lambda": 0.0022985779227651477,
+          "cost": 37.15266799926758,
+          "best_single_accuracy": 56.57793636199274,
+          "router_accuracy": 65.9045639038086,
+          "true_task_accuracy": 66.41011905514182,
+          "predicted_task_accuracy": 66.05972040175398,
+          "router_gain": 9.326627541815853,
+          "true_task_gain": 9.832182693149079,
+          "predicted_task_gain": 9.481784039761237,
+          "predicted_minus_true": -0.3503986533878418,
+          "router_minus_true": -0.5055551513332261,
+          "router_minus_predicted": -0.15515649794538433,
+          "true_task_share": 105.42055688475362,
+          "predicted_task_share": 101.66358629901046
+        },
+        {
+          "lambda": 0.003033511470543335,
+          "cost": 33.736595153808594,
+          "best_single_accuracy": 55.630786016217115,
+          "router_accuracy": 65.02926635742188,
+          "true_task_accuracy": 65.63909394664282,
+          "predicted_task_accuracy": 65.37525911158211,
+          "router_gain": 9.39848034120476,
+          "true_task_gain": 10.008307930425701,
+          "predicted_task_gain": 9.744473095364995,
+          "predicted_minus_true": -0.26383483506070604,
+          "router_minus_true": -0.6098275892209415,
+          "router_minus_predicted": -0.34599275416023545,
+          "true_task_share": 106.48857652600856,
+          "predicted_task_share": 103.68136913202164
+        },
+        {
+          "lambda": 0.0040034282722283855,
+          "cost": 32.7514533996582,
+          "best_single_accuracy": 55.35764273289343,
+          "router_accuracy": 65.10934448242188,
+          "true_task_accuracy": 65.3686621102631,
+          "predicted_task_accuracy": 65.10829408785445,
+          "router_gain": 9.751701749528443,
+          "true_task_gain": 10.01101937736967,
+          "predicted_task_gain": 9.750651354961015,
+          "predicted_minus_true": -0.260368022408656,
+          "router_minus_true": -0.25931762784122725,
+          "router_minus_predicted": 0.0010503945674287252,
+          "true_task_share": 102.65920384463939,
+          "predicted_task_share": 99.98922860240799
+        },
+        {
+          "lambda": 0.005283460467023342,
+          "cost": 31.908424377441406,
+          "best_single_accuracy": 55.12390204116523,
+          "router_accuracy": 64.07759857177734,
+          "true_task_accuracy": 65.13724172264986,
+          "predicted_task_accuracy": 64.87984040393428,
+          "router_gain": 8.953696530612113,
+          "true_task_gain": 10.01333968148463,
+          "predicted_task_gain": 9.75593836276905,
+          "predicted_minus_true": -0.2574013187155799,
+          "router_minus_true": -1.0596431508725175,
+          "router_minus_predicted": -0.8022418321569376,
+          "true_task_share": 111.83470030785236,
+          "predicted_task_share": 108.95989527246232
+        },
+        {
+          "lambda": 0.0069727624946457475,
+          "cost": 28.95110321044922,
+          "best_single_accuracy": 54.303946527157485,
+          "router_accuracy": 62.92680358886719,
+          "true_task_accuracy": 63.53840037302819,
+          "predicted_task_accuracy": 63.31593234380144,
+          "router_gain": 8.622857061709702,
+          "true_task_gain": 9.234453845870704,
+          "predicted_task_gain": 9.011985816643957,
+          "predicted_minus_true": -0.22246802922674647,
+          "router_minus_true": -0.6115967841610015,
+          "router_minus_predicted": -0.38912875493425503,
+          "true_task_share": 107.09273944568595,
+          "predicted_task_share": 104.51275896317712
+        },
+        {
+          "lambda": 0.009202191841917987,
+          "cost": 28.847009658813477,
+          "best_single_accuracy": 54.27508524465999,
+          "router_accuracy": 62.736328125,
+          "true_task_accuracy": 63.417789741035605,
+          "predicted_task_accuracy": 63.16072970241531,
+          "router_gain": 8.46124288034001,
+          "true_task_gain": 9.142704496375615,
+          "predicted_task_gain": 8.885644457755319,
+          "predicted_minus_true": -0.2570600386202955,
+          "router_minus_true": -0.6814616160356053,
+          "router_minus_predicted": -0.4244015774153098,
+          "true_task_share": 108.05391862251118,
+          "predicted_task_share": 105.01583022042095
+        },
+        {
+          "lambda": 0.012144445585302291,
+          "cost": 28.677350997924805,
+          "best_single_accuracy": 54.22804518825775,
+          "router_accuracy": 62.6417236328125,
+          "true_task_accuracy": 63.22121043337201,
+          "predicted_task_accuracy": 62.90777001480567,
+          "router_gain": 8.413678444554748,
+          "true_task_gain": 8.993165245114255,
+          "predicted_task_gain": 8.679724826547918,
+          "predicted_minus_true": -0.3134404185663371,
+          "router_minus_true": -0.5794868005595077,
+          "router_minus_predicted": -0.26604638199317066,
+          "true_task_share": 106.8874369798925,
+          "predicted_task_share": 103.16206976230895
+        },
+        {
+          "lambda": 0.016027437930877554,
+          "cost": 26.59697151184082,
+          "best_single_accuracy": 53.65123308888807,
+          "router_accuracy": 59.48289108276367,
+          "true_task_accuracy": 60.37547296747052,
+          "predicted_task_accuracy": 59.649011426739094,
+          "router_gain": 5.831657993875602,
+          "true_task_gain": 6.724239878582452,
+          "predicted_task_gain": 5.997778337851024,
+          "predicted_minus_true": -0.7264615407314281,
+          "router_minus_true": -0.8925818847068498,
+          "router_minus_predicted": -0.16612034397542175,
+          "true_task_share": 115.30579957954048,
+          "predicted_task_share": 102.84859544489545
+        },
+        {
+          "lambda": 0.021151955008882235,
+          "cost": 26.269681930541992,
+          "best_single_accuracy": 53.560487822577954,
+          "router_accuracy": 57.1019287109375,
+          "true_task_accuracy": 59.585978183934486,
+          "predicted_task_accuracy": 58.92736092431873,
+          "router_gain": 3.5414408883595456,
+          "true_task_gain": 6.025490361356532,
+          "predicted_task_gain": 5.366873101740772,
+          "predicted_minus_true": -0.6586172596157596,
+          "router_minus_true": -2.484049472996986,
+          "router_minus_predicted": -1.8254322133812266,
+          "true_task_share": 170.1423389886832,
+          "predicted_task_share": 151.5449013812792
+        },
+        {
+          "lambda": 0.02791495450659851,
+          "cost": 24.444059371948242,
+          "best_single_accuracy": 53.05431037383695,
+          "router_accuracy": 53.0543098449707,
+          "true_task_accuracy": 53.05432379892212,
+          "predicted_task_accuracy": 53.05432344931082,
+          "router_gain": -5.28866245019799e-07,
+          "true_task_gain": 1.3425085171547835e-05,
+          "predicted_task_gain": 1.3075473873414012e-05,
+          "predicted_minus_true": -3.4961129813382286e-07,
+          "router_minus_true": -1.3953951416567634e-05,
+          "router_minus_predicted": -1.3604340118433811e-05,
+          "true_task_share": -2538.4651219412285,
+          "predicted_task_share": -2472.3593151467835
+        }
+      ]
+    },
+    {
+      "split_seed": 1004,
+      "head_seed": 0,
+      "summary_all": {
+        "n_cells": 13,
+        "router_gain": 8.36731187872104,
+        "router_gain_range": [
+          -5.403497311817773e-07,
+          9.420848094546486
+        ],
+        "true_task_gain": 9.542131564763622,
+        "true_task_gain_range": [
+          0.0002275185468079144,
+          10.43266657871348
+        ],
+        "predicted_task_gain": 9.00817632124059,
+        "predicted_task_gain_range": [
+          0.0009685997699975246,
+          9.873689299149206
+        ],
+        "predicted_minus_true": -0.5511640086295699,
+        "predicted_minus_true_range": [
+          -0.870795016389522,
+          0.0007410812231896102
+        ],
+        "router_minus_true": -1.1755635047052948,
+        "router_minus_true_range": [
+          -2.4435383649954545,
+          -0.00022805889653909617
+        ],
+        "router_minus_predicted": -0.6861775774456618,
+        "router_minus_predicted_range": [
+          -2.22138138355983,
+          0.3216028223616547
+        ],
+        "true_task_share": 113.99137278734484,
+        "true_task_share_range": [
+          -42105.794391776166,
+          164.00613409433066
+        ],
+        "predicted_task_share": 109.03446891175702,
+        "predicted_task_share_range": [
+          -179254.23371251408,
+          158.18694592546115
+        ]
+      },
+      "summary_gain_ge_1pp": {
+        "n_cells": 12,
+        "router_gain": 8.490117958200305,
+        "router_gain_range": [
+          3.817662790560398,
+          9.420848094546486
+        ],
+        "true_task_gain": 9.56942870230856,
+        "true_task_gain_range": [
+          6.261201155555852,
+          10.43266657871348
+        ],
+        "predicted_task_gain": 9.090256518622233,
+        "predicted_task_gain_range": [
+          6.039044174120228,
+          9.873689299149206
+        ],
+        "predicted_minus_true": -0.5550706440969222,
+        "predicted_minus_true_range": [
+          -0.870795016389522,
+          -0.22215698143562435
+        ],
+        "router_minus_true": -1.2033652215574762,
+        "router_minus_true_range": [
+          -2.4435383649954545,
+          -0.544917244730641
+        ],
+        "router_minus_predicted": -0.7514107669742209,
+        "router_minus_predicted_range": [
+          -2.22138138355983,
+          0.3216028223616547
+        ],
+        "true_task_share": 114.17116622065667,
+        "true_task_share_range": [
+          106.05651066372111,
+          164.00613409433066
+        ],
+        "predicted_task_share": 109.50191815204626,
+        "predicted_task_share_range": [
+          96.42552893682235,
+          158.18694592546115
+        ]
+      },
+      "budget_rows": [
+        {
+          "lambda": 0.001,
+          "cost": 42.69898223876953,
+          "best_single_accuracy": 58.69543226190396,
+          "router_accuracy": 67.062744140625,
+          "true_task_accuracy": 67.93096634111676,
+          "predicted_task_accuracy": 67.06862851562708,
+          "router_gain": 8.36731187872104,
+          "true_task_gain": 9.235534079212798,
+          "predicted_task_gain": 8.373196253723123,
+          "predicted_minus_true": -0.862337825489675,
+          "router_minus_true": -0.8682222004917577,
+          "router_minus_predicted": -0.00588437500208272,
+          "true_task_share": 110.37635758145623,
+          "predicted_task_share": 100.07032575201417
+        },
+        {
+          "lambda": 0.0013197340148878116,
+          "cost": 41.44204330444336,
+          "best_single_accuracy": 58.33933353152952,
+          "router_accuracy": 67.3365478515625,
+          "true_task_accuracy": 67.88146509629314,
+          "predicted_task_accuracy": 67.01494502920085,
+          "router_gain": 8.997214320032981,
+          "true_task_gain": 9.542131564763622,
+          "predicted_task_gain": 8.675611497671326,
+          "predicted_minus_true": -0.8665200670922957,
+          "router_minus_true": -0.544917244730641,
+          "router_minus_predicted": 0.3216028223616547,
+          "true_task_share": 106.05651066372111,
+          "predicted_task_share": 96.42552893682235
+        },
+        {
+          "lambda": 0.0017416978700519029,
+          "cost": 40.15724182128906,
+          "best_single_accuracy": 57.975341165281655,
+          "router_accuracy": 67.05083465576172,
+          "true_task_accuracy": 67.83086655802649,
+          "predicted_task_accuracy": 66.96007154163696,
+          "router_gain": 9.075493490480063,
+          "true_task_gain": 9.85552539274483,
+          "predicted_task_gain": 8.984730376355309,
+          "predicted_minus_true": -0.870795016389522,
+          "router_minus_true": -0.780031902264767,
+          "router_minus_predicted": 0.0907631141247549,
+          "true_task_share": 108.59492547796985,
+          "predicted_task_share": 98.99990987575538
+        },
+        {
+          "lambda": 0.0022985779227651477,
+          "cost": 37.00525665283203,
+          "best_single_accuracy": 57.08236388055117,
+          "router_accuracy": 66.50321197509766,
+          "true_task_accuracy": 67.50226465107542,
+          "predicted_task_accuracy": 66.82545119661819,
+          "router_gain": 9.420848094546486,
+          "true_task_gain": 10.41990077052425,
+          "predicted_task_gain": 9.743087316067019,
+          "predicted_minus_true": -0.676813454457232,
+          "router_minus_true": -0.9990526759777651,
+          "router_minus_predicted": -0.3222392215205332,
+          "true_task_share": 110.60469997978306,
+          "predicted_task_share": 103.42049057883727
+        },
+        {
+          "lambda": 0.003033511470543335,
+          "cost": 34.530723571777344,
+          "best_single_accuracy": 56.38131304636286,
+          "router_accuracy": 65.5688247680664,
+          "true_task_accuracy": 66.81397962507634,
+          "predicted_task_accuracy": 66.25500234551207,
+          "router_gain": 9.187511721703544,
+          "true_task_gain": 10.43266657871348,
+          "predicted_task_gain": 9.873689299149206,
+          "predicted_minus_true": -0.5589772795642745,
+          "router_minus_true": -1.2451548570099362,
+          "router_minus_predicted": -0.6861775774456618,
+          "true_task_share": 113.55268863568926,
+          "predicted_task_share": 107.4685899537381
+        },
+        {
+          "lambda": 0.0040034282722283855,
+          "cost": 32.39727020263672,
+          "best_single_accuracy": 55.77689224650012,
+          "router_accuracy": 64.38981628417969,
+          "true_task_accuracy": 66.17452642063012,
+          "predicted_task_accuracy": 65.61392067644401,
+          "router_gain": 8.61292403767957,
+          "true_task_gain": 10.397634174129998,
+          "predicted_task_gain": 9.837028429943892,
+          "predicted_minus_true": -0.5606057441861054,
+          "router_minus_true": -1.7847101364504283,
+          "router_minus_predicted": -1.2241043922643229,
+          "true_task_share": 120.72130357405605,
+          "predicted_task_share": 114.21241365776764
+        },
+        {
+          "lambda": 0.005283460467023342,
+          "cost": 30.681882858276367,
+          "best_single_accuracy": 55.29091218912002,
+          "router_accuracy": 64.00886535644531,
+          "true_task_accuracy": 65.53352014703144,
+          "predicted_task_accuracy": 64.98235613840187,
+          "router_gain": 8.717953167325291,
+          "true_task_gain": 10.242607957911417,
+          "predicted_task_gain": 9.691443949281847,
+          "predicted_minus_true": -0.5511640086295699,
+          "router_minus_true": -1.5246547905861263,
+          "router_minus_predicted": -0.9734907819565564,
+          "true_task_share": 117.48867837809111,
+          "predicted_task_share": 111.1665062116321
+        },
+        {
+          "lambda": 0.0069727624946457475,
+          "cost": 28.93703842163086,
+          "best_single_accuracy": 54.796586751644845,
+          "router_accuracy": 63.151729583740234,
+          "true_task_accuracy": 64.39331259149834,
+          "predicted_task_accuracy": 64.05283026148254,
+          "router_gain": 8.355142832095389,
+          "true_task_gain": 9.596725839853498,
+          "predicted_task_gain": 9.256243509837695,
+          "predicted_minus_true": -0.34048233001580286,
+          "router_minus_true": -1.2415830077581091,
+          "router_minus_predicted": -0.9011006777423063,
+          "true_task_share": 114.86010511979161,
+          "predicted_task_share": 110.78498232586551
+        },
+        {
+          "lambda": 0.009202191841917987,
+          "cost": 28.8382511138916,
+          "best_single_accuracy": 54.768599684093374,
+          "router_accuracy": 63.056488037109375,
+          "true_task_accuracy": 64.28765497551903,
+          "predicted_task_accuracy": 63.94093640009725,
+          "router_gain": 8.287888353016001,
+          "true_task_gain": 9.519055291425659,
+          "predicted_task_gain": 9.172336716003876,
+          "predicted_minus_true": -0.3467185754217823,
+          "router_minus_true": -1.2311669384096575,
+          "router_minus_predicted": -0.8844483629878752,
+          "true_task_share": 114.85501355675997,
+          "predicted_task_share": 110.6715767070634
+        },
+        {
+          "lambda": 0.012144445585302291,
+          "cost": 28.644977569580078,
+          "best_single_accuracy": 54.71384406958836,
+          "router_accuracy": 62.90537643432617,
+          "true_task_accuracy": 64.08093993903147,
+          "predicted_task_accuracy": 63.72202039082895,
+          "router_gain": 8.19153236473781,
+          "true_task_gain": 9.367095869443105,
+          "predicted_task_gain": 9.00817632124059,
+          "predicted_minus_true": -0.3589195482025147,
+          "router_minus_true": -1.1755635047052948,
+          "router_minus_predicted": -0.8166439565027801,
+          "true_task_share": 114.3509596539685,
+          "predicted_task_share": 109.9693673923355
+        },
+        {
+          "lambda": 0.016027437930877554,
+          "cost": 26.694093704223633,
+          "best_single_accuracy": 54.161146362015295,
+          "router_accuracy": 60.634803771972656,
+          "true_task_accuracy": 61.54055731317536,
+          "predicted_task_accuracy": 61.21966433812891,
+          "router_gain": 6.473657409957362,
+          "true_task_gain": 7.379410951160068,
+          "predicted_task_gain": 7.058517976113613,
+          "predicted_minus_true": -0.32089297504645486,
+          "router_minus_true": -0.9057535412027065,
+          "router_minus_predicted": -0.5848605661562516,
+          "true_task_share": 113.99137278734484,
+          "predicted_task_share": 109.03446891175702
+        },
+        {
+          "lambda": 0.021151955008882235,
+          "cost": 26.264240264892578,
+          "best_single_accuracy": 54.03936617062124,
+          "router_accuracy": 57.85702896118164,
+          "true_task_accuracy": 60.300567326177095,
+          "predicted_task_accuracy": 60.07841034474147,
+          "router_gain": 3.817662790560398,
+          "true_task_gain": 6.261201155555852,
+          "predicted_task_gain": 6.039044174120228,
+          "predicted_minus_true": -0.22215698143562435,
+          "router_minus_true": -2.4435383649954545,
+          "router_minus_predicted": -2.22138138355983,
+          "true_task_share": 164.00613409433066,
+          "predicted_task_share": 158.18694592546115
+        },
+        {
+          "lambda": 0.02791495450659851,
+          "cost": 24.444059371948242,
+          "best_single_accuracy": 53.523697439763794,
+          "router_accuracy": 53.52369689941406,
+          "true_task_accuracy": 53.5239249583106,
+          "predicted_task_accuracy": 53.52466603953379,
+          "router_gain": -5.403497311817773e-07,
+          "true_task_gain": 0.0002275185468079144,
+          "predicted_task_gain": 0.0009685997699975246,
+          "predicted_minus_true": 0.0007410812231896102,
+          "router_minus_true": -0.00022805889653909617,
+          "router_minus_predicted": -0.0009691401197287064,
+          "true_task_share": -42105.794391776166,
+          "predicted_task_share": -179254.23371251408
+        }
+      ]
+    },
+    {
+      "split_seed": 1005,
+      "head_seed": 0,
+      "summary_all": {
+        "n_cells": 13,
+        "router_gain": 8.225649696763398,
+        "router_gain_range": [
+          -5.518954253602715e-07,
+          8.842121361721176
+        ],
+        "true_task_gain": 8.477049410463707,
+        "true_task_gain_range": [
+          7.671993451197068e-06,
+          9.42777239925497
+        ],
+        "predicted_task_gain": 8.086426547467624,
+        "predicted_task_gain_range": [
+          7.3646223128776e-06,
+          8.939854896053653
+        ],
+        "predicted_minus_true": -0.24575586876245126,
+        "predicted_minus_true_range": [
+          -0.6819282152304851,
+          -3.073711383194677e-07
+        ],
+        "router_minus_true": -0.39580540110658546,
+        "router_minus_true_range": [
+          -1.0886297491395283,
+          0.32386116094546225
+        ],
+        "router_minus_predicted": -7.916517738237872e-06,
+        "router_minus_predicted_range": [
+          -0.9000084495697962,
+          0.5696170297079135
+        ],
+        "true_task_share": 105.13430475647368,
+        "true_task_share_range": [
+          -1390.1172393644813,
+          127.95048184363434
+        ],
+        "predicted_task_share": 99.80878489642036,
+        "predicted_task_share_range": [
+          -1334.423511133482,
+          123.10764504525211
+        ]
+      },
+      "summary_gain_ge_1pp": {
+        "n_cells": 12,
+        "router_gain": 8.390999305743101,
+        "router_gain_range": [
+          3.89485145633531,
+          8.842121361721176
+        ],
+        "true_task_gain": 8.622702086580908,
+        "true_task_gain_range": [
+          4.983481205474838,
+          9.42777239925497
+        ],
+        "predicted_task_gain": 8.15886004458444,
+        "predicted_task_gain_range": [
+          4.794859905905106,
+          8.939854896053653
+        ],
+        "predicted_minus_true": -0.2819236133264802,
+        "predicted_minus_true_range": [
+          -0.6819282152304851,
+          -0.18862129956973206
+        ],
+        "router_minus_true": -0.4246460557121807,
+        "router_minus_true_range": [
+          -1.0886297491395283,
+          0.32386116094546225
+        ],
+        "router_minus_predicted": -0.030440095300431125,
+        "router_minus_predicted_range": [
+          -0.9000084495697962,
+          0.5696170297079135
+        ],
+        "true_task_share": 105.23355073773482,
+        "true_task_share_range": [
+          96.32014030460024,
+          127.95048184363434
+        ],
+        "predicted_task_share": 100.34540949770769,
+        "predicted_task_share_range": [
+          93.52774891772695,
+          123.10764504525211
+        ]
+      },
+      "budget_rows": [
+        {
+          "lambda": 0.001,
+          "cost": 41.76207733154297,
+          "best_single_accuracy": 58.343884604994415,
+          "router_accuracy": 66.56953430175781,
+          "true_task_accuracy": 67.11223936769252,
+          "predicted_task_accuracy": 66.43031115246204,
+          "router_gain": 8.225649696763398,
+          "true_task_gain": 8.76835476269811,
+          "predicted_task_gain": 8.086426547467624,
+          "predicted_minus_true": -0.6819282152304851,
+          "router_minus_true": -0.5427050659347117,
+          "router_minus_predicted": 0.1392231492957734,
+          "true_task_share": 106.59771672684107,
+          "predicted_task_share": 98.30745102905908
+        },
+        {
+          "lambda": 0.0013197340148878116,
+          "cost": 39.38491439819336,
+          "best_single_accuracy": 57.656045799632665,
+          "router_accuracy": 66.21239471435547,
+          "true_task_accuracy": 66.6852577295695,
+          "predicted_task_accuracy": 66.08007766596285,
+          "router_gain": 8.556348914722804,
+          "true_task_gain": 9.029211929936835,
+          "predicted_task_gain": 8.424031866330182,
+          "predicted_minus_true": -0.6051800636066531,
+          "router_minus_true": -0.4728630152140312,
+          "router_minus_predicted": 0.13231704839262193,
+          "true_task_share": 105.52645783764592,
+          "predicted_task_share": 98.45358049664215
+        },
+        {
+          "lambda": 0.0017416978700519029,
+          "cost": 37.56814193725586,
+          "best_single_accuracy": 57.13035755941409,
+          "router_accuracy": 65.7362060546875,
+          "true_task_accuracy": 66.35893239840053,
+          "predicted_task_accuracy": 65.81240793906142,
+          "router_gain": 8.605848495273413,
+          "true_task_gain": 9.22857483898644,
+          "predicted_task_gain": 8.682050379647329,
+          "predicted_minus_true": -0.5465244593391105,
+          "router_minus_true": -0.6227263437130262,
+          "router_minus_predicted": -0.07620188437391562,
+          "true_task_share": 107.23608304346801,
+          "predicted_task_share": 100.88546625490524
+        },
+        {
+          "lambda": 0.0022985779227651477,
+          "cost": 36.957275390625,
+          "best_single_accuracy": 56.953601599704605,
+          "router_accuracy": 65.79572296142578,
+          "true_task_accuracy": 66.24920967174356,
+          "predicted_task_accuracy": 65.7224074105277,
+          "router_gain": 8.842121361721176,
+          "true_task_gain": 9.295608072038952,
+          "predicted_task_gain": 8.768805810823089,
+          "predicted_minus_true": -0.5268022612158632,
+          "router_minus_true": -0.453486710317776,
+          "router_minus_predicted": 0.07331555089808717,
+          "true_task_share": 105.1287094099498,
+          "predicted_task_share": 99.17083754114165
+        },
+        {
+          "lambda": 0.003033511470543335,
+          "cost": 35.75287628173828,
+          "best_single_accuracy": 56.6051053175974,
+          "router_accuracy": 65.17951202392578,
+          "true_task_accuracy": 66.03287771685237,
+          "predicted_task_accuracy": 65.54496021365105,
+          "router_gain": 8.574406706328382,
+          "true_task_gain": 9.42777239925497,
+          "predicted_task_gain": 8.939854896053653,
+          "predicted_minus_true": -0.48791750320131655,
+          "router_minus_true": -0.8533656929265874,
+          "router_minus_predicted": -0.3654481897252708,
+          "true_task_share": 109.9524751059074,
+          "predicted_task_share": 104.26208135725064
+        },
+        {
+          "lambda": 0.0040034282722283855,
+          "cost": 31.00821304321289,
+          "best_single_accuracy": 55.232223615613044,
+          "router_accuracy": 63.79518508911133,
+          "true_task_accuracy": 64.1888046870819,
+          "predicted_task_accuracy": 63.87071332919139,
+          "router_gain": 8.562961473498284,
+          "true_task_gain": 8.956581071468854,
+          "predicted_task_gain": 8.638489713578345,
+          "predicted_minus_true": -0.31809135789050913,
+          "router_minus_true": -0.3936195979705701,
+          "router_minus_predicted": -0.07552824008006098,
+          "true_task_share": 104.59676946099539,
+          "predicted_task_share": 100.882034098995
+        },
+        {
+          "lambda": 0.005283460467023342,
+          "cost": 30.02128028869629,
+          "best_single_accuracy": 54.9466518370381,
+          "router_accuracy": 63.747562408447266,
+          "true_task_accuracy": 63.4237012475018,
+          "predicted_task_accuracy": 63.17794537873935,
+          "router_gain": 8.800910571409169,
+          "true_task_gain": 8.477049410463707,
+          "predicted_task_gain": 8.231293541701255,
+          "predicted_minus_true": -0.24575586876245126,
+          "router_minus_true": 0.32386116094546225,
+          "router_minus_predicted": 0.5696170297079135,
+          "true_task_share": 96.32014030460024,
+          "predicted_task_share": 93.52774891772695
+        },
+        {
+          "lambda": 0.0069727624946457475,
+          "cost": 28.86079216003418,
+          "best_single_accuracy": 54.610861321017104,
+          "router_accuracy": 62.27136993408203,
+          "true_task_accuracy": 62.44812336032692,
+          "predicted_task_accuracy": 62.25672188460283,
+          "router_gain": 7.660508613064927,
+          "true_task_gain": 7.837262039309813,
+          "predicted_task_gain": 7.645860563585728,
+          "predicted_minus_true": -0.19140147572408495,
+          "router_minus_true": -0.1767534262448862,
+          "router_minus_predicted": 0.014648049479198733,
+          "true_task_share": 102.30733277870657,
+          "predicted_task_share": 99.80878489642036
+        },
+        {
+          "lambda": 0.009202191841917987,
+          "cost": 28.834476470947266,
+          "best_single_accuracy": 54.6032468020921,
+          "router_accuracy": 62.02534484863281,
+          "true_task_accuracy": 62.4211502497394,
+          "predicted_task_accuracy": 62.22843685726407,
+          "router_gain": 7.422098046540711,
+          "true_task_gain": 7.817903447647296,
+          "predicted_task_gain": 7.62519005517197,
+          "predicted_minus_true": -0.19271339247532637,
+          "router_minus_true": -0.39580540110658546,
+          "router_minus_predicted": -0.2030920086312591,
+          "true_task_share": 105.33279671899595,
+          "predicted_task_share": 102.73631535662501
+        },
+        {
+          "lambda": 0.012144445585302291,
+          "cost": 28.581172943115234,
+          "best_single_accuracy": 54.529952711252314,
+          "router_accuracy": 61.78882598876953,
+          "true_task_accuracy": 62.161518664723495,
+          "predicted_task_accuracy": 61.95617732470652,
+          "router_gain": 7.258873277517218,
+          "true_task_gain": 7.631565953471181,
+          "predicted_task_gain": 7.42622461345421,
+          "predicted_minus_true": -0.20534134001697169,
+          "router_minus_true": -0.3726926759539637,
+          "router_minus_predicted": -0.16735133593699203,
+          "true_task_share": 105.13430475647368,
+          "predicted_task_share": 102.30547262004596
+        },
+        {
+          "lambda": 0.016027437930877554,
+          "cost": 26.7773494720459,
+          "best_single_accuracy": 54.00801129780636,
+          "router_accuracy": 60.142391204833984,
+          "true_task_accuracy": 60.06790522002249,
+          "predicted_task_accuracy": 59.857697933890705,
+          "router_gain": 6.134379907027622,
+          "true_task_gain": 6.059893922216126,
+          "predicted_task_gain": 5.849686636084343,
+          "predicted_minus_true": -0.21020728613178363,
+          "router_minus_true": 0.0744859848114956,
+          "router_minus_predicted": 0.28469327094327923,
+          "true_task_share": 98.78576178944896,
+          "predicted_task_share": 95.35905380400176
+        },
+        {
+          "lambda": 0.021151955008882235,
+          "cost": 26.28858184814453,
+          "best_single_accuracy": 53.866585006067034,
+          "router_accuracy": 57.761436462402344,
+          "true_task_accuracy": 58.85006621154187,
+          "predicted_task_accuracy": 58.66144491197214,
+          "router_gain": 3.89485145633531,
+          "true_task_gain": 4.983481205474838,
+          "predicted_task_gain": 4.794859905905106,
+          "predicted_minus_true": -0.18862129956973206,
+          "router_minus_true": -1.0886297491395283,
+          "router_minus_predicted": -0.9000084495697962,
+          "true_task_share": 127.95048184363434,
+          "predicted_task_share": 123.10764504525211
+        },
+        {
+          "lambda": 0.02791495450659851,
+          "cost": 24.444059371948242,
+          "best_single_accuracy": 53.3328672205966,
+          "router_accuracy": 53.33286666870117,
+          "true_task_accuracy": 53.33287489259005,
+          "predicted_task_accuracy": 53.33287458521891,
+          "router_gain": -5.518954253602715e-07,
+          "true_task_gain": 7.671993451197068e-06,
+          "predicted_task_gain": 7.3646223128776e-06,
+          "predicted_minus_true": -3.073711383194677e-07,
+          "router_minus_true": -8.22388887655734e-06,
+          "router_minus_predicted": -7.916517738237872e-06,
+          "true_task_share": -1390.1172393644813,
+          "predicted_task_share": -1334.423511133482
+        }
+      ]
+    },
+    {
+      "split_seed": 1006,
+      "head_seed": 0,
+      "summary_all": {
+        "n_cells": 13,
+        "router_gain": 8.90309038575365,
+        "router_gain_range": [
+          -5.924079289343354e-07,
+          10.214198583979098
+        ],
+        "true_task_gain": 8.840031415240304,
+        "true_task_gain_range": [
+          1.510545660465823e-05,
+          10.12506569501086
+        ],
+        "predicted_task_gain": 8.384802235217137,
+        "predicted_task_gain_range": [
+          1.4179545644310565e-05,
+          9.813020130489988
+        ],
+        "predicted_minus_true": -0.3811224543061513,
+        "predicted_minus_true_range": [
+          -0.5653428253531843,
+          -9.259109603476645e-07
+        ],
+        "router_minus_true": -0.3307947428265692,
+        "router_minus_true_range": [
+          -2.227978379002792,
+          0.17268910148115424
+        ],
+        "router_minus_predicted": 0.047809686067239454,
+        "router_minus_predicted_range": [
+          -1.845741805356937,
+          0.5538115557873056
+        ],
+        "true_task_share": 103.71550471234004,
+        "true_task_share_range": [
+          -2549.8403831007086,
+          159.0993822265697
+        ],
+        "predicted_task_share": 99.45982410589629,
+        "predicted_task_share_range": [
+          -2393.5442035385513,
+          148.96017011402594
+        ]
+      },
+      "summary_gain_ge_1pp": {
+        "n_cells": 12,
+        "router_gain": 8.903127116118405,
+        "router_gain_range": [
+          3.769884379605486,
+          10.214198583979098
+        ],
+        "true_task_gain": 9.036900303188215,
+        "true_task_gain_range": [
+          5.997862758608278,
+          10.12506569501086
+        ],
+        "predicted_task_gain": 8.61993666839452,
+        "predicted_task_gain_range": [
+          5.615626184962423,
+          9.813020130489988
+        ],
+        "predicted_minus_true": -0.3816795139760032,
+        "predicted_minus_true_range": [
+          -0.5653428253531843,
+          -0.3120455645208722
+        ],
+        "router_minus_true": -0.34356401272575,
+        "router_minus_true_range": [
+          -2.227978379002792,
+          0.17268910148115424
+        ],
+        "router_minus_predicted": 0.047951215489248966,
+        "router_minus_predicted_range": [
+          -1.845741805356937,
+          0.5538115557873056
+        ],
+        "true_task_share": 103.95785821245347,
+        "true_task_share_range": [
+          98.06805500809372,
+          159.0993822265697
+        ],
+        "predicted_task_share": 99.46141154359836,
+        "predicted_task_share_range": [
+          93.80427917867259,
+          148.96017011402594
+        ]
+      },
+      "budget_rows": [
+        {
+          "lambda": 0.001,
+          "cost": 44.24946212768555,
+          "best_single_accuracy": 60.397238516136575,
+          "router_accuracy": 67.71318054199219,
+          "true_task_accuracy": 68.40236452159215,
+          "predicted_task_accuracy": 67.83702169623896,
+          "router_gain": 7.3159420258556125,
+          "true_task_gain": 8.005126005455573,
+          "predicted_task_gain": 7.439783180102388,
+          "predicted_minus_true": -0.5653428253531843,
+          "router_minus_true": -0.6891839795999601,
+          "router_minus_predicted": -0.12384115424677589,
+          "true_task_share": 109.42030400410887,
+          "predicted_task_share": 101.69275745774232
+        },
+        {
+          "lambda": 0.0013197340148878116,
+          "cost": 42.7056884765625,
+          "best_single_accuracy": 59.91774019216086,
+          "router_accuracy": 67.72508239746094,
+          "true_task_accuracy": 68.3180667698,
+          "predicted_task_accuracy": 67.76978144402088,
+          "router_gain": 7.807342205300074,
+          "true_task_gain": 8.400326577639134,
+          "predicted_task_gain": 7.852041251860015,
+          "predicted_minus_true": -0.5482853257791191,
+          "router_minus_true": -0.5929843723390604,
+          "router_minus_predicted": -0.04469904655994128,
+          "true_task_share": 107.59521430912184,
+          "predicted_task_share": 100.57252577618023
+        },
+        {
+          "lambda": 0.0017416978700519029,
+          "cost": 40.988067626953125,
+          "best_single_accuracy": 59.38424467744322,
+          "router_accuracy": 67.8679428100586,
+          "true_task_accuracy": 68.22427609268352,
+          "predicted_task_accuracy": 67.69496914296964,
+          "router_gain": 8.483698132615373,
+          "true_task_gain": 8.840031415240304,
+          "predicted_task_gain": 8.31072446552642,
+          "predicted_minus_true": -0.5293069497138845,
+          "router_minus_true": -0.3563332826249308,
+          "router_minus_predicted": 0.17297366708895368,
+          "true_task_share": 104.20021171256691,
+          "predicted_task_share": 97.96110535305398
+        },
+        {
+          "lambda": 0.0022985779227651477,
+          "cost": 37.847869873046875,
+          "best_single_accuracy": 58.408894723222296,
+          "router_accuracy": 67.55841827392578,
+          "true_task_accuracy": 67.9709541556135,
+          "predicted_task_accuracy": 67.55819540749764,
+          "router_gain": 9.149523550703485,
+          "true_task_gain": 9.562059432391202,
+          "predicted_task_gain": 9.149300684275339,
+          "predicted_minus_true": -0.4127587481158628,
+          "router_minus_true": -0.4125358816877167,
+          "router_minus_predicted": 0.0002228664281460624,
+          "true_task_share": 104.5088236496861,
+          "predicted_task_share": 99.99756417449596
+        },
+        {
+          "lambda": 0.003033511470543335,
+          "cost": 36.43520736694336,
+          "best_single_accuracy": 57.9701197101061,
+          "router_accuracy": 67.61762237548828,
+          "true_task_accuracy": 67.81755144925042,
+          "predicted_task_accuracy": 67.45728418845968,
+          "router_gain": 9.647502665382184,
+          "true_task_gain": 9.84743173914432,
+          "predicted_task_gain": 9.487164478353584,
+          "predicted_minus_true": -0.3602672607907351,
+          "router_minus_true": -0.1999290737621351,
+          "router_minus_predicted": 0.16033818702860003,
+          "true_task_share": 102.07234017648457,
+          "predicted_task_share": 98.33803428110016
+        },
+        {
+          "lambda": 0.0040034282722283855,
+          "cost": 31.78125,
+          "best_single_accuracy": 56.524593835454496,
+          "router_accuracy": 66.7387924194336,
+          "true_task_accuracy": 66.64965953046536,
+          "predicted_task_accuracy": 66.33761396594448,
+          "router_gain": 10.214198583979098,
+          "true_task_gain": 10.12506569501086,
+          "predicted_task_gain": 9.813020130489988,
+          "predicted_minus_true": -0.3120455645208722,
+          "router_minus_true": 0.08913288896823701,
+          "router_minus_predicted": 0.4011784534891092,
+          "true_task_share": 99.12736287398953,
+          "predicted_task_share": 96.072345273193
+        },
+        {
+          "lambda": 0.005283460467023342,
+          "cost": 30.338590621948242,
+          "best_single_accuracy": 56.07650175062041,
+          "router_accuracy": 65.88337707519531,
+          "true_task_accuracy": 65.91315500081127,
+          "predicted_task_accuracy": 65.58020428647396,
+          "router_gain": 9.806875324574904,
+          "true_task_gain": 9.836653250190864,
+          "predicted_task_gain": 9.503702535853549,
+          "predicted_minus_true": -0.33295071433731493,
+          "router_minus_true": -0.029777925615960044,
+          "router_minus_predicted": 0.3031727887213549,
+          "true_task_share": 100.30364335866838,
+          "predicted_task_share": 96.90856895099259
+        },
+        {
+          "lambda": 0.0069727624946457475,
+          "cost": 29.108949661254883,
+          "best_single_accuracy": 55.69457349364088,
+          "router_accuracy": 64.59766387939453,
+          "true_task_accuracy": 64.9284586222211,
+          "predicted_task_accuracy": 64.54985419332729,
+          "router_gain": 8.90309038575365,
+          "true_task_gain": 9.23388512858022,
+          "predicted_task_gain": 8.85528069968641,
+          "predicted_minus_true": -0.37860442889380863,
+          "router_minus_true": -0.3307947428265692,
+          "router_minus_predicted": 0.047809686067239454,
+          "true_task_share": 103.71550471234004,
+          "predicted_task_share": 99.46299898130044
+        },
+        {
+          "lambda": 0.009202191841917987,
+          "cost": 29.108713150024414,
+          "best_single_accuracy": 55.69450003291137,
+          "router_accuracy": 64.59766387939453,
+          "true_task_accuracy": 64.9282692240475,
+          "predicted_task_accuracy": 64.54957113448327,
+          "router_gain": 8.90316384648316,
+          "true_task_gain": 9.233769191136126,
+          "predicted_task_gain": 8.855071101571902,
+          "predicted_minus_true": -0.37869808956422446,
+          "router_minus_true": -0.330605344652966,
+          "router_minus_predicted": 0.04809274491125848,
+          "true_task_share": 103.713346742277,
+          "predicted_task_share": 99.45982410589629
+        },
+        {
+          "lambda": 0.012144445585302291,
+          "cost": 28.578060150146484,
+          "best_single_accuracy": 55.52967844532368,
+          "router_accuracy": 64.46829223632812,
+          "true_task_accuracy": 64.29560313484697,
+          "predicted_task_accuracy": 63.91448068054082,
+          "router_gain": 8.938613791004443,
+          "true_task_gain": 8.765924689523288,
+          "predicted_task_gain": 8.384802235217137,
+          "predicted_minus_true": -0.3811224543061513,
+          "router_minus_true": 0.17268910148115424,
+          "router_minus_predicted": 0.5538115557873056,
+          "true_task_share": 98.06805500809372,
+          "predicted_task_share": 93.80427917867259
+        },
+        {
+          "lambda": 0.016027437930877554,
+          "cost": 26.2860164642334,
+          "best_single_accuracy": 54.817766368656926,
+          "router_accuracy": 58.97581100463867,
+          "true_task_accuracy": 60.867392747688264,
+          "predicted_task_accuracy": 60.48441149800928,
+          "router_gain": 4.158044635981746,
+          "true_task_gain": 6.049626379031338,
+          "predicted_task_gain": 5.666645129352354,
+          "predicted_minus_true": -0.38298124967898417,
+          "router_minus_true": -1.891581743049592,
+          "router_minus_predicted": -1.5086004933706079,
+          "true_task_share": 145.4920980568785,
+          "predicted_task_share": 136.28148866695406
+        },
+        {
+          "lambda": 0.021151955008882235,
+          "cost": 26.25812339782715,
+          "best_single_accuracy": 54.809102741976545,
+          "router_accuracy": 58.57898712158203,
+          "true_task_accuracy": 60.80696550058482,
+          "predicted_task_accuracy": 60.42472892693897,
+          "router_gain": 3.769884379605486,
+          "true_task_gain": 5.997862758608278,
+          "predicted_task_gain": 5.615626184962423,
+          "predicted_minus_true": -0.38223657364585506,
+          "router_minus_true": -2.227978379002792,
+          "router_minus_predicted": -1.845741805356937,
+          "true_task_share": 159.0993822265697,
+          "predicted_task_share": 148.96017011402594
+        },
+        {
+          "lambda": 0.02791495450659851,
+          "cost": 24.444059371948242,
+          "best_single_accuracy": 54.245651837525116,
+          "router_accuracy": 54.24565124511719,
+          "true_task_accuracy": 54.24566694298172,
+          "predicted_task_accuracy": 54.24566601707076,
+          "router_gain": -5.924079289343354e-07,
+          "true_task_gain": 1.510545660465823e-05,
+          "predicted_task_gain": 1.4179545644310565e-05,
+          "predicted_minus_true": -9.259109603476645e-07,
+          "router_minus_true": -1.5697864533592565e-05,
+          "router_minus_predicted": -1.47719535732449e-05,
+          "true_task_share": -2549.8403831007086,
+          "predicted_task_share": -2393.5442035385513
+        }
+      ]
+    },
+    {
+      "split_seed": 1007,
+      "head_seed": 0,
+      "summary_all": {
+        "n_cells": 13,
+        "router_gain": 9.150003212202911,
+        "router_gain_range": [
+          -5.175428725578968e-07,
+          10.592402360331484
+        ],
+        "true_task_gain": 9.328336846658594,
+        "true_task_gain_range": [
+          1.3436640912800613e-05,
+          10.259327522030468
+        ],
+        "predicted_task_gain": 8.971986823876371,
+        "predicted_task_gain_range": [
+          1.383581555813862e-05,
+          9.965316604840702
+        ],
+        "predicted_minus_true": -0.2689599781114538,
+        "predicted_minus_true_range": [
+          -0.36710573064875973,
+          3.991746453380074e-07
+        ],
+        "router_minus_true": -0.18612552771517699,
+        "router_minus_true_range": [
+          -2.6193222788405706,
+          0.7057963251785537
+        ],
+        "router_minus_predicted": -1.4353358430696517e-05,
+        "router_minus_predicted_range": [
+          -2.4189831939075788,
+          0.9656080034524877
+        ],
+        "true_task_share": 101.94900078524397,
+        "true_task_share_range": [
+          -2596.2372636669775,
+          175.7581332719775
+        ],
+        "predicted_task_share": 99.52814937648495,
+        "predicted_task_share_range": [
+          -2673.366071057394,
+          169.96376607304782
+        ]
+      },
+      "summary_gain_ge_1pp": {
+        "n_cells": 12,
+        "router_gain": 9.236711076759416,
+        "router_gain_range": [
+          3.457479963817221,
+          10.592402360331484
+        ],
+        "true_task_gain": 9.42914070699059,
+        "true_task_gain_range": [
+          6.0768022426577915,
+          10.259327522030468
+        ],
+        "predicted_task_gain": 9.167061749688823,
+        "predicted_task_gain_range": [
+          5.8764631577248,
+          9.965316604840702
+        ],
+        "predicted_minus_true": -0.2696025691448085,
+        "predicted_minus_true_range": [
+          -0.36710573064875973,
+          -0.16780789182131173
+        ],
+        "router_minus_true": -0.19632557686092156,
+        "router_minus_true_range": [
+          -2.6193222788405706,
+          0.7057963251785537
+        ],
+        "router_minus_predicted": 0.01807927746152771,
+        "router_minus_predicted_range": [
+          -2.4189831939075788,
+          0.9656080034524877
+        ],
+        "true_task_share": 102.08206419140971,
+        "true_task_share_range": [
+          93.33676817431181,
+          175.7581332719775
+        ],
+        "predicted_task_share": 99.78505043159593,
+        "predicted_task_share_range": [
+          90.88395653219627,
+          169.96376607304782
+        ]
+      },
+      "budget_rows": [
+        {
+          "lambda": 0.001,
+          "cost": 43.81868362426758,
+          "best_single_accuracy": 59.584404649212566,
+          "router_accuracy": 67.5716552734375,
+          "true_task_accuracy": 68.29884742240188,
+          "predicted_task_accuracy": 67.93174169175312,
+          "router_gain": 7.987250624224934,
+          "true_task_gain": 8.714442773189312,
+          "predicted_task_gain": 8.347337042540552,
+          "predicted_minus_true": -0.36710573064875973,
+          "router_minus_true": -0.7271921489643773,
+          "router_minus_predicted": -0.3600864183156176,
+          "true_task_share": 109.10441130717547,
+          "predicted_task_share": 104.50826492439705
+        },
+        {
+          "lambda": 0.0013197340148878116,
+          "cost": 42.924339294433594,
+          "best_single_accuracy": 59.34174064566289,
+          "router_accuracy": 67.6668930053711,
+          "true_task_accuracy": 68.26243170652614,
+          "predicted_task_accuracy": 67.89893954119113,
+          "router_gain": 8.325152359708206,
+          "true_task_gain": 8.920691060863255,
+          "predicted_task_gain": 8.557198895528238,
+          "predicted_minus_true": -0.3634921653350176,
+          "router_minus_true": -0.5955387011550499,
+          "router_minus_predicted": -0.23204653582003232,
+          "true_task_share": 107.1534871125881,
+          "predicted_task_share": 102.7872947640344
+        },
+        {
+          "lambda": 0.0017416978700519029,
+          "cost": 41.15668487548828,
+          "best_single_accuracy": 58.862119895707245,
+          "router_accuracy": 68.01212310791016,
+          "true_task_accuracy": 68.19045674236584,
+          "predicted_task_accuracy": 67.83410671958362,
+          "router_gain": 9.150003212202911,
+          "true_task_gain": 9.328336846658594,
+          "predicted_task_gain": 8.971986823876371,
+          "predicted_minus_true": -0.35635002278222316,
+          "router_minus_true": -0.17833363445568295,
+          "router_minus_predicted": 0.1780163883265402,
+          "true_task_share": 101.94900078524397,
+          "predicted_task_share": 98.05446638434914
+        },
+        {
+          "lambda": 0.0022985779227651477,
+          "cost": 37.703102111816406,
+          "best_single_accuracy": 57.92505327375152,
+          "router_accuracy": 67.86927032470703,
+          "true_task_accuracy": 68.04983451837464,
+          "predicted_task_accuracy": 67.70743856950624,
+          "router_gain": 9.944217050955508,
+          "true_task_gain": 10.124781244623115,
+          "predicted_task_gain": 9.782385295754715,
+          "predicted_minus_true": -0.3423959488684005,
+          "router_minus_true": -0.1805641936676068,
+          "router_minus_predicted": 0.16183175520079374,
+          "true_task_share": 101.81577084191115,
+          "predicted_task_share": 98.37260435515893
+        },
+        {
+          "lambda": 0.003033511470543335,
+          "cost": 34.24420166015625,
+          "best_single_accuracy": 56.98654379425893,
+          "router_accuracy": 67.05974578857422,
+          "true_task_accuracy": 67.2458713162894,
+          "predicted_task_accuracy": 66.95186039909963,
+          "router_gain": 10.07320199431529,
+          "true_task_gain": 10.259327522030468,
+          "predicted_task_gain": 9.965316604840702,
+          "predicted_minus_true": -0.294010917189766,
+          "router_minus_true": -0.18612552771517699,
+          "router_minus_predicted": 0.10788538947458903,
+          "true_task_share": 101.84772952850756,
+          "predicted_task_share": 98.92898614030103
+        },
+        {
+          "lambda": 0.0040034282722283855,
+          "cost": 31.07016944885254,
+          "best_single_accuracy": 56.12532811021296,
+          "router_accuracy": 66.01354217529297,
+          "true_task_accuracy": 66.12564377785866,
+          "predicted_task_accuracy": 65.85539861768049,
+          "router_gain": 9.888214065080007,
+          "true_task_gain": 10.000315667645694,
+          "predicted_task_gain": 9.73007050746753,
+          "predicted_minus_true": -0.27024516017816325,
+          "router_minus_true": -0.11210160256568713,
+          "router_minus_predicted": 0.15814355761247612,
+          "true_task_share": 101.1336890749723,
+          "predicted_task_share": 98.40068634667855
+        },
+        {
+          "lambda": 0.005283460467023342,
+          "cost": 30.898527145385742,
+          "best_single_accuracy": 56.07875610528342,
+          "router_accuracy": 65.79203033447266,
+          "true_task_accuracy": 66.06506517553117,
+          "predicted_task_accuracy": 65.79610519741972,
+          "router_gain": 9.713274229189238,
+          "true_task_gain": 9.986309070247756,
+          "predicted_task_gain": 9.717349092136303,
+          "predicted_minus_true": -0.2689599781114538,
+          "router_minus_true": -0.27303484105851794,
+          "router_minus_predicted": -0.004074862947064162,
+          "true_task_share": 102.810945460986,
+          "predicted_task_share": 100.04195148670692
+        },
+        {
+          "lambda": 0.0069727624946457475,
+          "cost": 29.676727294921875,
+          "best_single_accuracy": 55.747243025410704,
+          "router_accuracy": 66.33964538574219,
+          "true_task_accuracy": 65.63384906056363,
+          "predicted_task_accuracy": 65.3740373822897,
+          "router_gain": 10.592402360331484,
+          "true_task_gain": 9.88660603515293,
+          "predicted_task_gain": 9.626794356878996,
+          "predicted_minus_true": -0.2598116782739339,
+          "router_minus_true": 0.7057963251785537,
+          "router_minus_predicted": 0.9656080034524877,
+          "true_task_share": 93.33676817431181,
+          "predicted_task_share": 90.88395653219627
+        },
+        {
+          "lambda": 0.009202191841917987,
+          "cost": 28.79609489440918,
+          "best_single_accuracy": 55.5082995035083,
+          "router_accuracy": 64.83171844482422,
+          "true_task_accuracy": 65.03824407083088,
+          "predicted_task_accuracy": 64.87043617900957,
+          "router_gain": 9.323418941315921,
+          "true_task_gain": 9.529944567322588,
+          "predicted_task_gain": 9.362136675501276,
+          "predicted_minus_true": -0.16780789182131173,
+          "router_minus_true": -0.20652562600666613,
+          "router_minus_predicted": -0.0387177341853544,
+          "true_task_share": 102.21512759757546,
+          "predicted_task_share": 100.41527399368252
+        },
+        {
+          "lambda": 0.012144445585302291,
+          "cost": 28.037277221679688,
+          "best_single_accuracy": 55.302408183704244,
+          "router_accuracy": 63.82913589477539,
+          "true_task_accuracy": 63.97303111241316,
+          "predicted_task_accuracy": 63.78890247690527,
+          "router_gain": 8.526727711071146,
+          "true_task_gain": 8.670622928708916,
+          "predicted_task_gain": 8.486494293201027,
+          "predicted_minus_true": -0.18412863550788927,
+          "router_minus_true": -0.1438952176377697,
+          "router_minus_predicted": 0.04023341787011958,
+          "true_task_share": 101.68757843001056,
+          "predicted_task_share": 99.52814937648495
+        },
+        {
+          "lambda": 0.016027437930877554,
+          "cost": 26.502933502197266,
+          "best_single_accuracy": 54.88609203189276,
+          "router_accuracy": 59.668724060058594,
+          "true_task_accuracy": 61.43396995155153,
+          "predicted_task_accuracy": 61.22763966738627,
+          "router_gain": 4.782632028165835,
+          "true_task_gain": 6.547877919658774,
+          "predicted_task_gain": 6.341547635493512,
+          "predicted_minus_true": -0.20633028416526145,
+          "router_minus_true": -1.7652458914929383,
+          "router_minus_predicted": -1.5589156073276769,
+          "true_task_share": 136.9095067547967,
+          "predicted_task_share": 132.59534913300718
+        },
+        {
+          "lambda": 0.021151955008882235,
+          "cost": 26.268028259277344,
+          "best_single_accuracy": 54.82235478349723,
+          "router_accuracy": 58.27983474731445,
+          "true_task_accuracy": 60.899157026155024,
+          "predicted_task_accuracy": 60.69881794122203,
+          "router_gain": 3.457479963817221,
+          "true_task_gain": 6.0768022426577915,
+          "predicted_task_gain": 5.8764631577248,
+          "predicted_minus_true": -0.2003390849329918,
+          "router_minus_true": -2.6193222788405706,
+          "router_minus_predicted": -2.4189831939075788,
+          "true_task_share": 175.7581332719775,
+          "predicted_task_share": 169.96376607304782
+        },
+        {
+          "lambda": 0.02791495450659851,
+          "cost": 24.444059371948242,
+          "best_single_accuracy": 54.32745413082412,
+          "router_accuracy": 54.32745361328125,
+          "true_task_accuracy": 54.327467567465035,
+          "predicted_task_accuracy": 54.32746796663968,
+          "router_gain": -5.175428725578968e-07,
+          "true_task_gain": 1.3436640912800613e-05,
+          "predicted_task_gain": 1.383581555813862e-05,
+          "predicted_minus_true": 3.991746453380074e-07,
+          "router_minus_true": -1.395418378535851e-05,
+          "router_minus_predicted": -1.4353358430696517e-05,
+          "true_task_share": -2596.2372636669775,
+          "predicted_task_share": -2673.366071057394
+        }
+      ]
+    },
+    {
+      "split_seed": 1008,
+      "head_seed": 0,
+      "summary_all": {
+        "n_cells": 13,
+        "router_gain": 9.564300718232722,
+        "router_gain_range": [
+          -6.619454993028739e-07,
+          10.090723346335842
+        ],
+        "true_task_gain": 10.266344146232939,
+        "true_task_gain_range": [
+          1.3543396043758094e-05,
+          10.923024773909745
+        ],
+        "predicted_task_gain": 9.542488082777318,
+        "predicted_task_gain_range": [
+          1.4961987673700605e-05,
+          10.451539036629072
+        ],
+        "predicted_minus_true": -0.47148573728067333,
+        "predicted_minus_true_range": [
+          -1.3222766968606834,
+          1.4185916299425116e-06
+        ],
+        "router_minus_true": -0.9649892577547661,
+        "router_minus_true_range": [
+          -2.7118675417222917,
+          0.02144724191585823
+        ],
+        "router_minus_predicted": -0.24848759519485952,
+        "router_minus_predicted_range": [
+          -2.412588698105054,
+          0.5305932854627642
+        ],
+        "true_task_share": 109.69055850613564,
+        "true_task_share_range": [
+          -2045.9986597116051,
+          173.0269164973652
+        ],
+        "predicted_task_share": 102.56981818977566,
+        "predicted_task_share_range": [
+          -2260.3050688399244,
+          164.9677429625163
+        ]
+      },
+      "summary_gain_ge_1pp": {
+        "n_cells": 12,
+        "router_gain": 9.573885341754668,
+        "router_gain_range": [
+          3.713517798358822,
+          10.090723346335842
+        ],
+        "true_task_gain": 10.36368006561818,
+        "true_task_gain_range": [
+          6.420148873474176,
+          10.923024773909745
+        ],
+        "predicted_task_gain": 9.551309071825198,
+        "predicted_task_gain_range": [
+          6.121361822013355,
+          10.451539036629072
+        ],
+        "predicted_minus_true": -0.48580010998577805,
+        "predicted_minus_true_range": [
+          -1.3222766968606834,
+          -0.2987870514608204
+        ],
+        "router_minus_true": -0.9963229930155535,
+        "router_minus_true_range": [
+          -2.7118675417222917,
+          0.02144724191585823
+        ],
+        "router_minus_predicted": -0.300445989703217,
+        "router_minus_predicted_range": [
+          -2.412588698105054,
+          0.5305932854627642
+        ],
+        "true_task_share": 110.20695534423035,
+        "true_task_share_range": [
+          99.7874558524722,
+          173.0269164973652
+        ],
+        "predicted_task_share": 103.10355966920747,
+        "predicted_task_share_range": [
+          94.74177155341957,
+          164.9677429625163
+        ]
+      },
+      "budget_rows": [
+        {
+          "lambda": 0.001,
+          "cost": 41.63482666015625,
+          "best_single_accuracy": 57.550085165051215,
+          "router_accuracy": 66.78877258300781,
+          "true_task_accuracy": 67.81642931128415,
+          "predicted_task_accuracy": 66.59041045372594,
+          "router_gain": 9.238687417956598,
+          "true_task_gain": 10.266344146232939,
+          "predicted_task_gain": 9.040325288674723,
+          "predicted_minus_true": -1.2260188575582163,
+          "router_minus_true": -1.027656728276341,
+          "router_minus_predicted": 0.19836212928187535,
+          "true_task_share": 111.12340619165181,
+          "predicted_task_share": 97.85291870686811
+        },
+        {
+          "lambda": 0.0013197340148878116,
+          "cost": 39.468849182128906,
+          "best_single_accuracy": 56.79837613324471,
+          "router_accuracy": 66.61090850830078,
+          "true_task_accuracy": 67.66314091288271,
+          "predicted_task_accuracy": 66.34086421602203,
+          "router_gain": 9.812532375056072,
+          "true_task_gain": 10.864764779638001,
+          "predicted_task_gain": 9.542488082777318,
+          "predicted_minus_true": -1.3222766968606834,
+          "router_minus_true": -1.052232404581929,
+          "router_minus_predicted": 0.2700442922787545,
+          "true_task_share": 110.72335218232506,
+          "predicted_task_share": 97.24796533700902
+        },
+        {
+          "lambda": 0.0017416978700519029,
+          "cost": 36.77385330200195,
+          "best_single_accuracy": 55.86306966569188,
+          "router_accuracy": 65.53253173828125,
+          "true_task_accuracy": 66.75126495532906,
+          "predicted_task_accuracy": 65.78101933347611,
+          "router_gain": 9.669462072589369,
+          "true_task_gain": 10.888195289637181,
+          "predicted_task_gain": 9.917949667784228,
+          "predicted_minus_true": -0.9702456218529534,
+          "router_minus_true": -1.218733217047813,
+          "router_minus_predicted": -0.24848759519485952,
+          "true_task_share": 112.6039401974866,
+          "predicted_task_share": 102.56981818977566
+        },
+        {
+          "lambda": 0.0022985779227651477,
+          "cost": 35.62663269042969,
+          "best_single_accuracy": 55.464923284235105,
+          "router_accuracy": 65.04839324951172,
+          "true_task_accuracy": 66.36309260173961,
+          "predicted_task_accuracy": 65.54270149660071,
+          "router_gain": 9.583469965276613,
+          "true_task_gain": 10.898169317504504,
+          "predicted_task_gain": 10.077778212365608,
+          "predicted_minus_true": -0.8203911051388957,
+          "router_minus_true": -1.3146993522278905,
+          "router_minus_predicted": -0.4943082470889948,
+          "true_task_share": 113.71840634959347,
+          "predicted_task_share": 105.15792556224417
+        },
+        {
+          "lambda": 0.003033511470543335,
+          "cost": 32.767738342285156,
+          "best_single_accuracy": 54.47273535786846,
+          "router_accuracy": 64.43077087402344,
+          "true_task_accuracy": 65.3957601317782,
+          "predicted_task_accuracy": 64.92427439449753,
+          "router_gain": 9.958035516154979,
+          "true_task_gain": 10.923024773909745,
+          "predicted_task_gain": 10.451539036629072,
+          "predicted_minus_true": -0.47148573728067333,
+          "router_minus_true": -0.9649892577547661,
+          "router_minus_predicted": -0.49350352047409274,
+          "true_task_share": 109.69055850613564,
+          "predicted_task_share": 104.95583209834389
+        },
+        {
+          "lambda": 0.0040034282722283855,
+          "cost": 30.937028884887695,
+          "best_single_accuracy": 53.837382106184336,
+          "router_accuracy": 63.526004791259766,
+          "true_task_accuracy": 64.31159403191617,
+          "predicted_task_accuracy": 63.87840917547134,
+          "router_gain": 9.68862268507543,
+          "true_task_gain": 10.474211925731836,
+          "predicted_task_gain": 10.041027069287004,
+          "predicted_minus_true": -0.4331848564448322,
+          "router_minus_true": -0.7855892406564067,
+          "router_minus_predicted": -0.3524043842115745,
+          "true_task_share": 108.10836861122216,
+          "predicted_task_share": 103.63730114863928
+        },
+        {
+          "lambda": 0.005283460467023342,
+          "cost": 30.883623123168945,
+          "best_single_accuracy": 53.81884747512665,
+          "router_accuracy": 63.383148193359375,
+          "true_task_accuracy": 64.27986346013007,
+          "predicted_task_accuracy": 63.84548587905266,
+          "router_gain": 9.564300718232722,
+          "true_task_gain": 10.46101598500342,
+          "predicted_task_gain": 10.026638403926007,
+          "predicted_minus_true": -0.4343775810774133,
+          "router_minus_true": -0.8967152667706983,
+          "router_minus_predicted": -0.46233768569328504,
+          "true_task_share": 109.3756490222151,
+          "predicted_task_share": 104.83399361138777
+        },
+        {
+          "lambda": 0.0069727624946457475,
+          "cost": 29.298198699951172,
+          "best_single_accuracy": 53.26862113608603,
+          "router_accuracy": 63.359344482421875,
+          "true_task_accuracy": 63.33789724050602,
+          "predicted_task_accuracy": 62.82875119695911,
+          "router_gain": 10.090723346335842,
+          "true_task_gain": 10.069276104419984,
+          "predicted_task_gain": 9.560130060873078,
+          "predicted_minus_true": -0.509146043546906,
+          "router_minus_true": 0.02144724191585823,
+          "router_minus_predicted": 0.5305932854627642,
+          "true_task_share": 99.7874558524722,
+          "predicted_task_share": 94.74177155341957
+        },
+        {
+          "lambda": 0.009202191841917987,
+          "cost": 28.834272384643555,
+          "best_single_accuracy": 53.107614105843474,
+          "router_accuracy": 62.43077087402344,
+          "true_task_accuracy": 62.89967246786181,
+          "predicted_task_accuracy": 62.4320208700405,
+          "router_gain": 9.323156768179963,
+          "true_task_gain": 9.792058362018338,
+          "predicted_task_gain": 9.324406764197029,
+          "predicted_minus_true": -0.46765159782130894,
+          "router_minus_true": -0.4689015938383747,
+          "router_minus_predicted": -0.0012499960170657687,
+          "true_task_share": 105.02942946791092,
+          "predicted_task_share": 100.0134074332133
+        },
+        {
+          "lambda": 0.012144445585302291,
+          "cost": 28.225830078125,
+          "best_single_accuracy": 52.89645236395882,
+          "router_accuracy": 62.004722595214844,
+          "true_task_accuracy": 62.1133406445293,
+          "predicted_task_accuracy": 61.61322616183842,
+          "router_gain": 9.108270231256022,
+          "true_task_gain": 9.21688828057048,
+          "predicted_task_gain": 8.716773797879597,
+          "predicted_minus_true": -0.5001144826908828,
+          "router_minus_true": -0.10861804931445818,
+          "router_minus_predicted": 0.3914964333764246,
+          "true_task_share": 101.19252115447479,
+          "predicted_task_share": 95.70174771458842
+        },
+        {
+          "lambda": 0.016027437930877554,
+          "cost": 26.23001480102539,
+          "best_single_accuracy": 52.203798638408756,
+          "router_accuracy": 55.91731643676758,
+          "true_task_accuracy": 58.62918397848987,
+          "predicted_task_accuracy": 58.32990513487263,
+          "router_gain": 3.713517798358822,
+          "true_task_gain": 6.425385340081114,
+          "predicted_task_gain": 6.126106496463876,
+          "predicted_minus_true": -0.29927884361723756,
+          "router_minus_true": -2.7118675417222917,
+          "router_minus_predicted": -2.412588698105054,
+          "true_task_share": 173.0269164973652,
+          "predicted_task_share": 164.9677429625163
+        },
+        {
+          "lambda": 0.021151955008882235,
+          "cost": 26.22764778137207,
+          "best_single_accuracy": 52.20297715708224,
+          "router_accuracy": 55.964935302734375,
+          "true_task_accuracy": 58.62312603055641,
+          "predicted_task_accuracy": 58.32433897909559,
+          "router_gain": 3.7619581456521374,
+          "true_task_gain": 6.420148873474176,
+          "predicted_task_gain": 6.121361822013355,
+          "predicted_minus_true": -0.2987870514608204,
+          "router_minus_true": -2.6581907278220385,
+          "router_minus_predicted": -2.359403676361218,
+          "true_task_share": 170.65976347701337,
+          "predicted_task_share": 162.71743557508967
+        },
+        {
+          "lambda": 0.02791495450659851,
+          "cost": 24.444059371948242,
+          "best_single_accuracy": 51.58397740755097,
+          "router_accuracy": 51.58397674560547,
+          "true_task_accuracy": 51.58399095094701,
+          "predicted_task_accuracy": 51.58399236953864,
+          "router_gain": -6.619454993028739e-07,
+          "true_task_gain": 1.3543396043758094e-05,
+          "predicted_task_gain": 1.4961987673700605e-05,
+          "predicted_minus_true": 1.4185916299425116e-06,
+          "router_minus_true": -1.4205341543060968e-05,
+          "router_minus_predicted": -1.562393317300348e-05,
+          "true_task_share": -2045.9986597116051,
+          "predicted_task_share": -2260.3050688399244
+        }
+      ]
+    }
+  ],
+  "aggregate_all_budgets": {
+    "unit_of_independence": "train_test_split",
+    "head_seeds_averaged_within_split": true,
+    "split_summaries": [
+      {
+        "split_seed": 1001,
+        "n_head_seeds": 1,
+        "router_gain": 9.078495820575121,
+        "true_task_gain": 9.313915356348346,
+        "predicted_task_gain": 9.163028215841976,
+        "predicted_minus_true": -0.24532997032444825,
+        "router_minus_true": -0.37869458470353834,
+        "router_minus_predicted": -0.0027250714256012998,
+        "true_task_share": 104.13379457236326,
+        "predicted_task_share": 100.0284191064297
+      },
+      {
+        "split_seed": 1002,
+        "n_head_seeds": 1,
+        "router_gain": 8.900494407964203,
+        "true_task_gain": 9.32125299773606,
+        "predicted_task_gain": 8.999556495690626,
+        "predicted_minus_true": -0.2152587079048942,
+        "router_minus_true": -0.32509478966254335,
+        "router_minus_predicted": -0.1536188476613205,
+        "true_task_share": 103.51503065652317,
+        "predicted_task_share": 101.56933770332463
+      },
+      {
+        "split_seed": 1003,
+        "n_head_seeds": 1,
+        "router_gain": 8.622857061709702,
+        "true_task_gain": 9.142704496375615,
+        "predicted_task_gain": 8.885644457755319,
+        "predicted_minus_true": -0.3134404185663371,
+        "router_minus_true": -0.5794868005595077,
+        "router_minus_predicted": -0.16612034397542175,
+        "true_task_share": 106.48857652600856,
+        "predicted_task_share": 102.84859544489545
+      },
+      {
+        "split_seed": 1004,
+        "n_head_seeds": 1,
+        "router_gain": 8.36731187872104,
+        "true_task_gain": 9.542131564763622,
+        "predicted_task_gain": 9.00817632124059,
+        "predicted_minus_true": -0.5511640086295699,
+        "router_minus_true": -1.1755635047052948,
+        "router_minus_predicted": -0.6861775774456618,
+        "true_task_share": 113.99137278734484,
+        "predicted_task_share": 109.03446891175702
+      },
+      {
+        "split_seed": 1005,
+        "n_head_seeds": 1,
+        "router_gain": 8.225649696763398,
+        "true_task_gain": 8.477049410463707,
+        "predicted_task_gain": 8.086426547467624,
+        "predicted_minus_true": -0.24575586876245126,
+        "router_minus_true": -0.39580540110658546,
+        "router_minus_predicted": -7.916517738237872e-06,
+        "true_task_share": 105.13430475647368,
+        "predicted_task_share": 99.80878489642036
+      },
+      {
+        "split_seed": 1006,
+        "n_head_seeds": 1,
+        "router_gain": 8.90309038575365,
+        "true_task_gain": 8.840031415240304,
+        "predicted_task_gain": 8.384802235217137,
+        "predicted_minus_true": -0.3811224543061513,
+        "router_minus_true": -0.3307947428265692,
+        "router_minus_predicted": 0.047809686067239454,
+        "true_task_share": 103.71550471234004,
+        "predicted_task_share": 99.45982410589629
+      },
+      {
+        "split_seed": 1007,
+        "n_head_seeds": 1,
+        "router_gain": 9.150003212202911,
+        "true_task_gain": 9.328336846658594,
+        "predicted_task_gain": 8.971986823876371,
+        "predicted_minus_true": -0.2689599781114538,
+        "router_minus_true": -0.18612552771517699,
+        "router_minus_predicted": -1.4353358430696517e-05,
+        "true_task_share": 101.94900078524397,
+        "predicted_task_share": 99.52814937648495
+      },
+      {
+        "split_seed": 1008,
+        "n_head_seeds": 1,
+        "router_gain": 9.564300718232722,
+        "true_task_gain": 10.266344146232939,
+        "predicted_task_gain": 9.542488082777318,
+        "predicted_minus_true": -0.47148573728067333,
+        "router_minus_true": -0.9649892577547661,
+        "router_minus_predicted": -0.24848759519485952,
+        "true_task_share": 109.69055850613564,
+        "predicted_task_share": 102.56981818977566
+      }
+    ],
+    "n_splits": 8,
+    "router_gain": {
+      "mean": 8.851525397740343,
+      "median": 8.901792396858927,
+      "split_sd": 0.43624738738468466,
+      "range": [
+        8.225649696763398,
+        9.564300718232722
+      ],
+      "bootstrap_95_ci_for_mean": [
+        8.573747689604557,
+        9.136861729713068
+      ],
+      "t_95_ci_for_mean": [
+        8.486813454880444,
+        9.216237340600241
+      ]
+    },
+    "true_task_gain": {
+      "mean": 9.278970779227398,
+      "median": 9.317584177042203,
+      "split_sd": 0.521525212345094,
+      "range": [
+        8.477049410463707,
+        10.266344146232939
+      ],
+      "bootstrap_95_ci_for_mean": [
+        8.95713410674857,
+        9.622595457558788
+      ],
+      "t_95_ci_for_mean": [
+        8.842964790549521,
+        9.714976767905275
+      ]
+    },
+    "predicted_task_gain": {
+      "mean": 8.880263647483371,
+      "median": 8.985771659783499,
+      "split_sd": 0.45248376232485654,
+      "range": [
+        8.086426547467624,
+        9.542488082777318
+      ],
+      "bootstrap_95_ci_for_mean": [
+        8.578156803762033,
+        9.155602632738846
+      ],
+      "t_95_ci_for_mean": [
+        8.501977755482065,
+        9.258549539484678
+      ]
+    },
+    "predicted_minus_true": {
+      "mean": -0.3365646429857474,
+      "median": -0.29120019833889543,
+      "split_sd": 0.1210857059484804,
+      "range": [
+        -0.5511640086295699,
+        -0.2152587079048942
+      ],
+      "bootstrap_95_ci_for_mean": [
+        -0.4208425938266474,
+        -0.263701019700159
+      ],
+      "t_95_ci_for_mean": [
+        -0.4377948264689802,
+        -0.23533445950251458
+      ]
+    },
+    "router_minus_true": {
+      "mean": -0.5420693261292477,
+      "median": -0.3872499929050619,
+      "split_sd": 0.34807050574799675,
+      "range": [
+        -1.1755635047052948,
+        -0.18612552771517699
+      ],
+      "bootstrap_95_ci_for_mean": [
+        -0.7895483413656567,
+        -0.3380043074475285
+      ],
+      "t_95_ci_for_mean": [
+        -0.8330635511368077,
+        -0.25107510112168774
+      ]
+    },
+    "router_minus_predicted": {
+      "mean": -0.1511677524389743,
+      "median": -0.0781719595434609,
+      "split_sd": 0.24001790086200733,
+      "range": [
+        -0.6861775774456618,
+        0.047809686067239454
+      ],
+      "bootstrap_95_ci_for_mean": [
+        -0.32427205010513127,
+        -0.02204251986348922
+      ],
+      "t_95_ci_for_mean": [
+        -0.35182773912525833,
+        0.04949223424730975
+      ]
+    },
+    "true_task_share": {
+      "mean": 106.07726791280415,
+      "median": 104.63404966441847,
+      "split_sd": 3.9588949114732,
+      "range": [
+        101.94900078524397,
+        113.99137278734484
+      ],
+      "bootstrap_95_ci_for_mean": [
+        103.78365933528116,
+        108.89210717941947
+      ],
+      "t_95_ci_for_mean": [
+        102.76754894027914,
+        109.38698688532915
+      ]
+    },
+    "predicted_task_share": {
+      "mean": 101.855924716873,
+      "median": 100.79887840487717,
+      "split_sd": 3.202656538230401,
+      "range": [
+        99.45982410589629,
+        109.03446891175702
+      ],
+      "bootstrap_95_ci_for_mean": [
+        100.13514411934707,
+        104.1974251606991
+      ],
+      "t_95_ci_for_mean": [
+        99.1784368461182,
+        104.53341258762781
+      ]
+    }
+  },
+  "aggregate_router_gain_ge_1pp": {
+    "unit_of_independence": "train_test_split",
+    "head_seeds_averaged_within_split": true,
+    "split_summaries": [
+      {
+        "split_seed": 1001,
+        "n_head_seeds": 1,
+        "router_gain": 9.225933653082322,
+        "true_task_gain": 9.458481134749032,
+        "predicted_task_gain": 9.172725953654819,
+        "predicted_minus_true": -0.2510470150440369,
+        "router_minus_true": -0.39308003612610065,
+        "router_minus_predicted": -0.015938165725692954,
+        "true_task_share": 104.1860088021796,
+        "predicted_task_share": 100.16700556078396
+      },
+      {
+        "split_seed": 1002,
+        "n_head_seeds": 1,
+        "router_gain": 9.016684259072807,
+        "true_task_gain": 9.447526017901055,
+        "predicted_task_gain": 9.17904841292589,
+        "predicted_minus_true": -0.22106128311163786,
+        "router_minus_true": -0.3757940941251334,
+        "router_minus_predicted": -0.22932040983589275,
+        "true_task_share": 104.00414291581322,
+        "predicted_task_share": 102.39142473439648
+      },
+      {
+        "split_seed": 1003,
+        "n_head_seeds": 1,
+        "router_gain": 8.632982941879835,
+        "true_task_gain": 9.188579171123159,
+        "predicted_task_gain": 8.926055649939801,
+        "predicted_minus_true": -0.33191953597708945,
+        "router_minus_true": -0.5946571948902246,
+        "router_minus_predicted": -0.2160833629842962,
+        "true_task_share": 106.68800675295053,
+        "predicted_task_share": 103.0053326036022
+      },
+      {
+        "split_seed": 1004,
+        "n_head_seeds": 1,
+        "router_gain": 8.490117958200305,
+        "true_task_gain": 9.56942870230856,
+        "predicted_task_gain": 9.090256518622233,
+        "predicted_minus_true": -0.5550706440969222,
+        "router_minus_true": -1.2033652215574762,
+        "router_minus_predicted": -0.7514107669742209,
+        "true_task_share": 114.17116622065667,
+        "predicted_task_share": 109.50191815204626
+      },
+      {
+        "split_seed": 1005,
+        "n_head_seeds": 1,
+        "router_gain": 8.390999305743101,
+        "true_task_gain": 8.622702086580908,
+        "predicted_task_gain": 8.15886004458444,
+        "predicted_minus_true": -0.2819236133264802,
+        "router_minus_true": -0.4246460557121807,
+        "router_minus_predicted": -0.030440095300431125,
+        "true_task_share": 105.23355073773482,
+        "predicted_task_share": 100.34540949770769
+      },
+      {
+        "split_seed": 1006,
+        "n_head_seeds": 1,
+        "router_gain": 8.903127116118405,
+        "true_task_gain": 9.036900303188215,
+        "predicted_task_gain": 8.61993666839452,
+        "predicted_minus_true": -0.3816795139760032,
+        "router_minus_true": -0.34356401272575,
+        "router_minus_predicted": 0.047951215489248966,
+        "true_task_share": 103.95785821245347,
+        "predicted_task_share": 99.46141154359836
+      },
+      {
+        "split_seed": 1007,
+        "n_head_seeds": 1,
+        "router_gain": 9.236711076759416,
+        "true_task_gain": 9.42914070699059,
+        "predicted_task_gain": 9.167061749688823,
+        "predicted_minus_true": -0.2696025691448085,
+        "router_minus_true": -0.19632557686092156,
+        "router_minus_predicted": 0.01807927746152771,
+        "true_task_share": 102.08206419140971,
+        "predicted_task_share": 99.78505043159593
+      },
+      {
+        "split_seed": 1008,
+        "n_head_seeds": 1,
+        "router_gain": 9.573885341754668,
+        "true_task_gain": 10.36368006561818,
+        "predicted_task_gain": 9.551309071825198,
+        "predicted_minus_true": -0.48580010998577805,
+        "router_minus_true": -0.9963229930155535,
+        "router_minus_predicted": -0.300445989703217,
+        "true_task_share": 110.20695534423035,
+        "predicted_task_share": 103.10355966920747
+      }
+    ],
+    "n_splits": 8,
+    "router_gain": {
+      "mean": 8.933805206576357,
+      "median": 8.959905687595606,
+      "split_sd": 0.40998158717611854,
+      "range": [
+        8.390999305743101,
+        9.573885341754668
+      ],
+      "bootstrap_95_ci_for_mean": [
+        8.674903511723384,
+        9.202493453108518
+      ],
+      "t_95_ci_for_mean": [
+        8.591052022214168,
+        9.276558390938547
+      ]
+    },
+    "true_task_gain": {
+      "mean": 9.389554773557464,
+      "median": 9.438333362445823,
+      "split_sd": 0.4991095902002123,
+      "range": [
+        8.622702086580908,
+        10.36368006561818
+      ],
+      "bootstrap_95_ci_for_mean": [
+        9.086365534177531,
+        9.73425129999965
+      ],
+      "t_95_ci_for_mean": [
+        8.972288713964055,
+        9.806820833150873
+      ]
+    },
+    "predicted_task_gain": {
+      "mean": 8.983156758704466,
+      "median": 9.128659134155528,
+      "split_sd": 0.4237676112803137,
+      "range": [
+        8.15886004458444,
+        9.551309071825198
+      ],
+      "bootstrap_95_ci_for_mean": [
+        8.691885763635764,
+        9.236867897749867
+      ],
+      "t_95_ci_for_mean": [
+        8.628878169765077,
+        9.337435347643854
+      ]
+    },
+    "predicted_minus_true": {
+      "mean": -0.34726303558284455,
+      "median": -0.3069215746517848,
+      "split_sd": 0.11909254096164007,
+      "range": [
+        -0.5550706440969222,
+        -0.22106128311163786
+      ],
+      "bootstrap_95_ci_for_mean": [
+        -0.4286547499466473,
+        -0.2760153920962485
+      ],
+      "t_95_ci_for_mean": [
+        -0.44682689143681903,
+        -0.24769917972887007
+      ]
+    },
+    "router_minus_true": {
+      "mean": -0.5659693981266676,
+      "median": -0.4088630459191407,
+      "split_sd": 0.35141164647654377,
+      "range": [
+        -1.2033652215574762,
+        -0.19632557686092156
+      ],
+      "bootstrap_95_ci_for_mean": [
+        -0.8135171956423246,
+        -0.36134115791752475
+      ],
+      "t_95_ci_for_mean": [
+        -0.859756886685402,
+        -0.2721819095679332
+      ]
+    },
+    "router_minus_predicted": {
+      "mean": -0.1847010371966218,
+      "median": -0.12326172914236366,
+      "split_sd": 0.2632372157569781,
+      "range": [
+        -0.7514107669742209,
+        0.047951215489248966
+      ],
+      "bootstrap_95_ci_for_mean": [
+        -0.3719207958341184,
+        -0.03607743697989774
+      ],
+      "t_95_ci_for_mean": [
+        -0.4047728569210098,
+        0.03537078252776621
+      ]
+    },
+    "true_task_share": {
+      "mean": 106.31621914717854,
+      "median": 104.70977976995721,
+      "split_sd": 3.9914523975309484,
+      "range": [
+        102.08206419140971,
+        114.17116622065667
+      ],
+      "bootstrap_95_ci_for_mean": [
+        104.01815866413061,
+        109.11577884018514
+      ],
+      "t_95_ci_for_mean": [
+        102.9792814351536,
+        109.65315685920349
+      ]
+    },
+    "predicted_task_share": {
+      "mean": 102.22013902411729,
+      "median": 101.36841711605209,
+      "split_sd": 3.288960075259845,
+      "range": [
+        99.46141154359836,
+        109.50191815204626
+      ],
+      "bootstrap_95_ci_for_mean": [
+        100.42312534387892,
+        104.61307233157885
+      ],
+      "t_95_ci_for_mean": [
+        99.47049959079523,
+        104.96977845743935
+      ]
+    }
+  }
+}

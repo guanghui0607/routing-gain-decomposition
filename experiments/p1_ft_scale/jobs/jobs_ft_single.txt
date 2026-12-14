@@ -1,0 +1,6 @@
+J_ft_7b_s42_lr5e-6|ft_scale.py --backbone Qwen/Qwen2.5-7B --token-budget 32768 --max-chunk 32768 --val-seed 0 --max-epochs 3 --split-seed 42 --arm ft --bb-lr 5e-6
+J_ft_7b_s42_lr2e-6|ft_scale.py --backbone Qwen/Qwen2.5-7B --token-budget 32768 --max-chunk 32768 --val-seed 0 --max-epochs 3 --split-seed 42 --arm ft --bb-lr 2e-6
+J_ft_7b_s42_lr1e-5|ft_scale.py --backbone Qwen/Qwen2.5-7B --token-budget 32768 --max-chunk 32768 --val-seed 0 --max-epochs 3 --split-seed 42 --arm ft --bb-lr 1e-5
+L_lora64_7b_s42_lr1e-4|ft_scale.py --backbone Qwen/Qwen2.5-7B --token-budget 32768 --max-chunk 32768 --val-seed 0 --max-epochs 3 --split-seed 42 --arm lora --lora-r 64 --bb-lr 1e-4
+L_lora64_7b_s42_lr5e-5|ft_scale.py --backbone Qwen/Qwen2.5-7B --token-budget 32768 --max-chunk 32768 --val-seed 0 --max-epochs 3 --split-seed 42 --arm lora --lora-r 64 --bb-lr 5e-5
+L_lora64_7b_s42_lr2e-4|ft_scale.py --backbone Qwen/Qwen2.5-7B --token-budget 32768 --max-chunk 32768 --val-seed 0 --max-epochs 3 --split-seed 42 --arm lora --lora-r 64 --bb-lr 2e-4

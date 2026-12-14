@@ -1,0 +1,19 @@
+===== LLM-as-router (model=us.anthropic.claude-sonnet-4-6, n=535, 10 tasks) =====
+  policy                   flat   macro
+  best-single              63.7    65.7
+  task policy (train)      66.4    67.1
+  LLM router               66.1    66.9
+  oracle (per-query)       84.5    84.7
+  LLM agrees with task policy on 64% of queries
+  within-task recovery: (LLM - taskpol)/(oracle - taskpol) macro = -1%
+  non-pick reasons: {'ok': 503, 'no_parse': 32, 'context_overflow': 0, 'truncated': 0, 'error': 0} (raw pick = -1 on 32/535 queries; substituted with task policy)
+
+
+===== LLM-as-router CONVERSE TOOL-USE PATCH (n=535, 10 tasks) =====
+  best-single (macro, full test) 65.1
+  task policy  flat 66.4  macro 67.1
+  LLM router   flat 65.7  macro 66.5
+  oracle       flat 84.5  macro 84.7
+  agreement with task policy: 62%
+  within-task recovery macro: -3%
+  remaining raw -1: 0

@@ -1,0 +1,110 @@
+{
+ "estimand": "For each split, mean over three independently trained heads of the median exact-hull residual across retained router operating points; then mean and split bootstrap over eight fresh splits.",
+ "rows": [
+  {
+   "pool": "LRB",
+   "feature": "shipped_pca96",
+   "leakage": "transductive_under_redraw",
+   "n_splits": 8,
+   "head_seeds_per_split": 3,
+   "residual_mean_pp": -0.048977786357619416,
+   "residual_median_pp": -0.03185177148813996,
+   "residual_95_bootstrap_ci_pp": [
+    -0.4934538050023305,
+    0.4094516123825048
+   ],
+   "residual_split_sd_pp": 0.705600136914617,
+   "residual_range_pp": [
+    -1.221344371675561,
+    1.2299485544348603
+   ],
+   "negative_splits": 5,
+   "gain_mean_pp": 4.2072937918664675,
+   "room_mean_pp": 16.719905561727053
+  },
+  {
+   "pool": "LRB",
+   "feature": "raw_minilm384",
+   "leakage": "none",
+   "n_splits": 8,
+   "head_seeds_per_split": 3,
+   "residual_mean_pp": -0.735603102227699,
+   "residual_median_pp": -0.7104160751752507,
+   "residual_95_bootstrap_ci_pp": [
+    -1.2396645820670475,
+    -0.22755047959797217
+   ],
+   "residual_split_sd_pp": 0.7921929644248321,
+   "residual_range_pp": [
+    -1.9636652101934509,
+    0.5226910718956196
+   ],
+   "negative_splits": 7,
+   "gain_mean_pp": 2.7229685578470297,
+   "room_mean_pp": 16.763088486878573
+  },
+  {
+   "pool": "RB",
+   "feature": "raw_minilm384",
+   "leakage": "none",
+   "n_splits": 8,
+   "head_seeds_per_split": 3,
+   "residual_mean_pp": -0.24491452589507468,
+   "residual_median_pp": -0.20531885562316057,
+   "residual_95_bootstrap_ci_pp": [
+    -0.40869772080682,
+    -0.0882640518715053
+   ],
+   "residual_split_sd_pp": 0.24884538772008766,
+   "residual_range_pp": [
+    -0.5959542190385866,
+    0.03567393807135962
+   ],
+   "negative_splits": 6,
+   "gain_mean_pp": 1.6773051095565772,
+   "room_mean_pp": 13.643706632558386
+  },
+  {
+   "pool": "FusionBench",
+   "feature": "raw_minilm384",
+   "leakage": "none",
+   "n_splits": 8,
+   "head_seeds_per_split": 3,
+   "residual_mean_pp": -2.97266855920461,
+   "residual_median_pp": -2.913330322481877,
+   "residual_95_bootstrap_ci_pp": [
+    -3.178896544729765,
+    -2.764812898336118
+   ],
+   "residual_split_sd_pp": 0.32580096107059997,
+   "residual_range_pp": [
+    -3.4488754912699093,
+    -2.4057853669504845
+   ],
+   "negative_splits": 8,
+   "gain_mean_pp": 6.415909284777067,
+   "room_mean_pp": 19.821014556591194
+  },
+  {
+   "pool": "SPROUT",
+   "feature": "raw_minilm384",
+   "leakage": "none",
+   "n_splits": 8,
+   "head_seeds_per_split": 3,
+   "residual_mean_pp": -1.05307703433522,
+   "residual_median_pp": -1.0481378824349434,
+   "residual_95_bootstrap_ci_pp": [
+    -1.5106687070429279,
+    -0.5986359225563727
+   ],
+   "residual_split_sd_pp": 0.7101174682000879,
+   "residual_range_pp": [
+    -1.9809462566781946,
+    -0.11130933485023557
+   ],
+   "negative_splits": 8,
+   "gain_mean_pp": 0.5343135313143991,
+   "room_mean_pp": 10.032444908211836
+  }
+ ]
+}

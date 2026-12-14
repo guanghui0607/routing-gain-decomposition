@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Where Does LLM Routing Gain Come From? A Recoverability Plateau in Query-Based Routing"
+type: software
+license: Apache-2.0
+repository-code: "https://github.com/guanghui0607/routing-gain-decomposition"
+authors:
+  - {family-names: Wang, given-names: Guanghui}
+  - {family-names: He, given-names: Peiyang}
+  - {family-names: Ao, given-names: Shun}
+  - {family-names: Zhang, given-names: Xing}
+  - {family-names: Cui, given-names: Yanwei}
+  - {family-names: Han, given-names: Fangwei}
+  - {family-names: Zhao, given-names: Huiming}
+  - {family-names: Fu, given-names: Zijun}
+  - {family-names: Zhu, given-names: Bing}
+  - {family-names: Li, given-names: Ziyuan}
+  - {family-names: Qiu, given-names: Qucy Wei}
+  - {family-names: Woo, given-names: Jae Oh}
+  - {family-names: Wang, given-names: Jianxiao}
+  - {family-names: Song, given-names: Jie}
+preferred-citation:
+  type: conference-paper
+  title: "Where Does LLM Routing Gain Come From? A Recoverability Plateau in Query-Based Routing"
+  collection-title: "Proceedings of the AAAI Conference on Artificial Intelligence"
+  year: 2027
+  authors:
+    - {family-names: Wang, given-names: Guanghui}
+    - {family-names: He, given-names: Peiyang}
+    - {family-names: Ao, given-names: Shun}
+    - {family-names: Zhang, given-names: Xing}
+    - {family-names: Cui, given-names: Yanwei}
+    - {family-names: Han, given-names: Fangwei}
+    - {family-names: Zhao, given-names: Huiming}
+    - {family-names: Fu, given-names: Zijun}
+    - {family-names: Zhu, given-names: Bing}
+    - {family-names: Li, given-names: Ziyuan}
+    - {family-names: Qiu, given-names: Qucy Wei}
+    - {family-names: Woo, given-names: Jae Oh}
+    - {family-names: Wang, given-names: Jianxiao}
+    - {family-names: Song, given-names: Jie}

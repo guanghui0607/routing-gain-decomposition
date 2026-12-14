@@ -1,0 +1,352 @@
+{
+ "protocol": {
+  "pool": "LRB",
+  "draws": 8,
+  "split_seeds": [
+   1001,
+   1002,
+   1003,
+   1004,
+   1005,
+   1006,
+   1007,
+   1008
+  ],
+  "train_fraction": 0.6997107969151671,
+  "stratification": "native_dataset",
+  "features": "routing_artifacts/minilm_384d.npy",
+  "router_feature": "raw_minilm384",
+  "feature_transform": "l2_normalized",
+  "routers": {
+   "avengers": {
+    "kmeans_clusters": 60,
+    "seeds": [
+     0,
+     1,
+     2
+    ],
+    "score": "nearest-cluster train-mean correctness"
+   },
+   "prox": {
+    "k": 200,
+    "inv_tau": 2.0,
+    "seeds": [
+     0
+    ]
+   },
+   "shnitzer": {
+    "k": 5,
+    "metric": "cosine",
+    "seeds": [
+     0
+    ]
+   },
+   "ridge": {
+    "alphas": [
+     1.0,
+     10.0,
+     100.0,
+     1000.0
+    ],
+    "per": "out-of-split predicted task",
+    "seeds": [
+     0
+    ]
+   },
+   "head_task": {
+    "input": "[embedding, one-hot task]; true task on train, predicted task on test",
+    "seeds": [
+     0,
+     1,
+     2
+    ]
+   },
+   "shnitzer_cv": {
+    "k_grid": [
+     5,
+     10,
+     20,
+     50,
+     100,
+     200
+    ],
+    "selection": "inner 3-fold on train macro at lambda=0",
+    "seeds": [
+     0
+    ]
+   }
+  },
+  "fit": "training rows only, per redraw",
+  "comparator": "predicted_task_hull.py with --prediction-root (unchanged code path)"
+ },
+ "runtime": {
+  "python": "3.11.15",
+  "platform": "Linux-6.1.180-225.360.amzn2023.x86_64-x86_64-with-glibc2.34",
+  "numpy": "2.4.6"
+ },
+ "pool": {
+  "N": 12448,
+  "M": 13,
+  "D": 10
+ },
+ "routers": {
+  "head_task": {
+   "n_seeds": 3,
+   "prediction_dir": "experiments/p1_published_routers_8x3/results/LRB/predictions/head_task",
+   "lambda0_macro_mean": 67.40464543302853,
+   "fit_seconds": 227.01651215553284,
+   "aggregate_router_gain_ge_1pp": {
+    "mean": -0.2671350763523147,
+    "median": -0.042178934113254726,
+    "split_sd": 1.08601686405978,
+    "range": [
+     -2.046494848937234,
+     1.2704263895027523
+    ],
+    "bootstrap_95_ci_for_mean": [
+     -0.9836777094282549,
+     0.4254052161219217
+    ],
+    "t_95_ci_for_mean": [
+     -1.1750678959489806,
+     0.6407977432443513
+    ]
+   },
+   "aggregate_all_budgets": {
+    "mean": -0.2999794116994753,
+    "median": -0.07340389163096599,
+    "split_sd": 1.104901975835192,
+    "range": [
+     -2.0476163699333276,
+     1.2704263895027523
+    ],
+    "bootstrap_95_ci_for_mean": [
+     -1.025276235334321,
+     0.3938043702137115
+    ],
+    "t_95_ci_for_mean": [
+     -1.2237005798477012,
+     0.6237417564487506
+    ]
+   },
+   "task_prediction_micro_mean": 0.973006422263848,
+   "router_feature": "raw_minilm384"
+  },
+  "ridge_titan": {
+   "n_seeds": 1,
+   "prediction_dir": "experiments/p1_published_routers_8x3/results/LRB/predictions/ridge_titan",
+   "lambda0_macro_mean": 67.3492357134819,
+   "fit_seconds": 24.376304626464844,
+   "aggregate_router_gain_ge_1pp": {
+    "mean": -0.2539698967299877,
+    "median": -0.17984575024436822,
+    "split_sd": 0.8390505936063675,
+    "range": [
+     -1.919261979471088,
+     1.042966406641014
+    ],
+    "bootstrap_95_ci_for_mean": [
+     -0.8353196851216357,
+     0.26743583498426915
+    ],
+    "t_95_ci_for_mean": [
+     -0.9554337472907393,
+     0.44749395383076385
+    ]
+   },
+   "aggregate_all_budgets": {
+    "mean": -0.2539698967299877,
+    "median": -0.17984575024436822,
+    "split_sd": 0.8390505936063675,
+    "range": [
+     -1.919261979471088,
+     1.042966406641014
+    ],
+    "bootstrap_95_ci_for_mean": [
+     -0.8373259298683582,
+     0.2534652281020972
+    ],
+    "t_95_ci_for_mean": [
+     -0.9554337472907393,
+     0.44749395383076385
+    ]
+   },
+   "task_prediction_micro_mean": 0.973006422263848,
+   "router_feature": "raw_titan1024"
+  },
+  "shnitzer_cv": {
+   "n_seeds": 1,
+   "prediction_dir": "experiments/p1_published_routers_8x3/results/LRB/predictions/shnitzer_cv",
+   "lambda0_macro_mean": 68.4861421585083,
+   "fit_seconds": 46.74260067939758,
+   "aggregate_router_gain_ge_1pp": {
+    "mean": 0.18094768018153395,
+    "median": 0.23793133042681447,
+    "split_sd": 0.6745057754443265,
+    "range": [
+     -0.9001187186701642,
+     1.3668087412851548
+    ],
+    "bootstrap_95_ci_for_mean": [
+     -0.24653202128445795,
+     0.6250100318846235
+    ],
+    "t_95_ci_for_mean": [
+     -0.38295325984999495,
+     0.7448486202130629
+    ]
+   },
+   "aggregate_all_budgets": {
+    "mean": 0.18094768018153395,
+    "median": 0.23793133042681447,
+    "split_sd": 0.6745057754443265,
+    "range": [
+     -0.9001187186701642,
+     1.3668087412851548
+    ],
+    "bootstrap_95_ci_for_mean": [
+     -0.2528737338606648,
+     0.6193723188981455
+    ],
+    "t_95_ci_for_mean": [
+     -0.38295325984999495,
+     0.7448486202130629
+    ]
+   },
+   "task_prediction_micro_mean": 0.973006422263848,
+   "router_feature": "raw_minilm384"
+  },
+  "avengers": {
+   "n_seeds": 3,
+   "prediction_dir": "experiments/p1_published_routers_8x3/results/LRB/predictions/avengers",
+   "lambda0_macro_mean": 67.86953881382942,
+   "fit_seconds": 200.330224275589,
+   "aggregate_router_gain_ge_1pp": {
+    "mean": -1.204535643002247,
+    "median": -1.340093758204476,
+    "split_sd": 0.577992116593862,
+    "range": [
+     -2.0620553099358845,
+     -0.4368625487834971
+    ],
+    "bootstrap_95_ci_for_mean": [
+     -1.5727479492164045,
+     -0.8290705334086497
+    ],
+    "t_95_ci_for_mean": [
+     -1.6877491450117548,
+     -0.7213221409927391
+    ]
+   },
+   "aggregate_all_budgets": {
+    "mean": -1.202368452557124,
+    "median": -1.340093758204476,
+    "split_sd": 0.5812730945393015,
+    "range": [
+     -2.0620553099358845,
+     -0.4269497185102556
+    ],
+    "bootstrap_95_ci_for_mean": [
+     -1.5727479492164045,
+     -0.8193309102966821
+    ],
+    "t_95_ci_for_mean": [
+     -1.6883249207724251,
+     -0.7164119843418231
+    ]
+   },
+   "task_prediction_micro_mean": 0.973006422263848
+  },
+  "prox": {
+   "n_seeds": 1,
+   "prediction_dir": "experiments/p1_published_routers_8x3/results/LRB/predictions/prox",
+   "lambda0_macro_mean": 68.6696708202362,
+   "fit_seconds": 5.561635255813599,
+   "aggregate_router_gain_ge_1pp": {
+    "mean": -1.0564836220947988,
+    "median": -1.0741009096884753,
+    "split_sd": 0.6886421904231184,
+    "range": [
+     -2.0901846500826338,
+     -0.18451600407040658
+    ],
+    "bootstrap_95_ci_for_mean": [
+     -1.5080823016630012,
+     -0.6173547994330217
+    ],
+    "t_95_ci_for_mean": [
+     -1.6322029008054373,
+     -0.4807643433841604
+    ]
+   },
+   "aggregate_all_budgets": {
+    "mean": -1.6225749183264364,
+    "median": -1.4647527619595593,
+    "split_sd": 0.8042041143683999,
+    "range": [
+     -2.966108584311222,
+     -0.4551315683902999
+    ],
+    "bootstrap_95_ci_for_mean": [
+     -2.1522807820014935,
+     -1.1204651768807894
+    ],
+    "t_95_ci_for_mean": [
+     -2.2949063831991117,
+     -0.9502434534537612
+    ]
+   },
+   "task_prediction_micro_mean": 0.973006422263848
+  },
+  "shnitzer": {
+   "n_seeds": 1,
+   "prediction_dir": "experiments/p1_published_routers_8x3/results/LRB/predictions/shnitzer",
+   "lambda0_macro_mean": 62.25277855992317,
+   "fit_seconds": 3.9884209632873535,
+   "aggregate_router_gain_ge_1pp": {
+    "mean": -5.628944688034303,
+    "median": -5.332523770057005,
+    "split_sd": 1.1668648839835685,
+    "range": [
+     -7.396008480004355,
+     -4.339052992199797
+    ],
+    "bootstrap_95_ci_for_mean": [
+     -6.515082015181339,
+     -4.806581915022978
+    ],
+    "t_95_ci_for_mean": [
+     -6.853494284229753,
+     -4.404395091838853
+    ]
+   },
+   "aggregate_all_budgets": {
+    "mean": -6.119654743870628,
+    "median": -6.077148834131421,
+    "split_sd": 1.3918448137387434,
+    "range": [
+     -7.758567883496397,
+     -4.339052992199797
+    ],
+    "bootstrap_95_ci_for_mean": [
+     -7.013406684585521,
+     -5.226712916715922
+    ],
+    "t_95_ci_for_mean": [
+     -7.283266127818026,
+     -4.95604335992323
+    ]
+   },
+   "task_prediction_micro_mean": 0.973006422263848
+  },
+  "ridge": {
+   "lambda0_macro_mean": 67.6075
+  },
+  "routerdc": {
+   "n_seeds": 1,
+   "lambda0_macro_mean": 63.716787338256836,
+   "prediction_dir": "experiments/p1_published_routers_8x3/results/LRB/predictions/routerdc",
+   "note": "RouterDC fine-tuned mDeBERTa, published default (lr 5e-5, 1000 steps, cluster loss 1.0), seed=split seed; scores (cos+1)/2"
+  }
+ }
+}

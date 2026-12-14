@@ -1,0 +1,3 @@
+N_xencft_7b_s42_lr5e-6|--backbone Qwen/Qwen2.5-7B --descriptor capability --arm ft --split-seed 42 --bb-lr 5e-6
+N_xencft_7b_s42_lr2e-6|--backbone Qwen/Qwen2.5-7B --descriptor capability --arm ft --split-seed 42 --bb-lr 2e-6
+N_xencft_7b_s42_lr1e-5|--backbone Qwen/Qwen2.5-7B --descriptor capability --arm ft --split-seed 42 --bb-lr 1e-5

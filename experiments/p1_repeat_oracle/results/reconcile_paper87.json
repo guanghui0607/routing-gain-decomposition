@@ -1,0 +1,288 @@
+[
+ {
+  "budget_m$": 0.5825579999999999,
+  "n_models": 1,
+  "gpqa+mmlupro": {
+   "room_k5_mean": -5.551115123125783e-17,
+   "room_fresh_single": 0.0,
+   "paper_ratio": null,
+   "crossfit_posthoc": 0.0,
+   "crossfit_ratio": null,
+   "crossfit_prereg": 0.0,
+   "crossfit_prereg_ratio": null
+  },
+  "all4": {
+   "room_k5_mean": 0.0,
+   "room_fresh_single": 0.0,
+   "paper_ratio": null,
+   "crossfit_posthoc": 0.0,
+   "crossfit_ratio": null,
+   "crossfit_prereg": 0.0,
+   "crossfit_prereg_ratio": null
+  }
+ },
+ {
+  "budget_m$": 0.8506368999999999,
+  "n_models": 2,
+  "gpqa+mmlupro": {
+   "room_k5_mean": 0.05555555555555558,
+   "room_fresh_single": 0.0888888888888889,
+   "paper_ratio": 0.6250000000000001,
+   "crossfit_posthoc": 0.029999999999999943,
+   "crossfit_ratio": 0.3374999999999993,
+   "crossfit_prereg": 0.019444444444444348,
+   "crossfit_prereg_ratio": 0.21874999999999886
+  },
+  "all4": {
+   "room_k5_mean": 0.032222222222222346,
+   "room_fresh_single": 0.04722222222222222,
+   "paper_ratio": 0.6823529411764733,
+   "crossfit_posthoc": 0.015277777777777751,
+   "crossfit_ratio": 0.32352941176470534,
+   "crossfit_prereg": -0.0011111111111111738,
+   "crossfit_prereg_ratio": -0.02352941176470721
+  }
+ },
+ {
+  "budget_m$": 1.055285800000001,
+  "n_models": 3,
+  "gpqa+mmlupro": {
+   "room_k5_mean": 0.05777777777777793,
+   "room_fresh_single": 0.1111111111111111,
+   "paper_ratio": 0.5200000000000014,
+   "crossfit_posthoc": 0.024999999999999994,
+   "crossfit_ratio": 0.22499999999999995,
+   "crossfit_prereg": 0.009999999999999926,
+   "crossfit_prereg_ratio": 0.08999999999999933
+  },
+  "all4": {
+   "room_k5_mean": 0.033888888888888996,
+   "room_fresh_single": 0.06944444444444445,
+   "paper_ratio": 0.48800000000000154,
+   "crossfit_posthoc": 0.012777777777777777,
+   "crossfit_ratio": 0.18399999999999997,
+   "crossfit_prereg": -0.014722222222222248,
+   "crossfit_prereg_ratio": -0.21200000000000035
+  }
+ },
+ {
+  "budget_m$": 1.872703333333338,
+  "n_models": 4,
+  "gpqa+mmlupro": {
+   "room_k5_mean": 0.08777777777777795,
+   "room_fresh_single": 0.12222222222222218,
+   "paper_ratio": 0.7181818181818199,
+   "crossfit_posthoc": 0.05222222222222217,
+   "crossfit_ratio": 0.427272727272727,
+   "crossfit_prereg": 0.02833333333333332,
+   "crossfit_prereg_ratio": 0.2318181818181818
+  },
+  "all4": {
+   "room_k5_mean": 0.04888888888888901,
+   "room_fresh_single": 0.07499999999999998,
+   "paper_ratio": 0.6518518518518536,
+   "crossfit_posthoc": 0.026388888888888865,
+   "crossfit_ratio": 0.3518518518518516,
+   "crossfit_prereg": -0.00555555555555555,
+   "crossfit_prereg_ratio": -0.07407407407407401
+  }
+ },
+ {
+  "budget_m$": 2.3707282133333294,
+  "n_models": 5,
+  "gpqa+mmlupro": {
+   "room_k5_mean": 0.09222222222222226,
+   "room_fresh_single": 0.1166666666666667,
+   "paper_ratio": 0.7904761904761906,
+   "crossfit_posthoc": 0.051666666666666666,
+   "crossfit_ratio": 0.4428571428571427,
+   "crossfit_prereg": 0.026666666666666644,
+   "crossfit_prereg_ratio": 0.22857142857142831
+  },
+  "all4": {
+   "room_k5_mean": 0.06500000000000006,
+   "room_fresh_single": 0.06944444444444448,
+   "paper_ratio": 0.9360000000000004,
+   "crossfit_posthoc": 0.028888888888888867,
+   "crossfit_ratio": 0.4159999999999995,
+   "crossfit_prereg": 0.0011111111111111183,
+   "crossfit_prereg_ratio": 0.016000000000000097
+  }
+ },
+ {
+  "budget_m$": 2.4507369666666636,
+  "n_models": 6,
+  "gpqa+mmlupro": {
+   "room_k5_mean": 0.09555555555555556,
+   "room_fresh_single": 0.11666666666666664,
+   "paper_ratio": 0.8190476190476192,
+   "crossfit_posthoc": 0.05388888888888882,
+   "crossfit_ratio": 0.46190476190476143,
+   "crossfit_prereg": 0.02777777777777765,
+   "crossfit_prereg_ratio": 0.23809523809523706
+  },
+  "all4": {
+   "room_k5_mean": 0.06722222222222224,
+   "room_fresh_single": 0.07777777777777778,
+   "paper_ratio": 0.8642857142857144,
+   "crossfit_posthoc": 0.030555555555555503,
+   "crossfit_ratio": 0.3928571428571422,
+   "crossfit_prereg": 0.0027777777777777263,
+   "crossfit_prereg_ratio": 0.03571428571428505
+  }
+ },
+ {
+  "budget_m$": 3.2898247999999963,
+  "n_models": 7,
+  "gpqa+mmlupro": {
+   "room_k5_mean": 0.09888888888888886,
+   "room_fresh_single": 0.12222222222222223,
+   "paper_ratio": 0.8090909090909087,
+   "crossfit_posthoc": 0.051666666666666666,
+   "crossfit_ratio": 0.4227272727272727,
+   "crossfit_prereg": 0.028333333333333294,
+   "crossfit_prereg_ratio": 0.23181818181818148
+  },
+  "all4": {
+   "room_k5_mean": 0.07666666666666669,
+   "room_fresh_single": 0.08055555555555557,
+   "paper_ratio": 0.9517241379310345,
+   "crossfit_posthoc": 0.027222222222222217,
+   "crossfit_ratio": 0.33793103448275846,
+   "crossfit_prereg": 0.0008333333333333387,
+   "crossfit_prereg_ratio": 0.01034482758620696
+  }
+ },
+ {
+  "budget_m$": 3.883779166666678,
+  "n_models": 8,
+  "gpqa+mmlupro": {
+   "room_k5_mean": 0.10000000000000003,
+   "room_fresh_single": 0.13333333333333336,
+   "paper_ratio": 0.7500000000000001,
+   "crossfit_posthoc": 0.051111111111111135,
+   "crossfit_ratio": 0.3833333333333334,
+   "crossfit_prereg": 0.029444444444444356,
+   "crossfit_prereg_ratio": 0.22083333333333263
+  },
+  "all4": {
+   "room_k5_mean": 0.07777777777777783,
+   "room_fresh_single": 0.08611111111111114,
+   "paper_ratio": 0.9032258064516133,
+   "crossfit_posthoc": 0.026388888888888892,
+   "crossfit_ratio": 0.30645161290322576,
+   "crossfit_prereg": 0.0008333333333333109,
+   "crossfit_prereg_ratio": 0.009677419354838446
+  }
+ },
+ {
+  "budget_m$": 4.056206666666668,
+  "n_models": 9,
+  "gpqa+mmlupro": {
+   "room_k5_mean": 0.10666666666666669,
+   "room_fresh_single": 0.13333333333333336,
+   "paper_ratio": 0.8,
+   "crossfit_posthoc": 0.05611111111111114,
+   "crossfit_ratio": 0.42083333333333345,
+   "crossfit_prereg": 0.03444444444444439,
+   "crossfit_prereg_ratio": 0.25833333333333286
+  },
+  "all4": {
+   "room_k5_mean": 0.08277777777777781,
+   "room_fresh_single": 0.08611111111111114,
+   "paper_ratio": 0.9612903225806453,
+   "crossfit_posthoc": 0.027222222222222217,
+   "crossfit_ratio": 0.3161290322580644,
+   "crossfit_prereg": 0.0016666666666666496,
+   "crossfit_prereg_ratio": 0.019354838709677216
+  }
+ },
+ {
+  "budget_m$": 7.443033333333362,
+  "n_models": 10,
+  "gpqa+mmlupro": {
+   "room_k5_mean": 0.10333333333333344,
+   "room_fresh_single": 0.13333333333333336,
+   "paper_ratio": 0.7750000000000007,
+   "crossfit_posthoc": 0.06111111111111103,
+   "crossfit_ratio": 0.45833333333333265,
+   "crossfit_prereg": 0.026666666666666616,
+   "crossfit_prereg_ratio": 0.1999999999999996
+  },
+  "all4": {
+   "room_k5_mean": 0.0855555555555556,
+   "room_fresh_single": 0.09444444444444447,
+   "paper_ratio": 0.9058823529411768,
+   "crossfit_posthoc": 0.030277777777777737,
+   "crossfit_ratio": 0.3205882352941171,
+   "crossfit_prereg": -0.0016666666666666913,
+   "crossfit_prereg_ratio": -0.017647058823529668
+  }
+ },
+ {
+  "budget_m$": 11.417092500000013,
+  "n_models": 11,
+  "gpqa+mmlupro": {
+   "room_k5_mean": 0.09777777777777796,
+   "room_fresh_single": 0.12222222222222223,
+   "paper_ratio": 0.8000000000000015,
+   "crossfit_posthoc": 0.05500000000000002,
+   "crossfit_ratio": 0.4500000000000001,
+   "crossfit_prereg": 0.022777777777777786,
+   "crossfit_prereg_ratio": 0.18636363636363643
+  },
+  "all4": {
+   "room_k5_mean": 0.08333333333333343,
+   "room_fresh_single": 0.09166666666666667,
+   "paper_ratio": 0.9090909090909101,
+   "crossfit_posthoc": 0.02833333333333335,
+   "crossfit_ratio": 0.30909090909090925,
+   "crossfit_prereg": -0.0025000000000000022,
+   "crossfit_prereg_ratio": -0.027272727272727296
+  }
+ },
+ {
+  "budget_m$": 22.262085000000084,
+  "n_models": 12,
+  "gpqa+mmlupro": {
+   "room_k5_mean": 0.10000000000000014,
+   "room_fresh_single": 0.12222222222222223,
+   "paper_ratio": 0.8181818181818193,
+   "crossfit_posthoc": 0.05666666666666664,
+   "crossfit_ratio": 0.4636363636363634,
+   "crossfit_prereg": 0.024999999999999994,
+   "crossfit_prereg_ratio": 0.20454545454545447
+  },
+  "all4": {
+   "room_k5_mean": 0.08777777777777787,
+   "room_fresh_single": 0.09166666666666667,
+   "paper_ratio": 0.9575757575757585,
+   "crossfit_posthoc": 0.030000000000000013,
+   "crossfit_ratio": 0.3272727272727274,
+   "crossfit_prereg": -0.0022222222222222504,
+   "crossfit_prereg_ratio": -0.024242424242424548
+  }
+ },
+ {
+  "budget_m$": 39.567027499999966,
+  "n_models": 13,
+  "gpqa+mmlupro": {
+   "room_k5_mean": 0.04333333333333328,
+   "room_fresh_single": 0.04444444444444445,
+   "paper_ratio": 0.9749999999999986,
+   "crossfit_posthoc": 0.022222222222222282,
+   "crossfit_ratio": 0.5000000000000012,
+   "crossfit_prereg": -0.017777777777777726,
+   "crossfit_prereg_ratio": -0.39999999999999875
+  },
+  "all4": {
+   "room_k5_mean": 0.025555555555555554,
+   "room_fresh_single": 0.03888888888888889,
+   "paper_ratio": 0.657142857142857,
+   "crossfit_posthoc": 0.009444444444444464,
+   "crossfit_ratio": 0.24285714285714335,
+   "crossfit_prereg": -0.04277777777777775,
+   "crossfit_prereg_ratio": -1.0999999999999992
+  }
+ }
+]

@@ -1,0 +1,9 @@
+Same-price-tier specialist pools (LRB, lambda=0, pure accuracy)
+pool                         bs  taskpol  oracle   room  head-tp  kNN-tp
+cheap (1.8x)               54.7     58.0    67.2   +9.2     -2.7    -0.3
+mid (2.6x)                 54.8     58.1    73.3  +15.2     -1.2    +1.2
+code/math/know (5.5x)      56.3     60.2    69.9   +9.7     -2.4    -0.4
+
+=> even with +9 to +14pp within-task ROOM, both the trained head and a
+   within-task kNN recover ~0 of it -- the near-zero recovery is NOT a
+   favourable-pool artefact. Source: specialist_pools.py

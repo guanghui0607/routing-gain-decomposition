@@ -1,0 +1,8 @@
+0|--backbone Qwen/Qwen2.5-7B --descriptor capability --split-seed 42 --bb-lr 5e-5
+1|--backbone Qwen/Qwen2.5-7B --descriptor capability --split-seed 42 --bb-lr 1e-4
+2|--backbone Qwen/Qwen2.5-7B --descriptor capability --split-seed 42 --bb-lr 2e-4
+3|--backbone Qwen/Qwen2.5-7B --descriptor capability --split-seed 0 --bb-lr 5e-5
+4|--backbone Qwen/Qwen2.5-7B --descriptor capability --split-seed 0 --bb-lr 1e-4
+5|--backbone Qwen/Qwen2.5-7B --descriptor capability --split-seed 0 --bb-lr 2e-4
+6|--backbone Qwen/Qwen2.5-7B --descriptor capability --split-seed 1 --bb-lr 5e-5
+7|--backbone Qwen/Qwen2.5-7B --descriptor capability --split-seed 1 --bb-lr 1e-4

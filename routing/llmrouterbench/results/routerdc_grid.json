@@ -1,0 +1,335 @@
+{
+ "router": "routerdc",
+ "n_configs": 12,
+ "n_ok": 12,
+ "n_failed": 0,
+ "merged_from": [
+  "routerdc_grid_shardA.json",
+  "routerdc_grid_shardA2.json",
+  "routerdc_grid_shardC.json",
+  "routerdc_grid_shardC2.json",
+  "routerdc_grid_shardF.json",
+  "routerdc_grid_shardF2.json",
+  "routerdc_grid_shardL10.json",
+  "routerdc_grid_shardW7.json",
+  "routerdc_grid_shardW8.json"
+ ],
+ "selection": "argmax validation score on a 10% train carve-out, selected within each checkpoint rule; test never used to select; merged over shards before selecting",
+ "default_cfg": {
+  "lr": 5e-05,
+  "steps": 1000,
+  "cluster_loss_weight": 1.0
+ },
+ "best_by_val_per_rule": {
+  "default": {
+   "cfg": {
+    "lr": 5e-05,
+    "steps": 3000,
+    "cluster_loss_weight": 0.0
+   },
+   "is_default": false,
+   "status": "ok",
+   "val_score": 70.77252960205078,
+   "val_key": "val_macro",
+   "test_macro_l0": 64.69670867919922,
+   "n_points": 2,
+   "gain_median": 1.0209589664978722,
+   "within_median": -1.5417671203613281,
+   "within_range": [
+    -1.5439300537109375,
+    -1.5396041870117188
+   ],
+   "between_median": 2.5627260868592003,
+   "share_median": 251.0518652371573,
+   "orc_room_median": 15.619544982910156
+  }
+ },
+ "best_by_val": {
+  "cfg": {
+   "lr": 5e-05,
+   "steps": 3000,
+   "cluster_loss_weight": 0.0
+  },
+  "is_default": false,
+  "status": "ok",
+  "val_score": 70.77252960205078,
+  "val_key": "val_macro",
+  "test_macro_l0": 64.69670867919922,
+  "n_points": 2,
+  "gain_median": 1.0209589664978722,
+  "within_median": -1.5417671203613281,
+  "within_range": [
+   -1.5439300537109375,
+   -1.5396041870117188
+  ],
+  "between_median": 2.5627260868592003,
+  "share_median": 251.0518652371573,
+  "orc_room_median": 15.619544982910156
+ },
+ "max_within_median_over_grid": -1.0545730590820312,
+ "n_configs_with_positive_within": 0,
+ "n_configs_with_defined_within": 11,
+ "grid": [
+  {
+   "cfg": {
+    "lr": 2e-05,
+    "steps": 1000,
+    "cluster_loss_weight": 0.0
+   },
+   "is_default": false,
+   "status": "ok",
+   "val_score": 68.7740707397461,
+   "val_key": "val_macro",
+   "test_macro_l0": 65.62370300292969,
+   "n_points": 2,
+   "gain_median": 1.184263572814647,
+   "within_median": -1.0545730590820312,
+   "within_range": [
+    -1.3298187255859375,
+    -0.779327392578125
+   ],
+   "between_median": 2.238836631896678,
+   "share_median": 193.11975883669948,
+   "orc_room_median": 15.619544982910156
+  },
+  {
+   "cfg": {
+    "lr": 2e-05,
+    "steps": 1000,
+    "cluster_loss_weight": 1.0
+   },
+   "is_default": false,
+   "status": "ok",
+   "val_score": 67.52613830566406,
+   "val_key": "val_macro",
+   "test_macro_l0": 64.9932861328125,
+   "n_points": 6,
+   "gain_median": 2.5402880715130713,
+   "within_median": -5.2953346108218895,
+   "within_range": [
+    -6.938514376134933,
+    -4.015197018535261
+   ],
+   "between_median": 7.991567819501469,
+   "share_median": 306.21299698301755,
+   "orc_room_median": 17.523057357028982
+  },
+  {
+   "cfg": {
+    "lr": 2e-05,
+    "steps": 3000,
+    "cluster_loss_weight": 0.0
+   },
+   "is_default": false,
+   "status": "ok",
+   "val_score": 68.73810577392578,
+   "val_key": "val_macro",
+   "test_macro_l0": 64.00552368164062,
+   "n_points": 0,
+   "gain_median": null,
+   "within_median": null,
+   "within_range": null,
+   "between_median": null,
+   "share_median": null,
+   "orc_room_median": null
+  },
+  {
+   "cfg": {
+    "lr": 2e-05,
+    "steps": 3000,
+    "cluster_loss_weight": 1.0
+   },
+   "is_default": false,
+   "status": "ok",
+   "val_score": 70.06867218017578,
+   "val_key": "val_macro",
+   "test_macro_l0": 63.61082077026367,
+   "n_points": 23,
+   "gain_median": 3.4826257045960602,
+   "within_median": -3.062044793372806,
+   "within_range": [
+    -6.602037943547813,
+    -1.9953085479397643
+   ],
+   "between_median": 6.70025742169225,
+   "share_median": 195.27290100816268,
+   "orc_room_median": 15.875030399881524
+  },
+  {
+   "cfg": {
+    "lr": 5e-05,
+    "steps": 1000,
+    "cluster_loss_weight": 0.0
+   },
+   "is_default": false,
+   "status": "ok",
+   "val_score": 69.63685607910156,
+   "val_key": "val_macro",
+   "test_macro_l0": 64.41291809082031,
+   "n_points": 18,
+   "gain_median": 1.8742296263353069,
+   "within_median": -2.10992431640625,
+   "within_range": [
+    -3.1318144860409802,
+    -1.9356231689453125
+   ],
+   "between_median": 3.9596204234352577,
+   "share_median": 212.2418492504246,
+   "orc_room_median": 15.643752662927966
+  },
+  {
+   "cfg": {
+    "lr": 5e-05,
+    "steps": 1000,
+    "cluster_loss_weight": 1.0
+   },
+   "is_default": true,
+   "status": "ok",
+   "val_score": 68.88131713867188,
+   "val_key": "val_macro",
+   "test_macro_l0": 65.14347839355469,
+   "n_points": 27,
+   "gain_median": 4.107386014380381,
+   "within_median": -2.1261298677917466,
+   "within_range": [
+    -7.214996989777106,
+    -1.1247127486107331
+   ],
+   "between_median": 6.233515882172128,
+   "share_median": 151.76357567435704,
+   "orc_room_median": 15.810290712287085
+  },
+  {
+   "cfg": {
+    "lr": 5e-05,
+    "steps": 3000,
+    "cluster_loss_weight": 0.0
+   },
+   "is_default": false,
+   "status": "ok",
+   "val_score": 70.77252960205078,
+   "val_key": "val_macro",
+   "test_macro_l0": 64.69670867919922,
+   "n_points": 2,
+   "gain_median": 1.0209589664978722,
+   "within_median": -1.5417671203613281,
+   "within_range": [
+    -1.5439300537109375,
+    -1.5396041870117188
+   ],
+   "between_median": 2.5627260868592003,
+   "share_median": 251.0518652371573,
+   "orc_room_median": 15.619544982910156
+  },
+  {
+   "cfg": {
+    "lr": 5e-05,
+    "steps": 3000,
+    "cluster_loss_weight": 1.0
+   },
+   "is_default": false,
+   "status": "ok",
+   "val_score": 69.42121124267578,
+   "val_key": "val_macro",
+   "test_macro_l0": 62.931949615478516,
+   "n_points": 24,
+   "gain_median": 2.4276885785274374,
+   "within_median": -3.5274284736680457,
+   "within_range": [
+    -7.23360979143402,
+    -3.3525700265887792
+   ],
+   "between_median": 6.092372929932676,
+   "share_median": 243.2384742875111,
+   "orc_room_median": 15.794178182056207
+  },
+  {
+   "cfg": {
+    "lr": 0.0001,
+    "steps": 1000,
+    "cluster_loss_weight": 0.0
+   },
+   "is_default": false,
+   "status": "ok",
+   "val_score": 70.04330444335938,
+   "val_key": "val_macro",
+   "test_macro_l0": 65.57015991210938,
+   "n_points": 23,
+   "gain_median": 1.5156067994697793,
+   "within_median": -1.2562637329101562,
+   "within_range": [
+    -6.83629814327962,
+    -0.77838134765625
+   ],
+   "between_median": 2.6764720380254943,
+   "share_median": 189.24832129951815,
+   "orc_room_median": 15.619544982910156
+  },
+  {
+   "cfg": {
+    "lr": 0.0001,
+    "steps": 1000,
+    "cluster_loss_weight": 1.0
+   },
+   "is_default": false,
+   "status": "ok",
+   "val_score": 68.24854278564453,
+   "val_key": "val_macro",
+   "test_macro_l0": 64.29814147949219,
+   "n_points": 29,
+   "gain_median": 3.2498590862891987,
+   "within_median": -3.0904631806234732,
+   "within_range": [
+    -6.750843860670031,
+    -1.965117896608973
+   ],
+   "between_median": 6.2687520577325415,
+   "share_median": 197.23669874320927,
+   "orc_room_median": 15.814313186912486
+  },
+  {
+   "cfg": {
+    "lr": 0.0001,
+    "steps": 3000,
+    "cluster_loss_weight": 0.0
+   },
+   "is_default": false,
+   "status": "ok",
+   "val_score": 69.78145599365234,
+   "val_key": "val_macro",
+   "test_macro_l0": 64.53044128417969,
+   "n_points": 6,
+   "gain_median": 1.1987102441859037,
+   "within_median": -1.6805915832519531,
+   "within_range": [
+    -2.09698486328125,
+    -1.637420654296875
+   ],
+   "between_median": 2.8973072887798637,
+   "share_median": 246.90601442758816,
+   "orc_room_median": 15.62268175690808
+  },
+  {
+   "cfg": {
+    "lr": 0.0001,
+    "steps": 3000,
+    "cluster_loss_weight": 1.0
+   },
+   "is_default": false,
+   "status": "ok",
+   "val_score": 69.45205688476562,
+   "val_key": "val_macro",
+   "test_macro_l0": 62.48491287231445,
+   "n_points": 22,
+   "gain_median": 2.047501261320093,
+   "within_median": -4.409460046444295,
+   "within_range": [
+    -5.9928268733813255,
+    -3.7902601092513777
+   ],
+   "between_median": 6.669893486913313,
+   "share_median": 307.6531720852271,
+   "orc_room_median": 15.860106500017977
+  }
+ ]
+}

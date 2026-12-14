@@ -1,0 +1,89 @@
+{
+ "name": "lr1e-4",
+ "args": {
+  "name": "lr1e-4",
+  "encoder": "microsoft/deberta-v3-small",
+  "truncate": "False",
+  "pooling": "mean",
+  "enc_lr": "0.0001",
+  "lr": "0.0003",
+  "epochs": "3",
+  "patience": "1",
+  "split_seed": "1001",
+  "seed": "0",
+  "out_dir": "/root/out_head2"
+ },
+ "tokenization": {
+  "truncation": "none",
+  "max_chunk": 512,
+  "n_queries": 36497,
+  "n_chunked_queries": 141,
+  "max_chunks": 3,
+  "tok_p50": 177.0,
+  "tok_max": 1027
+ },
+ "stage1": [
+  {
+   "epoch": 0,
+   "val_bce": 0.5683737993240356
+  },
+  {
+   "epoch": 1,
+   "val_bce": 0.5689283013343811
+  }
+ ],
+ "selected_val_bce": 0.5683737993240356,
+ "validation": {
+  "argmax_p_micro": 77.40866088867188,
+  "argmax_p_cost_per_1k": 3.2251293292574035,
+  "sweep_best_micro_at_le_0.40_per_1k": [
+   0.3124746575139264,
+   68.97880554199219
+  ],
+  "sweep_max_micro": [
+   3.2251293292574035,
+   77.40866088867188
+  ],
+  "reachable_bound_micro_raw": 77.99781036376953,
+  "reachable_models_per_query_raw": 1.0411033978808915,
+  "reachable_bound_micro_minmax": 84.62276458740234,
+  "reachable_models_per_query_minmax": 2.4618195104128606,
+  "within_task_auc": 0.5630903788117949,
+  "n_within_cells": 284,
+  "pooled_auc": 0.6893021200303525,
+  "query_oracle_micro": 90.86408233642578,
+  "best_single_micro": 77.86993408203125
+ },
+ "test": {
+  "argmax_p_micro": 77.8045654296875,
+  "argmax_p_cost_per_1k": 3.212037161213227,
+  "sweep_best_micro_at_le_0.40_per_1k": [
+   0.33639838002073535,
+   69.11506652832031
+  ],
+  "sweep_max_micro": [
+   3.180106725776568,
+   77.827392578125
+  ],
+  "reachable_bound_micro_raw": 78.4739761352539,
+  "reachable_models_per_query_raw": 1.0476712328767124,
+  "reachable_bound_micro_minmax": 84.72968292236328,
+  "reachable_models_per_query_minmax": 2.465388127853881,
+  "within_task_auc": 0.5725729159007525,
+  "n_within_cells": 301,
+  "pooled_auc": 0.6924842878961,
+  "query_oracle_micro": 91.16712188720703,
+  "best_single_micro": 78.15433502197266
+ },
+ "reference": {
+  "paper_RB_accuracy": 90.1,
+  "paper_RB_cost_per_1k": 0.33,
+  "paper_RB_oracle": 91.4
+ },
+ "environment": {
+  "torch": "2.7.0+cu128",
+  "gpu": "NVIDIA H200",
+  "platform": "Linux-6.8.0-1066-aws-x86_64-with-glibc2.35"
+ },
+ "wall_s": 122.08670783042908
+}

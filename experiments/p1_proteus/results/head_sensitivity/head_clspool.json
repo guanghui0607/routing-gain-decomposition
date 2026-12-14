@@ -1,0 +1,93 @@
+{
+ "name": "clspool",
+ "args": {
+  "name": "clspool",
+  "encoder": "microsoft/deberta-v3-small",
+  "truncate": "False",
+  "pooling": "cls",
+  "enc_lr": "2e-05",
+  "lr": "0.0003",
+  "epochs": "3",
+  "patience": "1",
+  "split_seed": "1001",
+  "seed": "0",
+  "out_dir": "/root/out_head"
+ },
+ "tokenization": {
+  "truncation": "none",
+  "max_chunk": 512,
+  "n_queries": 36497,
+  "n_chunked_queries": 145,
+  "max_chunks": 3,
+  "tok_p50": 177.0,
+  "tok_max": 1041
+ },
+ "stage1": [
+  {
+   "epoch": 0,
+   "val_bce": 0.5657278299331665
+  },
+  {
+   "epoch": 1,
+   "val_bce": 0.5647394061088562
+  },
+  {
+   "epoch": 2,
+   "val_bce": 0.5671798586845398
+  }
+ ],
+ "selected_val_bce": 0.5647394061088562,
+ "validation": {
+  "argmax_p_micro": 78.29466247558594,
+  "argmax_p_cost_per_1k": 2.9873707059834924,
+  "sweep_best_micro_at_le_0.40_per_1k": [
+   0.21602930408804807,
+   67.98958587646484
+  ],
+  "sweep_max_micro": [
+   2.929870620139526,
+   78.3951416015625
+  ],
+  "reachable_bound_micro_raw": 79.2811508178711,
+  "reachable_models_per_query_raw": 1.1691633175009135,
+  "reachable_bound_micro_minmax": 84.28297424316406,
+  "reachable_models_per_query_minmax": 2.1759225429302154,
+  "within_task_auc": 0.5924503011565281,
+  "n_within_cells": 284,
+  "pooled_auc": 0.6552375002236602,
+  "query_oracle_micro": 90.86408233642578,
+  "best_single_micro": 77.86993408203125
+ },
+ "test": {
+  "argmax_p_micro": 78.2584457397461,
+  "argmax_p_cost_per_1k": 2.971193118833673,
+  "sweep_best_micro_at_le_0.40_per_1k": [
+   0.2359340120424287,
+   68.43470001220703
+  ],
+  "sweep_max_micro": [
+   2.809287998360182,
+   78.32694244384766
+  ],
+  "reachable_bound_micro_raw": 79.50137329101562,
+  "reachable_models_per_query_raw": 1.176986301369863,
+  "reachable_bound_micro_minmax": 84.609130859375,
+  "reachable_models_per_query_minmax": 2.1720547945205477,
+  "within_task_auc": 0.5842712584560539,
+  "n_within_cells": 301,
+  "pooled_auc": 0.6537256445267146,
+  "query_oracle_micro": 91.16712188720703,
+  "best_single_micro": 78.15433502197266
+ },
+ "reference": {
+  "paper_RB_accuracy": 90.1,
+  "paper_RB_cost_per_1k": 0.33,
+  "paper_RB_oracle": 91.4
+ },
+ "environment": {
+  "torch": "2.7.0+cu128",
+  "gpu": "NVIDIA A10G",
+  "platform": "Linux-6.8.0-1066-aws-x86_64-with-glibc2.35"
+ },
+ "wall_s": 757.9408209323883
+}

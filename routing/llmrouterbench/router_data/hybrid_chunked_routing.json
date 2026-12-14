@@ -1,0 +1,511 @@
+{
+  "_disclosure": "K-means fit on 70% of TEST (leakage). Absolute macro is inflated vs paper's 5-seed 68.38%. Only relative deltas between routing configs are trustworthy.",
+  "config": {
+    "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+    "fit_frac": 0.7,
+    "n_fit": 2612,
+    "n_eval": 1126,
+    "k_clusters": 60,
+    "seed": 42,
+    "chunk_tok": 512,
+    "overlap": 64,
+    "n_prechunked": 139
+  },
+  "results": {
+    "single-chunk": {
+      "mode": "none",
+      "length_thresh": null,
+      "margin_eps": null,
+      "macro": 64.43757331992627,
+      "total_cost": 41.17577901,
+      "buckets": {
+        "<=512": {
+          "n": 985,
+          "acc": 62.03045685279188,
+          "cost": 27.82878323
+        },
+        "1024-2048": {
+          "n": 16,
+          "acc": 59.375,
+          "cost": 1.1595672
+        },
+        ">2048": {
+          "n": 53,
+          "acc": 34.90566037735849,
+          "cost": 5.73656694
+        },
+        "512-1024": {
+          "n": 72,
+          "acc": 65.27777777777779,
+          "cost": 6.45086164
+        }
+      },
+      "picks": {
+        "claude-sonnet-4": 52,
+        "deepseek-r1-0528": 49,
+        "deepseek-v3-0324": 0,
+        "deepseek-v3.1-terminus": 33,
+        "gemini-2.5-flash": 48,
+        "gemini-2.5-pro": 358,
+        "glm-4.6": 51,
+        "gpt-5": 282,
+        "gpt-5-chat": 0,
+        "intern-s1": 20,
+        "kimi-k2-0905": 0,
+        "qwen3-235b-a22b-2507": 195,
+        "qwen3-235b-a22b-thinking-2507": 38
+      },
+      "gated_count": 0
+    },
+    "chunk-always (mean)": {
+      "mode": "length",
+      "length_thresh": 0,
+      "margin_eps": null,
+      "macro": 65.25968870454165,
+      "total_cost": 40.42432149,
+      "buckets": {
+        "<=512": {
+          "n": 985,
+          "acc": 62.03045685279188,
+          "cost": 27.82878323
+        },
+        "1024-2048": {
+          "n": 16,
+          "acc": 65.625,
+          "cost": 1.0147358
+        },
+        ">2048": {
+          "n": 53,
+          "acc": 40.56603773584906,
+          "cost": 5.48591784
+        },
+        "512-1024": {
+          "n": 72,
+          "acc": 66.66666666666666,
+          "cost": 6.09488462
+        }
+      },
+      "picks": {
+        "claude-sonnet-4": 48,
+        "deepseek-r1-0528": 51,
+        "deepseek-v3-0324": 0,
+        "deepseek-v3.1-terminus": 33,
+        "gemini-2.5-flash": 47,
+        "gemini-2.5-pro": 359,
+        "glm-4.6": 50,
+        "gpt-5": 284,
+        "gpt-5-chat": 0,
+        "intern-s1": 19,
+        "kimi-k2-0905": 1,
+        "qwen3-235b-a22b-2507": 195,
+        "qwen3-235b-a22b-thinking-2507": 39
+      },
+      "gated_count": 139
+    },
+    "gate length>512": {
+      "mode": "length",
+      "length_thresh": 512,
+      "margin_eps": null,
+      "macro": 65.25968870454165,
+      "total_cost": 40.42432149,
+      "buckets": {
+        "<=512": {
+          "n": 985,
+          "acc": 62.03045685279188,
+          "cost": 27.82878323
+        },
+        "1024-2048": {
+          "n": 16,
+          "acc": 65.625,
+          "cost": 1.0147358
+        },
+        ">2048": {
+          "n": 53,
+          "acc": 40.56603773584906,
+          "cost": 5.48591784
+        },
+        "512-1024": {
+          "n": 72,
+          "acc": 66.66666666666666,
+          "cost": 6.09488462
+        }
+      },
+      "picks": {
+        "claude-sonnet-4": 48,
+        "deepseek-r1-0528": 51,
+        "deepseek-v3-0324": 0,
+        "deepseek-v3.1-terminus": 33,
+        "gemini-2.5-flash": 47,
+        "gemini-2.5-pro": 359,
+        "glm-4.6": 50,
+        "gpt-5": 284,
+        "gpt-5-chat": 0,
+        "intern-s1": 19,
+        "kimi-k2-0905": 1,
+        "qwen3-235b-a22b-2507": 195,
+        "qwen3-235b-a22b-thinking-2507": 39
+      },
+      "gated_count": 139
+    },
+    "gate length>1024": {
+      "mode": "length",
+      "length_thresh": 1024,
+      "margin_eps": null,
+      "macro": 65.15552203787497,
+      "total_cost": 40.78029851,
+      "buckets": {
+        "<=512": {
+          "n": 985,
+          "acc": 62.03045685279188,
+          "cost": 27.82878323
+        },
+        "1024-2048": {
+          "n": 16,
+          "acc": 65.625,
+          "cost": 1.0147358
+        },
+        ">2048": {
+          "n": 53,
+          "acc": 40.56603773584906,
+          "cost": 5.48591784
+        },
+        "512-1024": {
+          "n": 72,
+          "acc": 65.27777777777779,
+          "cost": 6.45086164
+        }
+      },
+      "picks": {
+        "claude-sonnet-4": 49,
+        "deepseek-r1-0528": 49,
+        "deepseek-v3-0324": 0,
+        "deepseek-v3.1-terminus": 33,
+        "gemini-2.5-flash": 48,
+        "gemini-2.5-pro": 361,
+        "glm-4.6": 50,
+        "gpt-5": 281,
+        "gpt-5-chat": 0,
+        "intern-s1": 20,
+        "kimi-k2-0905": 1,
+        "qwen3-235b-a22b-2507": 195,
+        "qwen3-235b-a22b-thinking-2507": 39
+      },
+      "gated_count": 69
+    },
+    "gate length>2048": {
+      "mode": "length",
+      "length_thresh": 2048,
+      "margin_eps": null,
+      "macro": 65.10423998659293,
+      "total_cost": 40.92512991,
+      "buckets": {
+        "<=512": {
+          "n": 985,
+          "acc": 62.03045685279188,
+          "cost": 27.82878323
+        },
+        "1024-2048": {
+          "n": 16,
+          "acc": 59.375,
+          "cost": 1.1595672
+        },
+        ">2048": {
+          "n": 53,
+          "acc": 40.56603773584906,
+          "cost": 5.48591784
+        },
+        "512-1024": {
+          "n": 72,
+          "acc": 65.27777777777779,
+          "cost": 6.45086164
+        }
+      },
+      "picks": {
+        "claude-sonnet-4": 49,
+        "deepseek-r1-0528": 49,
+        "deepseek-v3-0324": 0,
+        "deepseek-v3.1-terminus": 33,
+        "gemini-2.5-flash": 48,
+        "gemini-2.5-pro": 361,
+        "glm-4.6": 51,
+        "gpt-5": 280,
+        "gpt-5-chat": 0,
+        "intern-s1": 20,
+        "kimi-k2-0905": 1,
+        "qwen3-235b-a22b-2507": 195,
+        "qwen3-235b-a22b-thinking-2507": 39
+      },
+      "gated_count": 53
+    },
+    "gate margin<0.02": {
+      "mode": "confidence",
+      "length_thresh": null,
+      "margin_eps": 0.02,
+      "macro": 64.43757331992627,
+      "total_cost": 41.22230301,
+      "buckets": {
+        "<=512": {
+          "n": 985,
+          "acc": 62.03045685279188,
+          "cost": 27.82878323
+        },
+        "1024-2048": {
+          "n": 16,
+          "acc": 59.375,
+          "cost": 1.1595672
+        },
+        ">2048": {
+          "n": 53,
+          "acc": 34.90566037735849,
+          "cost": 5.78309094
+        },
+        "512-1024": {
+          "n": 72,
+          "acc": 65.27777777777779,
+          "cost": 6.45086164
+        }
+      },
+      "picks": {
+        "claude-sonnet-4": 51,
+        "deepseek-r1-0528": 49,
+        "deepseek-v3-0324": 0,
+        "deepseek-v3.1-terminus": 33,
+        "gemini-2.5-flash": 48,
+        "gemini-2.5-pro": 359,
+        "glm-4.6": 51,
+        "gpt-5": 282,
+        "gpt-5-chat": 0,
+        "intern-s1": 20,
+        "kimi-k2-0905": 0,
+        "qwen3-235b-a22b-2507": 195,
+        "qwen3-235b-a22b-thinking-2507": 38
+      },
+      "gated_count": 9
+    },
+    "gate margin<0.05": {
+      "mode": "confidence",
+      "length_thresh": null,
+      "margin_eps": 0.05,
+      "macro": 64.43757331992627,
+      "total_cost": 41.26551746,
+      "buckets": {
+        "<=512": {
+          "n": 985,
+          "acc": 62.03045685279188,
+          "cost": 27.82878323
+        },
+        "1024-2048": {
+          "n": 16,
+          "acc": 59.375,
+          "cost": 1.1595672
+        },
+        ">2048": {
+          "n": 53,
+          "acc": 34.90566037735849,
+          "cost": 5.82630539
+        },
+        "512-1024": {
+          "n": 72,
+          "acc": 65.27777777777779,
+          "cost": 6.45086164
+        }
+      },
+      "picks": {
+        "claude-sonnet-4": 51,
+        "deepseek-r1-0528": 49,
+        "deepseek-v3-0324": 0,
+        "deepseek-v3.1-terminus": 33,
+        "gemini-2.5-flash": 48,
+        "gemini-2.5-pro": 360,
+        "glm-4.6": 51,
+        "gpt-5": 282,
+        "gpt-5-chat": 0,
+        "intern-s1": 20,
+        "kimi-k2-0905": 1,
+        "qwen3-235b-a22b-2507": 195,
+        "qwen3-235b-a22b-thinking-2507": 36
+      },
+      "gated_count": 13
+    },
+    "gate margin<0.10": {
+      "mode": "confidence",
+      "length_thresh": null,
+      "margin_eps": 0.1,
+      "macro": 64.98618443103737,
+      "total_cost": 41.01564501,
+      "buckets": {
+        "<=512": {
+          "n": 985,
+          "acc": 62.03045685279188,
+          "cost": 27.82878323
+        },
+        "1024-2048": {
+          "n": 16,
+          "acc": 59.375,
+          "cost": 1.1595672
+        },
+        ">2048": {
+          "n": 53,
+          "acc": 38.67924528301887,
+          "cost": 6.07364999
+        },
+        "512-1024": {
+          "n": 72,
+          "acc": 66.66666666666666,
+          "cost": 5.95364459
+        }
+      },
+      "picks": {
+        "claude-sonnet-4": 44,
+        "deepseek-r1-0528": 51,
+        "deepseek-v3-0324": 0,
+        "deepseek-v3.1-terminus": 33,
+        "gemini-2.5-flash": 48,
+        "gemini-2.5-pro": 360,
+        "glm-4.6": 51,
+        "gpt-5": 285,
+        "gpt-5-chat": 0,
+        "intern-s1": 20,
+        "kimi-k2-0905": 1,
+        "qwen3-235b-a22b-2507": 195,
+        "qwen3-235b-a22b-thinking-2507": 38
+      },
+      "gated_count": 56
+    },
+    "OR length>512 | m<0.05": {
+      "mode": "or",
+      "length_thresh": 512,
+      "margin_eps": 0.05,
+      "macro": 65.25968870454165,
+      "total_cost": 40.42432149,
+      "buckets": {
+        "<=512": {
+          "n": 985,
+          "acc": 62.03045685279188,
+          "cost": 27.82878323
+        },
+        "1024-2048": {
+          "n": 16,
+          "acc": 65.625,
+          "cost": 1.0147358
+        },
+        ">2048": {
+          "n": 53,
+          "acc": 40.56603773584906,
+          "cost": 5.48591784
+        },
+        "512-1024": {
+          "n": 72,
+          "acc": 66.66666666666666,
+          "cost": 6.09488462
+        }
+      },
+      "picks": {
+        "claude-sonnet-4": 48,
+        "deepseek-r1-0528": 51,
+        "deepseek-v3-0324": 0,
+        "deepseek-v3.1-terminus": 33,
+        "gemini-2.5-flash": 47,
+        "gemini-2.5-pro": 359,
+        "glm-4.6": 50,
+        "gpt-5": 284,
+        "gpt-5-chat": 0,
+        "intern-s1": 19,
+        "kimi-k2-0905": 1,
+        "qwen3-235b-a22b-2507": 195,
+        "qwen3-235b-a22b-thinking-2507": 39
+      },
+      "gated_count": 139
+    },
+    "OR length>1024 | m<0.05": {
+      "mode": "or",
+      "length_thresh": 1024,
+      "margin_eps": 0.05,
+      "macro": 65.15552203787497,
+      "total_cost": 40.78029851,
+      "buckets": {
+        "<=512": {
+          "n": 985,
+          "acc": 62.03045685279188,
+          "cost": 27.82878323
+        },
+        "1024-2048": {
+          "n": 16,
+          "acc": 65.625,
+          "cost": 1.0147358
+        },
+        ">2048": {
+          "n": 53,
+          "acc": 40.56603773584906,
+          "cost": 5.48591784
+        },
+        "512-1024": {
+          "n": 72,
+          "acc": 65.27777777777779,
+          "cost": 6.45086164
+        }
+      },
+      "picks": {
+        "claude-sonnet-4": 49,
+        "deepseek-r1-0528": 49,
+        "deepseek-v3-0324": 0,
+        "deepseek-v3.1-terminus": 33,
+        "gemini-2.5-flash": 48,
+        "gemini-2.5-pro": 361,
+        "glm-4.6": 50,
+        "gpt-5": 281,
+        "gpt-5-chat": 0,
+        "intern-s1": 20,
+        "kimi-k2-0905": 1,
+        "qwen3-235b-a22b-2507": 195,
+        "qwen3-235b-a22b-thinking-2507": 39
+      },
+      "gated_count": 72
+    },
+    "AND length>512 & m<0.05": {
+      "mode": "and",
+      "length_thresh": 512,
+      "margin_eps": 0.05,
+      "macro": 64.43757331992627,
+      "total_cost": 41.26551746,
+      "buckets": {
+        "<=512": {
+          "n": 985,
+          "acc": 62.03045685279188,
+          "cost": 27.82878323
+        },
+        "1024-2048": {
+          "n": 16,
+          "acc": 59.375,
+          "cost": 1.1595672
+        },
+        ">2048": {
+          "n": 53,
+          "acc": 34.90566037735849,
+          "cost": 5.82630539
+        },
+        "512-1024": {
+          "n": 72,
+          "acc": 65.27777777777779,
+          "cost": 6.45086164
+        }
+      },
+      "picks": {
+        "claude-sonnet-4": 51,
+        "deepseek-r1-0528": 49,
+        "deepseek-v3-0324": 0,
+        "deepseek-v3.1-terminus": 33,
+        "gemini-2.5-flash": 48,
+        "gemini-2.5-pro": 360,
+        "glm-4.6": 51,
+        "gpt-5": 282,
+        "gpt-5-chat": 0,
+        "intern-s1": 20,
+        "kimi-k2-0905": 1,
+        "qwen3-235b-a22b-2507": 195,
+        "qwen3-235b-a22b-thinking-2507": 36
+      },
+      "gated_count": 13
+    }
+  }
+}

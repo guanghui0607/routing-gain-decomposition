@@ -1,0 +1,41 @@
+{
+  "split": "baselines/RouterBench/data/seed42_split0.7",
+  "n_queries": 36093,
+  "n_mmlu_queries": 14042,
+  "n_mmlu_subjects": 57,
+  "chance_floor": 0.25,
+  "mmlu_accuracy_by_model": {
+    "WizardLM/WizardLM-13B-V1.2": 0.4465,
+    "claude-instant-v1": 0.5964,
+    "claude-v1": 0.6572,
+    "claude-v2": 0.6281,
+    "gpt-3.5-turbo-1106": 0.6471,
+    "gpt-4-1106-preview": 0.8119,
+    "meta/code-llama-instruct-34b-chat": 0.0048,
+    "meta/llama-2-70b-chat": 0.0268,
+    "mistralai/mistral-7b-chat": 0.2543,
+    "mistralai/mixtral-8x7b-chat": 0.6351,
+    "zero-one-ai/Yi-34B-Chat": 0.6585
+  },
+  "below_chance_floor": [
+    "meta/code-llama-instruct-34b-chat",
+    "meta/llama-2-70b-chat"
+  ],
+  "at_chance_floor": [
+    "mistralai/mistral-7b-chat"
+  ],
+  "sub_floor_oracle_contribution": {
+    "meta/code-llama-instruct-34b-chat": {
+      "mmlu_correct": 68,
+      "uniquely_correct": 0
+    },
+    "meta/llama-2-70b-chat": {
+      "mmlu_correct": 376,
+      "uniquely_correct": 0
+    }
+  },
+  "mmlu_queries_oracle_only_via_sub_floor": 0,
+  "pool_macro_oracle_all_models": 93.88,
+  "pool_macro_oracle_drop_sub_floor": 93.81,
+  "oracle_delta_pp": -0.07
+}

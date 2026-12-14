@@ -1,0 +1,90 @@
+{
+  "router": "litellm_autorouter",
+  "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+  "macro_accuracy_pct": 56.48456955587366,
+  "total_cost_usd": 71.71731879750001,
+  "dataset_performance": {
+    "aime": {
+      "accuracy": 0.8333333333333334,
+      "cost": 0.9909358500000001,
+      "n": 18
+    },
+    "arenahard": {
+      "accuracy": 0.6570796460176991,
+      "cost": 2.8495245300000027,
+      "n": 226
+    },
+    "gpqa": {
+      "accuracy": 0.8,
+      "cost": 2.41225318,
+      "n": 60
+    },
+    "hle": {
+      "accuracy": 0.14660493827160495,
+      "cost": 27.595204550000005,
+      "n": 648
+    },
+    "livecodebench": {
+      "accuracy": 0.7602523659305994,
+      "cost": 11.98956432,
+      "n": 317
+    },
+    "livemathbench": {
+      "accuracy": 0.7297297297297297,
+      "cost": 1.5082724500000002,
+      "n": 37
+    },
+    "mmlupro": {
+      "accuracy": 0.8422222222222222,
+      "cost": 9.91386861,
+      "n": 900
+    },
+    "simpleqa": {
+      "accuracy": 0.3359013867488444,
+      "cost": 4.433029492500003,
+      "n": 1298
+    },
+    "swe-bench": {
+      "accuracy": 0.29333333333333333,
+      "cost": 7.194537059999999,
+      "n": 150
+    },
+    "tau2": {
+      "accuracy": 0.25,
+      "cost": 2.830128754999998,
+      "n": 84
+    }
+  },
+  "model_picks": {
+    "claude-sonnet-4": 161,
+    "deepseek-r1-0528": 402,
+    "deepseek-v3-0324": 157,
+    "deepseek-v3.1-terminus": 246,
+    "gemini-2.5-flash": 335,
+    "gemini-2.5-pro": 389,
+    "glm-4.6": 155,
+    "gpt-5": 617,
+    "gpt-5-chat": 133,
+    "intern-s1": 440,
+    "kimi-k2-0905": 336,
+    "qwen3-235b-a22b-2507": 216,
+    "qwen3-235b-a22b-thinking-2507": 151
+  },
+  "fallback_count": 0,
+  "n_test": 3738,
+  "utterances_per_route": {
+    "claude-sonnet-4": 4,
+    "deepseek-r1-0528": 4,
+    "deepseek-v3-0324": 3,
+    "deepseek-v3.1-terminus": 3,
+    "gemini-2.5-flash": 4,
+    "gemini-2.5-pro": 4,
+    "glm-4.6": 3,
+    "gpt-5": 4,
+    "gpt-5-chat": 3,
+    "intern-s1": 3,
+    "kimi-k2-0905": 3,
+    "qwen3-235b-a22b-2507": 3,
+    "qwen3-235b-a22b-thinking-2507": 3
+  }
+}

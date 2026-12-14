@@ -1,0 +1,11 @@
+== GSM8K (N=1319, M=8, base rate 0.97) ==
+  (full-generation answers = stored 'answer' fields; the file's 'text' is storage-clipped to 400 chars)
+  query-only (MiniLM emb)        AUC 0.328
+  answer-only (agreement feats)  AUC 0.755
+  query + answer                 AUC 0.706
+  -> answer-over-query delta +0.427 [+0.283,+0.575]; query adds -0.049 [-0.114,+0.010] on top of answer
+== MATH-500 (N=441, M=8, base rate 0.89) ==
+  query-only (MiniLM emb)        AUC 0.653
+  answer-only (agreement feats)  AUC 0.781
+  query + answer                 AUC 0.815
+  -> answer-over-query delta +0.128 [+0.017,+0.245]; query adds +0.034 [+0.003,+0.067] on top of answer

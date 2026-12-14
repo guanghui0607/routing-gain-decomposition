@@ -1,0 +1,195 @@
+{
+ "pool": "LRB",
+ "router": "orbit",
+ "variants": {
+  "equirouter": {
+   "lambda0_macro_mean": 64.19257521629333,
+   "aggregate_router_gain_ge_1pp": {
+    "mean": -2.557732891372922,
+    "median": -2.557732891372922,
+    "split_sd": 0.0,
+    "range": [
+     -2.557732891372922,
+     -2.557732891372922
+    ],
+    "bootstrap_95_ci_for_mean": [
+     -2.557732891372922,
+     -2.557732891372922
+    ],
+    "t_95_ci_for_mean": [
+     -2.557732891372922,
+     -2.557732891372922
+    ]
+   },
+   "aggregate_all_budgets": {
+    "mean": -2.557732891372922,
+    "median": -2.557732891372922,
+    "split_sd": 0.0,
+    "range": [
+     -2.557732891372922,
+     -2.557732891372922
+    ],
+    "bootstrap_95_ci_for_mean": [
+     -2.557732891372922,
+     -2.557732891372922
+    ],
+    "t_95_ci_for_mean": [
+     -2.557732891372922,
+     -2.557732891372922
+    ]
+   },
+   "per_split": null,
+   "task_prediction_micro_mean": 0.9727053786459727
+  },
+  "omnirouter": {
+   "lambda0_macro_mean": 67.5565242767334,
+   "aggregate_router_gain_ge_1pp": {
+    "mean": 0.3161216190433578,
+    "median": 0.3161216190433578,
+    "split_sd": 0.0,
+    "range": [
+     0.3161216190433578,
+     0.3161216190433578
+    ],
+    "bootstrap_95_ci_for_mean": [
+     0.3161216190433578,
+     0.3161216190433578
+    ],
+    "t_95_ci_for_mean": [
+     0.3161216190433578,
+     0.3161216190433578
+    ]
+   },
+   "aggregate_all_budgets": {
+    "mean": 0.3161216190433578,
+    "median": 0.3161216190433578,
+    "split_sd": 0.0,
+    "range": [
+     0.3161216190433578,
+     0.3161216190433578
+    ],
+    "bootstrap_95_ci_for_mean": [
+     0.3161216190433578,
+     0.3161216190433578
+    ],
+    "t_95_ci_for_mean": [
+     0.3161216190433578,
+     0.3161216190433578
+    ]
+   },
+   "per_split": null,
+   "task_prediction_micro_mean": 0.9727053786459727
+  },
+  "uniroute": {
+   "lambda0_macro_mean": 67.32908487319946,
+   "aggregate_router_gain_ge_1pp": {
+    "mean": -0.20994146494141575,
+    "median": -0.20994146494141575,
+    "split_sd": 0.0,
+    "range": [
+     -0.20994146494141575,
+     -0.20994146494141575
+    ],
+    "bootstrap_95_ci_for_mean": [
+     -0.20994146494141575,
+     -0.20994146494141575
+    ],
+    "t_95_ci_for_mean": [
+     -0.20994146494141575,
+     -0.20994146494141575
+    ]
+   },
+   "aggregate_all_budgets": {
+    "mean": -0.20994146494141575,
+    "median": -0.20994146494141575,
+    "split_sd": 0.0,
+    "range": [
+     -0.20994146494141575,
+     -0.20994146494141575
+    ],
+    "bootstrap_95_ci_for_mean": [
+     -0.20994146494141575,
+     -0.20994146494141575
+    ],
+    "t_95_ci_for_mean": [
+     -0.20994146494141575,
+     -0.20994146494141575
+    ]
+   },
+   "per_split": null,
+   "task_prediction_micro_mean": 0.9727053786459727
+  },
+  "routefm": {
+   "lambda0_macro_mean": 60.03980040550232,
+   "aggregate_router_gain_ge_1pp": null,
+   "aggregate_all_budgets": {
+    "mean": -6.855163054987173,
+    "median": -6.855163054987173,
+    "split_sd": 0.0,
+    "range": [
+     -6.855163054987173,
+     -6.855163054987173
+    ],
+    "bootstrap_95_ci_for_mean": [
+     -6.855163054987173,
+     -6.855163054987173
+    ],
+    "t_95_ci_for_mean": [
+     -6.855163054987173,
+     -6.855163054987173
+    ]
+   },
+   "per_split": null,
+   "task_prediction_micro_mean": 0.9727053786459727
+  },
+  "causal_rmsoftmax": {
+   "lambda0_macro_mean": 67.47618913650513,
+   "aggregate_router_gain_ge_1pp": {
+    "mean": 1.074990790185936,
+    "median": 1.074990790185936,
+    "split_sd": 0.0,
+    "range": [
+     1.074990790185936,
+     1.074990790185936
+    ],
+    "bootstrap_95_ci_for_mean": [
+     1.074990790185936,
+     1.074990790185936
+    ],
+    "t_95_ci_for_mean": [
+     1.074990790185936,
+     1.074990790185936
+    ]
+   },
+   "aggregate_all_budgets": {
+    "mean": 1.051888983545311,
+    "median": 1.051888983545311,
+    "split_sd": 0.0,
+    "range": [
+     1.051888983545311,
+     1.051888983545311
+    ],
+    "bootstrap_95_ci_for_mean": [
+     1.051888983545311,
+     1.051888983545311
+    ],
+    "t_95_ci_for_mean": [
+     1.051888983545311,
+     1.051888983545311
+    ]
+   },
+   "per_split": null,
+   "task_prediction_micro_mean": 0.9727053786459727
+  }
+ },
+ "split_seeds": [
+  1001
+ ],
+ "seeds": 1,
+ "fit_seconds": 2456.9551355838776,
+ "runtime": {
+  "python": "3.11.17",
+  "numpy": "2.4.6"
+ },
+ "adapter_notes": "ORBIT re-implementations (commit 7f3e770df945), method classes called directly on our per-split data; ORBIT defaults from configs/benchmarks/llmrouterbench.json merged with configs/routers/<M>.json, device=cpu, ORBIT seed = 10*split_seed + head_seed. Training matrices: X = pool MiniLM-384 (L2), y_perf = our fractional scores, y_cost = our per-model constant cost broadcast over rows and divided by its max (ORBIT's LLMRouterBench convention: cost / global max). Invalid cells: NaN kept for methods that mask natively (UniRoute, RouteFM); filled with 0.0 for EquiRouter, OmniRouter, RM-Softmax, matching ORBIT's own LLMRouterBench loader (None score -> 0.0). No internal validation/selection in any of these methods (fixed epochs), so none carved out. Emitted scores: equirouter = BaseNet performance head output (MSE + rank_weight 50 pairwise loss; its separate cost MLP is trained as in ORBIT but not emitted); omnirouter = gamma*sigmoid(linear perf head) + (1-gamma)*top-50 kNN mean performance (gamma=0.6; cost blend not emitted); uniroute = 1 - cluster-prob @ per-cluster error features (K=10 kmeans on train, LearnedMap); routefm = frozen released RouteFM-BGE checkpoint (AIGNLAI/RouteFM, pinned HF revision, routefm-router 3e23c7d) score_mean, context = the ENTIRE training split (ORBIT default context_size=all), target_batch_size=128; RouteFM's checkpoint requires its own encoder, so routefm uses BAAI/bge-base-en-v1.5 normalized CLS embeddings of the query text (ORBIT CreateBGEBaseEnV15, max_length 512 -- the encoder's positional limit; truncation counts recorded below), NOT MiniLM; frozen, deterministic, so identical across head seeds; causal_rmsoftmax = RM-Softmax policy probabilities softmax(f(x, lambda=0)) -- the method folds cost into a lambda-conditioned choice trained over 30 lambdas in [0, 1000] (ORBIT default, on max-normalized costs); lambda=0 is its pure-quality component (U = y_perf), and the hull's lambda grid prices cost on top. Probabilities are a policy, not calibrated accuracies. [routefm LRB: bge-base input truncated at its 512-token limit on 1535/12448 rows (12.33%), max 302835 tokens.]"
+}

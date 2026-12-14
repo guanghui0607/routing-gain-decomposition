@@ -1,0 +1,10 @@
+LRB: M=13, tasks=10, N_routable=10235
+        encoder  estimator  within I  within%  between I  between%
+     MiniLM-384     linear     0.047     2.0%      2.295     92.1%
+     MiniLM-384        kNN     0.000     0.0%      2.051     82.3%
+     Titan-1024     linear     0.038     1.6%      2.274     91.2%
+     Titan-1024        kNN     0.000     0.0%      2.132     85.5%
+    Cohere-1536     linear     0.066     2.9%      2.354     94.4%
+    Cohere-1536        kNN     0.000     0.0%      2.173     87.2%
+ Qwen7B-prefill     linear     0.047     2.0%      2.081     83.5%
+ Qwen7B-prefill        kNN     0.000     0.0%      2.166     86.9%

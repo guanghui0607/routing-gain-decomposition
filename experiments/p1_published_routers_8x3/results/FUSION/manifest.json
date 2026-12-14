@@ -1,0 +1,343 @@
+{
+ "protocol": {
+  "pool": "FUSION",
+  "draws": 8,
+  "split_seeds": [
+   1001,
+   1002,
+   1003,
+   1004,
+   1005,
+   1006,
+   1007,
+   1008
+  ],
+  "train_fraction": 0.6999528227708759,
+  "stratification": "native_dataset",
+  "features": "routing/llmrouterbench/baselines/FusionBench/emb_minilm_l6.npy",
+  "router_feature": "raw_minilm384",
+  "feature_transform": "l2_normalized",
+  "routers": {
+   "avengers": {
+    "kmeans_clusters": 60,
+    "seeds": [
+     0,
+     1,
+     2
+    ],
+    "score": "nearest-cluster train-mean correctness"
+   },
+   "prox": {
+    "k": 200,
+    "inv_tau": 2.0,
+    "seeds": [
+     0
+    ]
+   },
+   "shnitzer": {
+    "k": 5,
+    "metric": "cosine",
+    "seeds": [
+     0
+    ]
+   },
+   "ridge": {
+    "alphas": [
+     1.0,
+     10.0,
+     100.0,
+     1000.0
+    ],
+    "per": "out-of-split predicted task",
+    "seeds": [
+     0
+    ]
+   },
+   "head_task": {
+    "input": "[embedding, one-hot task]; true task on train, predicted task on test",
+    "seeds": [
+     0,
+     1,
+     2
+    ]
+   },
+   "shnitzer_cv": {
+    "k_grid": [
+     5,
+     10,
+     20,
+     50,
+     100,
+     200
+    ],
+    "selection": "inner 3-fold on train macro at lambda=0",
+    "seeds": [
+     0
+    ]
+   }
+  },
+  "fit": "training rows only, per redraw",
+  "comparator": "predicted_task_hull.py with --prediction-root (unchanged code path)"
+ },
+ "runtime": {
+  "python": "3.11.15",
+  "platform": "Linux-6.1.180-225.360.amzn2023.x86_64-x86_64-with-glibc2.34",
+  "numpy": "2.4.6"
+ },
+ "pool": {
+  "N": 6359,
+  "M": 20,
+  "D": 14
+ },
+ "routers": {
+  "head_task": {
+   "n_seeds": 3,
+   "prediction_dir": "experiments/p1_published_routers_8x3/results/FUSION/predictions/head_task",
+   "lambda0_macro_mean": 72.9479931294918,
+   "fit_seconds": 133.84490394592285,
+   "aggregate_router_gain_ge_1pp": {
+    "mean": -0.9916296332497666,
+    "median": -0.916261371910003,
+    "split_sd": 0.4440333834122561,
+    "range": [
+     -1.7825970243374059,
+     -0.5010789406438434
+    ],
+    "bootstrap_95_ci_for_mean": [
+     -1.2949645935934244,
+     -0.7200677184659402
+    ],
+    "t_95_ci_for_mean": [
+     -1.3628508316844399,
+     -0.6204084348150933
+    ]
+   },
+   "aggregate_all_budgets": {
+    "mean": -0.9247452300735493,
+    "median": -0.8345343736734421,
+    "split_sd": 0.4516973296927808,
+    "range": [
+     -1.7585404467394123,
+     -0.47761370136905157
+    ],
+    "bootstrap_95_ci_for_mean": [
+     -1.2315993775164689,
+     -0.6580219772100904
+    ],
+    "t_95_ci_for_mean": [
+     -1.3023736479409873,
+     -0.5471168122061112
+    ]
+   },
+   "task_prediction_micro_mean": 0.9164046121593292,
+   "router_feature": "raw_minilm384"
+  },
+  "ridge": {
+   "n_seeds": 1,
+   "prediction_dir": "experiments/p1_published_routers_8x3/results/FUSION/predictions/ridge",
+   "lambda0_macro_mean": 74.57800209522247,
+   "fit_seconds": 9.748288869857788,
+   "aggregate_router_gain_ge_1pp": {
+    "mean": -0.5507038997232576,
+    "median": -0.5605312554557784,
+    "split_sd": 0.48570286875995394,
+    "range": [
+     -1.2820481701728212,
+     0.08680065491558864
+    ],
+    "bootstrap_95_ci_for_mean": [
+     -0.8673933089904984,
+     -0.23649828908064355
+    ],
+    "t_95_ci_for_mean": [
+     -0.956761659702149,
+     -0.14464613974436624
+    ]
+   },
+   "aggregate_all_budgets": {
+    "mean": -0.5139673428360241,
+    "median": -0.5480572041622356,
+    "split_sd": 0.4717930337730826,
+    "range": [
+     -1.268219720530194,
+     0.08680065491558864
+    ],
+    "bootstrap_95_ci_for_mean": [
+     -0.8159794467142802,
+     -0.21000546086586036
+    ],
+    "t_95_ci_for_mean": [
+     -0.908396189749474,
+     -0.11953849592257415
+    ]
+   },
+   "task_prediction_micro_mean": 0.9164046121593292,
+   "router_feature": "raw_minilm384"
+  },
+  "shnitzer_cv": {
+   "n_seeds": 1,
+   "prediction_dir": "experiments/p1_published_routers_8x3/results/FUSION/predictions/shnitzer_cv",
+   "lambda0_macro_mean": 72.91309162974358,
+   "fit_seconds": 18.22414517402649,
+   "aggregate_router_gain_ge_1pp": {
+    "mean": -1.642947133564931,
+    "median": -1.510815386220166,
+    "split_sd": 0.3987541439675252,
+    "range": [
+     -2.3728204358407368,
+     -1.2378572243192423
+    ],
+    "bootstrap_95_ci_for_mean": [
+     -1.9184492478976702,
+     -1.4090803238000307
+    ],
+    "t_95_ci_for_mean": [
+     -1.9763139405083279,
+     -1.3095803266215342
+    ]
+   },
+   "aggregate_all_budgets": {
+    "mean": -1.5295773239673034,
+    "median": -1.412208672059105,
+    "split_sd": 0.3697635968111074,
+    "range": [
+     -2.1131551257214767,
+     -0.9979017972489999
+    ],
+    "bootstrap_95_ci_for_mean": [
+     -1.7753882960080554,
+     -1.2989185420817464
+    ],
+    "t_95_ci_for_mean": [
+     -1.8387074269584422,
+     -1.2204472209761645
+    ]
+   },
+   "task_prediction_micro_mean": 0.9164046121593292,
+   "router_feature": "raw_minilm384"
+  },
+  "avengers": {
+   "n_seeds": 3,
+   "prediction_dir": "experiments/p1_published_routers_8x3/results/FUSION/predictions/avengers",
+   "lambda0_macro_mean": 71.6244210799535,
+   "fit_seconds": 117.4030373096466,
+   "aggregate_router_gain_ge_1pp": {
+    "mean": -3.2834021501086816,
+    "median": -3.242165079549578,
+    "split_sd": 0.4458450151111305,
+    "range": [
+     -3.905891279083775,
+     -2.6383104280249037
+    ],
+    "bootstrap_95_ci_for_mean": [
+     -3.574278305291836,
+     -3.000901983097019
+    ],
+    "t_95_ci_for_mean": [
+     -3.6561379105459015,
+     -2.9106663896714617
+    ]
+   },
+   "aggregate_all_budgets": {
+    "mean": -3.115133967591512,
+    "median": -3.1208145242075602,
+    "split_sd": 0.4434797641445188,
+    "range": [
+     -3.7683647916202907,
+     -2.436366658665437
+    ],
+    "bootstrap_95_ci_for_mean": [
+     -3.4045666562347523,
+     -2.8329967485760346
+    ],
+    "t_95_ci_for_mean": [
+     -3.4858923287357397,
+     -2.744375606447284
+    ]
+   },
+   "task_prediction_micro_mean": 0.9164046121593292
+  },
+  "prox": {
+   "n_seeds": 1,
+   "prediction_dir": "experiments/p1_published_routers_8x3/results/FUSION/predictions/prox",
+   "lambda0_macro_mean": 73.60715866088867,
+   "fit_seconds": 3.427793025970459,
+   "aggregate_router_gain_ge_1pp": {
+    "mean": -5.063254914782047,
+    "median": -5.124429537454741,
+    "split_sd": 1.246104140005935,
+    "range": [
+     -6.5891646907583095,
+     -2.6421170643296854
+    ],
+    "bootstrap_95_ci_for_mean": [
+     -5.828281219961002,
+     -4.216534335392061
+    ],
+    "t_95_ci_for_mean": [
+     -6.105024046356408,
+     -4.0214857832076865
+    ]
+   },
+   "aggregate_all_budgets": {
+    "mean": -2.59401038384878,
+    "median": -2.573813844422462,
+    "split_sd": 0.9624165253111555,
+    "range": [
+     -3.8568377067268287,
+     -0.6838374734890564
+    ],
+    "bootstrap_95_ci_for_mean": [
+     -3.178556960035165,
+     -1.9422769921307794
+    ],
+    "t_95_ci_for_mean": [
+     -3.398610734331076,
+     -1.7894100333664835
+    ]
+   },
+   "task_prediction_micro_mean": 0.9164046121593292
+  },
+  "shnitzer": {
+   "n_seeds": 1,
+   "prediction_dir": "experiments/p1_published_routers_8x3/results/FUSION/predictions/shnitzer",
+   "lambda0_macro_mean": 66.42450764775276,
+   "fit_seconds": 1.5917043685913086,
+   "aggregate_router_gain_ge_1pp": {
+    "mean": -4.915247417817632,
+    "median": -4.904291833267536,
+    "split_sd": 0.8093880231401069,
+    "range": [
+     -6.459272539032597,
+     -3.782042800254132
+    ],
+    "bootstrap_95_ci_for_mean": [
+     -5.4710147194278616,
+     -4.40818942171734
+    ],
+    "t_95_ci_for_mean": [
+     -5.591912738879274,
+     -4.23858209675599
+    ]
+   },
+   "aggregate_all_budgets": {
+    "mean": -4.586424289359978,
+    "median": -4.536240270746607,
+    "split_sd": 0.7052933338674153,
+    "range": [
+     -5.97182642529458,
+     -3.6824059665549598
+    ],
+    "bootstrap_95_ci_for_mean": [
+     -5.073933371691249,
+     -4.161968595639654
+    ],
+    "t_95_ci_for_mean": [
+     -5.176064272359106,
+     -3.9967843063608495
+    ]
+   },
+   "task_prediction_micro_mean": 0.9164046121593292
+  }
+ }
+}

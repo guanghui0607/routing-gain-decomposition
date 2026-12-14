@@ -1,0 +1,67 @@
+{
+ "pool": "RB",
+ "A": "saverouter",
+ "B": "saverouter_taskonly",
+ "splits": [
+  {
+   "split": 1001,
+   "dup_share": 0.000552944429084877,
+   "gain_all_pp": 0.0056684017181396484,
+   "gain_dup_pp": 0.0,
+   "gain_nondup_pp": 0.0045239925384521484
+  },
+  {
+   "split": 1002,
+   "dup_share": 0.000552944429084877,
+   "gain_all_pp": -0.07384419441223145,
+   "gain_dup_pp": 0.0,
+   "gain_nondup_pp": -0.07526874542236328
+  },
+  {
+   "split": 1003,
+   "dup_share": 0.000552944429084877,
+   "gain_all_pp": -0.13086199760437012,
+   "gain_dup_pp": 0.0,
+   "gain_nondup_pp": -0.13104677200317383
+  },
+  {
+   "split": 1004,
+   "dup_share": 0.000552944429084877,
+   "gain_all_pp": -0.0217437744140625,
+   "gain_dup_pp": 0.0,
+   "gain_nondup_pp": -0.021904706954956055
+  },
+  {
+   "split": 1005,
+   "dup_share": 0.0006451018339323565,
+   "gain_all_pp": -0.13225674629211426,
+   "gain_dup_pp": 0.0,
+   "gain_nondup_pp": -0.13219118118286133
+  },
+  {
+   "split": 1006,
+   "dup_share": 0.000552944429084877,
+   "gain_all_pp": -0.14795660972595215,
+   "gain_dup_pp": 0.0,
+   "gain_nondup_pp": -0.1476883888244629
+  },
+  {
+   "split": 1007,
+   "dup_share": 0.000737259238779836,
+   "gain_all_pp": -0.05466341972351074,
+   "gain_dup_pp": 0.0,
+   "gain_nondup_pp": -0.059163570404052734
+  },
+  {
+   "split": 1008,
+   "dup_share": 0.00046078702423739745,
+   "gain_all_pp": -0.010132789611816406,
+   "gain_dup_pp": 0.0,
+   "gain_nondup_pp": -0.010669231414794922
+  }
+ ],
+ "mean_dup_share": 0.0005759837802967469,
+ "mean_gain_all_pp": -0.07072389125823975,
+ "mean_gain_dup_pp": 0.0,
+ "mean_gain_nondup_pp": -0.07167607545852661
+}

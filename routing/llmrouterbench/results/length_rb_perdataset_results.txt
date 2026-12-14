@@ -1,0 +1,18 @@
+per-bin length model: ['gpt-4-1106-preview', 'gpt-4-1106-preview', 'gpt-4-1106-preview', 'gpt-4-1106-preview', 'gpt-4-1106-preview']
+best-single: gpt-4-1106-preview
+
+dataset                    length  best-single  oracle     Δ
+Chinese_character_riddles    16.7         16.7    26.7  +0.0
+abstract2title              100.0        100.0   100.0  +0.0
+arc-challenge                96.8         96.8    99.8  +0.0
+bias_detection               33.7         33.7    59.3  +0.0
+chinese_zodiac               72.3         72.3    94.1  +0.0
+consensus_summary            65.1         65.1   100.0  +0.0
+grade-school-math            95.6         95.6    98.7  +0.0
+hellaswag                    83.7         83.7    97.4  +0.0
+mbpp                         63.6         63.6    82.2  +0.0
+winogrande                   84.0         84.0   100.0  +0.0
+MMLU (57-subj macro)         80.8         80.8    95.3  +0.0
+
+MACRO (all 67)               79.4         79.4    93.9  +0.0
+length == best-single on all 67 datasets: True
